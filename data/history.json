@@ -1748,7 +1748,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 80.9,
+      "price": 93.9,
       "listPrice": 134.9,
       "cardPrice": null,
       "inStock": true
@@ -6680,7 +6680,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 2699,
+      "price": 2899,
       "listPrice": 3499,
       "cardPrice": null,
       "inStock": true
@@ -6810,7 +6810,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 3999,
+      "price": 4299,
       "listPrice": 5499,
       "cardPrice": null,
       "inStock": true
@@ -9558,7 +9558,7 @@
       "date": "2026-12-01",
       "price": 2319,
       "listPrice": 3099,
-      "cardPrice": null,
+      "cardPrice": 2299,
       "inStock": true
     }
   ],
@@ -9623,7 +9623,7 @@
       "date": "2026-12-01",
       "price": 2599,
       "listPrice": 3499,
-      "cardPrice": null,
+      "cardPrice": 2499,
       "inStock": true
     }
   ],
@@ -9718,7 +9718,7 @@
       "date": "2026-12-01",
       "price": 2999,
       "listPrice": 4299,
-      "cardPrice": null,
+      "cardPrice": 2899,
       "inStock": true
     }
   ],
@@ -9813,7 +9813,7 @@
       "date": "2026-12-01",
       "price": 3499,
       "listPrice": 5499,
-      "cardPrice": null,
+      "cardPrice": 3399,
       "inStock": true
     }
   ],
@@ -11046,7 +11046,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 79,
+      "price": 89,
       "listPrice": 119,
       "cardPrice": null,
       "inStock": true
@@ -11111,7 +11111,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 79,
+      "price": 89,
       "listPrice": 119,
       "cardPrice": null,
       "inStock": true
@@ -11380,7 +11380,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 79,
+      "price": 89,
       "listPrice": 119,
       "cardPrice": null,
       "inStock": true
@@ -11445,7 +11445,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 729,
+      "price": 749.01,
       "listPrice": 1599,
       "cardPrice": null,
       "inStock": true
@@ -11575,7 +11575,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 99,
+      "price": 109,
       "listPrice": 199,
       "cardPrice": null,
       "inStock": true
@@ -11640,7 +11640,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 349,
+      "price": 399.01,
       "listPrice": 479,
       "cardPrice": null,
       "inStock": true
@@ -11705,7 +11705,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 109,
+      "price": 129,
       "listPrice": 229,
       "cardPrice": null,
       "inStock": true
@@ -12485,7 +12485,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 2999.01,
+      "price": 2699,
       "listPrice": 3299,
       "cardPrice": null,
       "inStock": true
@@ -13086,7 +13086,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 2799,
+      "price": 2999,
       "listPrice": 3099,
       "cardPrice": null,
       "inStock": true
@@ -13396,6 +13396,13 @@
     },
     {
       "date": "2026-11-25",
+      "price": 1409,
+      "listPrice": 1979,
+      "cardPrice": null,
+      "inStock": true
+    },
+    {
+      "date": "2026-12-01",
       "price": 1409,
       "listPrice": 1979,
       "cardPrice": null,
@@ -15687,7 +15694,7 @@
       "price": 369,
       "listPrice": 789,
       "cardPrice": null,
-      "inStock": true
+      "inStock": false
     }
   ],
   "promart:172649": [
@@ -16965,7 +16972,7 @@
       "date": "2026-12-01",
       "price": 749,
       "listPrice": 999,
-      "cardPrice": null,
+      "cardPrice": 699,
       "inStock": true
     }
   ],
@@ -21585,7 +21592,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 122.9,
+      "price": 171.9,
       "listPrice": 244.9,
       "cardPrice": null,
       "inStock": true
@@ -21650,7 +21657,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 114.9,
+      "price": 160.9,
       "listPrice": 229.9,
       "cardPrice": null,
       "inStock": true
@@ -21780,7 +21787,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 124.9,
+      "price": 174.9,
       "listPrice": 249.9,
       "cardPrice": null,
       "inStock": true
@@ -23411,7 +23418,7 @@
       "date": "2026-12-01",
       "price": 2299,
       "listPrice": 3799,
-      "cardPrice": null,
+      "cardPrice": 2249,
       "inStock": true
     }
   ],
@@ -23522,7 +23529,7 @@
       "date": "2026-12-01",
       "price": 3399,
       "listPrice": 4999,
-      "cardPrice": null,
+      "cardPrice": 3299,
       "inStock": true
     }
   ],
@@ -31686,7 +31693,7 @@
       "price": 150,
       "listPrice": 185,
       "cardPrice": null,
-      "inStock": true
+      "inStock": false
     }
   ],
   "shopstar:16426025": [
@@ -40390,6 +40397,13 @@
       "listPrice": 29,
       "cardPrice": null,
       "inStock": true
+    },
+    {
+      "date": "2026-12-01",
+      "price": 24,
+      "listPrice": 29,
+      "cardPrice": null,
+      "inStock": true
     }
   ],
   "falabella:157989420": [
@@ -40771,7 +40785,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 10998.97,
+      "price": 10999,
       "listPrice": 16499,
       "cardPrice": null,
       "inStock": true
@@ -40836,7 +40850,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 6999,
+      "price": 7498.99,
       "listPrice": 10999,
       "cardPrice": null,
       "inStock": true
@@ -41096,7 +41110,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 4299,
+      "price": 4499,
       "listPrice": 5999,
       "cardPrice": null,
       "inStock": true
@@ -48981,7 +48995,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 399.01,
+      "price": 499,
       "listPrice": 799,
       "cardPrice": null,
       "inStock": true
@@ -49046,7 +49060,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 549,
+      "price": 599,
       "listPrice": 799,
       "cardPrice": null,
       "inStock": true
@@ -49111,7 +49125,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 999,
+      "price": 1099,
       "listPrice": 1599,
       "cardPrice": null,
       "inStock": true
@@ -49176,7 +49190,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 2199,
+      "price": 2299.01,
       "listPrice": 3199,
       "cardPrice": null,
       "inStock": true
@@ -49241,7 +49255,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 599,
+      "price": 649,
       "listPrice": 1099.01,
       "cardPrice": null,
       "inStock": true
@@ -49306,7 +49320,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 599,
+      "price": 699,
       "listPrice": 1199,
       "cardPrice": null,
       "inStock": true
@@ -49501,7 +49515,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 2099,
+      "price": 2198.98,
       "listPrice": 2999.01,
       "cardPrice": null,
       "inStock": true
@@ -52713,6 +52727,13 @@
       "listPrice": 4199,
       "cardPrice": 1599,
       "inStock": true
+    },
+    {
+      "date": "2026-12-01",
+      "price": 1999,
+      "listPrice": 4199,
+      "cardPrice": null,
+      "inStock": true
     }
   ],
   "falabella:20547844": [
@@ -54623,7 +54644,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 3299,
+      "price": 2399,
       "listPrice": 3299,
       "cardPrice": null,
       "inStock": true
@@ -56309,7 +56330,7 @@
       "price": 699,
       "listPrice": 1099,
       "cardPrice": null,
-      "inStock": true
+      "inStock": false
     }
   ],
   "promart:147836": [
@@ -56374,7 +56395,7 @@
       "price": 799,
       "listPrice": 1299,
       "cardPrice": null,
-      "inStock": true
+      "inStock": false
     }
   ],
   "promart:147833": [
@@ -56569,7 +56590,7 @@
       "price": 1899,
       "listPrice": 3399,
       "cardPrice": null,
-      "inStock": true
+      "inStock": false
     }
   ],
   "promart:160807": [
@@ -59555,7 +59576,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 99,
+      "price": 109,
       "listPrice": 129,
       "cardPrice": null,
       "inStock": true
@@ -62257,7 +62278,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 2599,
+      "price": 2299,
       "listPrice": 2599,
       "cardPrice": null,
       "inStock": true
@@ -62322,7 +62343,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 1029,
+      "price": 709,
       "listPrice": 1029,
       "cardPrice": null,
       "inStock": true
@@ -62452,7 +62473,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 979,
+      "price": 929,
       "listPrice": 979,
       "cardPrice": null,
       "inStock": true
@@ -62517,7 +62538,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 2249,
+      "price": 2049,
       "listPrice": 2249,
       "cardPrice": null,
       "inStock": true
@@ -62582,7 +62603,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 1849,
+      "price": 1759,
       "listPrice": 1849,
       "cardPrice": null,
       "inStock": true
@@ -62647,7 +62668,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 2199,
+      "price": 1599,
       "listPrice": 2199,
       "cardPrice": null,
       "inStock": true
@@ -69117,7 +69138,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 1669,
+      "price": 1999,
       "listPrice": 2799,
       "cardPrice": null,
       "inStock": true
@@ -69182,7 +69203,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 1669,
+      "price": 2399,
       "listPrice": 3499,
       "cardPrice": null,
       "inStock": true
@@ -69822,7 +69843,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 119.4,
+      "price": 139.3,
       "listPrice": 199,
       "cardPrice": null,
       "inStock": true
@@ -72186,7 +72207,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 122.9,
+      "price": 171.9,
       "listPrice": 244.9,
       "cardPrice": null,
       "inStock": true
@@ -72251,7 +72272,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 114.9,
+      "price": 160.9,
       "listPrice": 229.9,
       "cardPrice": null,
       "inStock": true
@@ -72446,7 +72467,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 114.9,
+      "price": 160.9,
       "listPrice": 229.9,
       "cardPrice": null,
       "inStock": true
@@ -72511,7 +72532,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 153.9,
+      "price": 87.9,
       "listPrice": 219.9,
       "cardPrice": null,
       "inStock": true
@@ -72641,7 +72662,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 59.9,
+      "price": 139.9,
       "listPrice": 199.9,
       "cardPrice": null,
       "inStock": true
@@ -72706,7 +72727,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 129.9,
+      "price": 181.9,
       "listPrice": 259.9,
       "cardPrice": null,
       "inStock": true
@@ -72771,7 +72792,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 117.9,
+      "price": 164.9,
       "listPrice": 234.9,
       "cardPrice": null,
       "inStock": true
@@ -72901,7 +72922,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 114.9,
+      "price": 160.9,
       "listPrice": 229.9,
       "cardPrice": null,
       "inStock": true
@@ -73684,6 +73705,13 @@
       "listPrice": 1200,
       "cardPrice": null,
       "inStock": true
+    },
+    {
+      "date": "2026-12-01",
+      "price": 998,
+      "listPrice": 1200,
+      "cardPrice": null,
+      "inStock": true
     }
   ],
   "falabella:114239155": [
@@ -73940,7 +73968,7 @@
       "date": "2026-12-01",
       "price": 569,
       "listPrice": 799,
-      "cardPrice": null,
+      "cardPrice": 539,
       "inStock": true
     }
   ],
@@ -74005,7 +74033,7 @@
       "date": "2026-12-01",
       "price": 499,
       "listPrice": 529,
-      "cardPrice": null,
+      "cardPrice": 479,
       "inStock": true
     }
   ],
@@ -74070,7 +74098,7 @@
       "date": "2026-12-01",
       "price": 1399,
       "listPrice": 1599,
-      "cardPrice": null,
+      "cardPrice": 1349,
       "inStock": true
     }
   ],
@@ -74995,7 +75023,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 1999,
+      "price": 779,
       "listPrice": 1999,
       "cardPrice": null,
       "inStock": true
@@ -81526,7 +81554,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 5299,
+      "price": 5699,
       "listPrice": 6999,
       "cardPrice": null,
       "inStock": true
@@ -84714,7 +84742,7 @@
       "price": 79,
       "listPrice": 158,
       "cardPrice": null,
-      "inStock": true
+      "inStock": false
     }
   ],
   "shopstar:1041967": [
@@ -88477,9 +88505,9 @@
     },
     {
       "date": "2026-12-01",
-      "price": 349.9,
+      "price": 499.9,
       "listPrice": 499.9,
-      "cardPrice": 209.9,
+      "cardPrice": null,
       "inStock": true
     }
   ],
@@ -89185,6 +89213,13 @@
       "listPrice": 939,
       "cardPrice": 549,
       "inStock": true
+    },
+    {
+      "date": "2026-12-01",
+      "price": 699,
+      "listPrice": 939,
+      "cardPrice": null,
+      "inStock": true
     }
   ],
   "falabella:20934187": [
@@ -89376,6 +89411,13 @@
       "price": 4099,
       "listPrice": 6249,
       "cardPrice": 3999,
+      "inStock": true
+    },
+    {
+      "date": "2026-12-01",
+      "price": 4699,
+      "listPrice": 6249,
+      "cardPrice": null,
       "inStock": true
     }
   ],
@@ -90661,10 +90703,10 @@
     },
     {
       "date": "2026-12-01",
-      "price": 371.8,
-      "listPrice": 371.8,
+      "price": 369.8,
+      "listPrice": 369.8,
       "cardPrice": null,
-      "inStock": true
+      "inStock": false
     }
   ],
   "plazavea:100900572": [
@@ -90726,10 +90768,10 @@
     },
     {
       "date": "2026-12-01",
-      "price": 785.3,
-      "listPrice": 785.3,
+      "price": 1479,
+      "listPrice": 1479,
       "cardPrice": null,
-      "inStock": true
+      "inStock": false
     }
   ],
   "falabella:154301461": [
@@ -92249,7 +92291,7 @@
       "date": "2026-12-01",
       "price": 319,
       "listPrice": 399,
-      "cardPrice": null,
+      "cardPrice": 299,
       "inStock": true
     }
   ],
@@ -92314,7 +92356,7 @@
       "date": "2026-12-01",
       "price": 219,
       "listPrice": 229,
-      "cardPrice": null,
+      "cardPrice": 199,
       "inStock": true
     }
   ],
@@ -92444,7 +92486,7 @@
       "date": "2026-12-01",
       "price": 169,
       "listPrice": 185,
-      "cardPrice": null,
+      "cardPrice": 149,
       "inStock": true
     }
   ],
@@ -93025,7 +93067,7 @@
       "price": 899,
       "listPrice": 1399,
       "cardPrice": null,
-      "inStock": true
+      "inStock": false
     }
   ],
   "promart:115733": [
@@ -93688,7 +93730,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 449,
+      "price": 429,
       "listPrice": 449,
       "cardPrice": null,
       "inStock": true
@@ -97532,7 +97574,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 1329,
+      "price": 1259,
       "listPrice": 1329,
       "cardPrice": null,
       "inStock": true
@@ -97597,7 +97639,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 999,
+      "price": 949,
       "listPrice": 999,
       "cardPrice": null,
       "inStock": true
@@ -97662,7 +97704,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 1499,
+      "price": 1439,
       "listPrice": 1499,
       "cardPrice": null,
       "inStock": true
@@ -97727,7 +97769,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 2229,
+      "price": 2029,
       "listPrice": 2229,
       "cardPrice": null,
       "inStock": true
@@ -97792,7 +97834,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 1599,
+      "price": 1529,
       "listPrice": 1599,
       "cardPrice": null,
       "inStock": true
@@ -97857,7 +97899,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 1749,
+      "price": 1619,
       "listPrice": 1749,
       "cardPrice": null,
       "inStock": true
@@ -97922,7 +97964,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 2229,
+      "price": 2099,
       "listPrice": 2229,
       "cardPrice": null,
       "inStock": true
@@ -98637,7 +98679,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 409,
+      "price": 359,
       "listPrice": 409,
       "cardPrice": null,
       "inStock": true
@@ -98702,7 +98744,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 509,
+      "price": 469,
       "listPrice": 509,
       "cardPrice": null,
       "inStock": true
@@ -98767,7 +98809,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 549,
+      "price": 499,
       "listPrice": 549,
       "cardPrice": null,
       "inStock": true
@@ -98832,7 +98874,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 449,
+      "price": 359,
       "listPrice": 449,
       "cardPrice": null,
       "inStock": true
@@ -98897,7 +98939,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 319,
+      "price": 289,
       "listPrice": 319,
       "cardPrice": null,
       "inStock": true
@@ -98962,7 +99004,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 429,
+      "price": 389,
       "listPrice": 429,
       "cardPrice": null,
       "inStock": true
@@ -99027,7 +99069,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 349,
+      "price": 259,
       "listPrice": 349,
       "cardPrice": null,
       "inStock": true
@@ -99092,7 +99134,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 429,
+      "price": 329,
       "listPrice": 429,
       "cardPrice": null,
       "inStock": true
@@ -99182,7 +99224,7 @@
       "date": "2026-12-01",
       "price": 549,
       "listPrice": 769,
-      "cardPrice": null,
+      "cardPrice": 529,
       "inStock": true
     }
   ],
@@ -99247,7 +99289,7 @@
       "date": "2026-12-01",
       "price": 319,
       "listPrice": 389,
-      "cardPrice": null,
+      "cardPrice": 299,
       "inStock": true
     }
   ],
@@ -99312,7 +99354,7 @@
       "date": "2026-12-01",
       "price": 259,
       "listPrice": 329,
-      "cardPrice": null,
+      "cardPrice": 249,
       "inStock": true
     }
   ],
@@ -99377,7 +99419,7 @@
       "date": "2026-12-01",
       "price": 409,
       "listPrice": 569,
-      "cardPrice": null,
+      "cardPrice": 399,
       "inStock": true
     }
   ],
@@ -100753,7 +100795,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 1279,
+      "price": 1299,
       "listPrice": 2529,
       "cardPrice": null,
       "inStock": true
@@ -101094,7 +101136,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 2749,
+      "price": 1479,
       "listPrice": 2749,
       "cardPrice": null,
       "inStock": true
@@ -101400,7 +101442,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 1149,
+      "price": 1159,
       "listPrice": 1949,
       "cardPrice": null,
       "inStock": true
@@ -101530,7 +101572,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 2089,
+      "price": 2109,
       "listPrice": 2399,
       "cardPrice": null,
       "inStock": true
@@ -103296,7 +103338,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 3399,
+      "price": 1699,
       "listPrice": 3399,
       "cardPrice": null,
       "inStock": true
@@ -104652,9 +104694,9 @@
     },
     {
       "date": "2026-12-01",
-      "price": 829,
+      "price": 649,
       "listPrice": 829,
-      "cardPrice": null,
+      "cardPrice": 619,
       "inStock": true
     }
   ],
@@ -104946,7 +104988,7 @@
       "date": "2026-12-01",
       "price": 4299,
       "listPrice": 5199,
-      "cardPrice": null,
+      "cardPrice": 4199,
       "inStock": true
     }
   ],
@@ -111427,7 +111469,7 @@
       "date": "2026-12-01",
       "price": 799,
       "listPrice": 1099,
-      "cardPrice": 729,
+      "cardPrice": 749,
       "inStock": true
     }
   ],
@@ -111492,7 +111534,7 @@
       "date": "2026-12-01",
       "price": 499,
       "listPrice": 569,
-      "cardPrice": null,
+      "cardPrice": 479,
       "inStock": true
     }
   ],
@@ -111557,7 +111599,7 @@
       "date": "2026-12-01",
       "price": 699,
       "listPrice": 899,
-      "cardPrice": 679,
+      "cardPrice": 649,
       "inStock": true
     }
   ],
@@ -111680,7 +111722,7 @@
       "date": "2026-12-01",
       "price": 649,
       "listPrice": 829,
-      "cardPrice": null,
+      "cardPrice": 599,
       "inStock": true
     }
   ],
@@ -111724,7 +111766,7 @@
       "date": "2026-12-01",
       "price": 619,
       "listPrice": 899,
-      "cardPrice": null,
+      "cardPrice": 599,
       "inStock": true
     }
   ],
@@ -111754,7 +111796,7 @@
       "date": "2026-12-01",
       "price": 849,
       "listPrice": 999,
-      "cardPrice": null,
+      "cardPrice": 799,
       "inStock": true
     }
   ],
@@ -112500,7 +112542,7 @@
       "price": 499,
       "listPrice": 579,
       "cardPrice": null,
-      "inStock": true
+      "inStock": false
     }
   ],
   "promart:169968": [
@@ -112630,7 +112672,7 @@
       "price": 549,
       "listPrice": 609,
       "cardPrice": null,
-      "inStock": true
+      "inStock": false
     }
   ],
   "promart:169335": [
@@ -116633,7 +116675,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 699,
+      "price": 769,
       "listPrice": 769,
       "cardPrice": null,
       "inStock": true
@@ -130883,6 +130925,13 @@
       "listPrice": 29,
       "cardPrice": null,
       "inStock": true
+    },
+    {
+      "date": "2026-12-01",
+      "price": 22,
+      "listPrice": 29,
+      "cardPrice": null,
+      "inStock": true
     }
   ],
   "tottus:153065185": [
@@ -132673,7 +132722,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 1498.98,
+      "price": 1499,
       "listPrice": 1499.02,
       "cardPrice": null,
       "inStock": true
@@ -133107,7 +133156,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 2699,
+      "price": 2799,
       "listPrice": 4299,
       "cardPrice": null,
       "inStock": true
@@ -133172,7 +133221,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 349,
+      "price": 379,
       "listPrice": 449,
       "cardPrice": null,
       "inStock": true
@@ -133302,7 +133351,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 1598.99,
+      "price": 1699,
       "listPrice": 2499,
       "cardPrice": null,
       "inStock": true
@@ -133562,7 +133611,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 3499,
+      "price": 3498.99,
       "listPrice": 3799.02,
       "cardPrice": null,
       "inStock": true
@@ -133822,7 +133871,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 1199,
+      "price": 1299,
       "listPrice": 1599,
       "cardPrice": null,
       "inStock": true
@@ -133887,7 +133936,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 1199,
+      "price": 1299,
       "listPrice": 1899,
       "cardPrice": null,
       "inStock": true
@@ -133952,7 +134001,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 1498.98,
+      "price": 1499,
       "listPrice": 1499.02,
       "cardPrice": null,
       "inStock": true
@@ -134013,6 +134062,13 @@
     {
       "date": "2026-11-27",
       "price": 298,
+      "listPrice": 465,
+      "cardPrice": null,
+      "inStock": true
+    },
+    {
+      "date": "2026-12-01",
+      "price": 465,
       "listPrice": 465,
       "cardPrice": null,
       "inStock": true
@@ -136169,7 +136225,7 @@
       "price": 31.9,
       "listPrice": 55,
       "cardPrice": null,
-      "inStock": true
+      "inStock": false
     }
   ],
   "shopstar:1047135": [
@@ -138890,7 +138946,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 1799,
+      "price": 1099,
       "listPrice": 1799,
       "cardPrice": null,
       "inStock": true
@@ -139358,6 +139414,13 @@
       "price": 649,
       "listPrice": 1499,
       "cardPrice": 599,
+      "inStock": true
+    },
+    {
+      "date": "2026-12-01",
+      "price": 749,
+      "listPrice": 1499,
+      "cardPrice": null,
       "inStock": true
     }
   ],
@@ -139855,7 +139918,7 @@
       "date": "2026-12-01",
       "price": 379,
       "listPrice": 599,
-      "cardPrice": null,
+      "cardPrice": 329,
       "inStock": true
     }
   ],
@@ -142201,7 +142264,7 @@
       "date": "2026-12-01",
       "price": 399,
       "listPrice": 449,
-      "cardPrice": null,
+      "cardPrice": 369,
       "inStock": true
     }
   ],
@@ -142266,7 +142329,7 @@
       "date": "2026-12-01",
       "price": 199,
       "listPrice": 269,
-      "cardPrice": null,
+      "cardPrice": 169,
       "inStock": true
     }
   ],
@@ -142461,7 +142524,7 @@
       "date": "2026-12-01",
       "price": 799,
       "listPrice": 929,
-      "cardPrice": null,
+      "cardPrice": 699,
       "inStock": true
     }
   ],
@@ -142549,7 +142612,7 @@
       "date": "2026-12-01",
       "price": 1299,
       "listPrice": 1599,
-      "cardPrice": 899,
+      "cardPrice": 1199,
       "inStock": true
     }
   ],
@@ -142614,7 +142677,7 @@
       "date": "2026-12-01",
       "price": 599,
       "listPrice": 699,
-      "cardPrice": null,
+      "cardPrice": 549,
       "inStock": true
     }
   ],
@@ -142804,7 +142867,7 @@
       "date": "2026-12-01",
       "price": 949,
       "listPrice": 1499,
-      "cardPrice": null,
+      "cardPrice": 899,
       "inStock": true
     }
   ],
@@ -145551,7 +145614,7 @@
       "price": 729,
       "listPrice": 1619,
       "cardPrice": null,
-      "inStock": true
+      "inStock": false
     }
   ],
   "promart:9990054": [
@@ -145746,7 +145809,7 @@
       "price": 269,
       "listPrice": 499,
       "cardPrice": null,
-      "inStock": true
+      "inStock": false
     }
   ],
   "promart:169027": [
@@ -145811,7 +145874,7 @@
       "price": 119,
       "listPrice": 229,
       "cardPrice": null,
-      "inStock": true
+      "inStock": false
     }
   ],
   "promart:144432": [
@@ -145941,7 +146004,7 @@
       "price": 129.9,
       "listPrice": 189,
       "cardPrice": null,
-      "inStock": true
+      "inStock": false
     }
   ],
   "promart:164447": [
@@ -147914,7 +147977,7 @@
       "price": 89.9,
       "listPrice": 219.9,
       "cardPrice": null,
-      "inStock": true
+      "inStock": false
     }
   ],
   "promart:116551": [
@@ -150251,7 +150314,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 349,
+      "price": 399,
       "listPrice": 599,
       "cardPrice": null,
       "inStock": true
@@ -154219,7 +154282,7 @@
       "price": 2299,
       "listPrice": 2599,
       "cardPrice": null,
-      "inStock": true
+      "inStock": false
     }
   ],
   "shopstar:16380205": [
@@ -156101,7 +156164,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 1299,
+      "price": 899,
       "listPrice": 1299,
       "cardPrice": null,
       "inStock": true
@@ -156166,7 +156229,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 1099,
+      "price": 809,
       "listPrice": 1099,
       "cardPrice": null,
       "inStock": true
@@ -156231,7 +156294,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 1599,
+      "price": 1139,
       "listPrice": 1599,
       "cardPrice": null,
       "inStock": true
@@ -156296,7 +156359,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 999,
+      "price": 909,
       "listPrice": 999,
       "cardPrice": null,
       "inStock": true
@@ -156816,7 +156879,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 71.94,
+      "price": 59.95,
       "listPrice": 119.9,
       "cardPrice": null,
       "inStock": true
@@ -156881,9 +156944,9 @@
     },
     {
       "date": "2026-12-01",
-      "price": 14.94,
+      "price": 12.45,
       "listPrice": 24.9,
-      "cardPrice": 13.45,
+      "cardPrice": 11.21,
       "inStock": true
     }
   ],
@@ -156946,9 +157009,9 @@
     },
     {
       "date": "2026-12-01",
-      "price": 14.94,
+      "price": 12.45,
       "listPrice": 24.9,
-      "cardPrice": 13.45,
+      "cardPrice": 11.21,
       "inStock": true
     }
   ],
@@ -157011,9 +157074,9 @@
     },
     {
       "date": "2026-12-01",
-      "price": 14.94,
+      "price": 12.45,
       "listPrice": 24.9,
-      "cardPrice": 13.45,
+      "cardPrice": 11.21,
       "inStock": true
     }
   ],
@@ -157141,7 +157204,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 2399,
+      "price": 2019,
       "listPrice": 2399,
       "cardPrice": null,
       "inStock": true
@@ -157206,7 +157269,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 149.4,
+      "price": 124.5,
       "listPrice": 249,
       "cardPrice": null,
       "inStock": true
@@ -157726,7 +157789,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 1799,
+      "price": 1609,
       "listPrice": 1799,
       "cardPrice": null,
       "inStock": true
@@ -158451,7 +158514,7 @@
       "date": "2026-12-01",
       "price": 214.9,
       "listPrice": 229.9,
-      "cardPrice": 199.9,
+      "cardPrice": null,
       "inStock": true
     }
   ],
@@ -159640,9 +159703,9 @@
     },
     {
       "date": "2026-12-01",
-      "price": 499.9,
+      "price": 549.9,
       "listPrice": 699.9,
-      "cardPrice": 449.9,
+      "cardPrice": 499.9,
       "inStock": true
     }
   ],
@@ -162574,7 +162637,7 @@
       "price": 89.9,
       "listPrice": 149,
       "cardPrice": null,
-      "inStock": true
+      "inStock": false
     }
   ],
   "promart:10077": [
@@ -162964,7 +163027,7 @@
       "price": 209,
       "listPrice": 434,
       "cardPrice": null,
-      "inStock": true
+      "inStock": false
     }
   ],
   "promart:159878": [
@@ -166211,7 +166274,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 1309,
+      "price": 1399,
       "listPrice": 1719,
       "cardPrice": null,
       "inStock": true
@@ -170853,7 +170916,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 1799,
+      "price": 1699,
       "listPrice": 1799,
       "cardPrice": null,
       "inStock": true
@@ -170918,7 +170981,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 2399,
+      "price": 2299,
       "listPrice": 2399,
       "cardPrice": null,
       "inStock": true
@@ -173253,6 +173316,13 @@
       "listPrice": 39.9,
       "cardPrice": null,
       "inStock": true
+    },
+    {
+      "date": "2026-12-01",
+      "price": 23.8,
+      "listPrice": 39.9,
+      "cardPrice": null,
+      "inStock": true
     }
   ],
   "plazavea:101129094": [
@@ -173769,7 +173839,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 114.9,
+      "price": 91.9,
       "listPrice": 229.9,
       "cardPrice": null,
       "inStock": true
@@ -173899,7 +173969,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 99.9,
+      "price": 139.9,
       "listPrice": 199.9,
       "cardPrice": null,
       "inStock": true
@@ -173964,7 +174034,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 117.9,
+      "price": 164.9,
       "listPrice": 234.9,
       "cardPrice": null,
       "inStock": true
@@ -174001,7 +174071,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 99.9,
+      "price": 139.9,
       "listPrice": 199.9,
       "cardPrice": null,
       "inStock": true
@@ -174131,7 +174201,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 114.9,
+      "price": 160.9,
       "listPrice": 229.9,
       "cardPrice": null,
       "inStock": true
@@ -186225,7 +186295,7 @@
       "date": "2026-12-01",
       "price": 209,
       "listPrice": 279.9,
-      "cardPrice": 174.9,
+      "cardPrice": 197.9,
       "inStock": true
     }
   ],
@@ -187986,6 +188056,13 @@
       "price": 1899,
       "listPrice": 2500,
       "cardPrice": 1749,
+      "inStock": true
+    },
+    {
+      "date": "2026-12-01",
+      "price": 1899,
+      "listPrice": 2500,
+      "cardPrice": null,
       "inStock": true
     }
   ],
@@ -207986,6 +208063,13 @@
       "listPrice": 79,
       "cardPrice": null,
       "inStock": true
+    },
+    {
+      "date": "2026-12-01",
+      "price": 69,
+      "listPrice": 79,
+      "cardPrice": null,
+      "inStock": true
     }
   ],
   "falabella:21436295": [
@@ -211368,7 +211452,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 899,
+      "price": 449,
       "listPrice": 899,
       "cardPrice": null,
       "inStock": true
@@ -215107,7 +215191,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 181.3,
+      "price": 259,
       "listPrice": 259,
       "cardPrice": null,
       "inStock": true
@@ -215183,7 +215267,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 114.9,
+      "price": 160.9,
       "listPrice": 229.9,
       "cardPrice": null,
       "inStock": true
@@ -216069,6 +216153,13 @@
       "listPrice": 2299,
       "cardPrice": null,
       "inStock": true
+    },
+    {
+      "date": "2026-12-01",
+      "price": 1549,
+      "listPrice": 2299,
+      "cardPrice": null,
+      "inStock": true
     }
   ],
   "falabella:157572146": [
@@ -216331,6 +216422,13 @@
     },
     {
       "date": "2026-11-30",
+      "price": 2279,
+      "listPrice": 2899,
+      "cardPrice": null,
+      "inStock": true
+    },
+    {
+      "date": "2026-12-01",
       "price": 2279,
       "listPrice": 2899,
       "cardPrice": null,
@@ -216855,7 +216953,7 @@
       "date": "2026-12-01",
       "price": 2349,
       "listPrice": 3449,
-      "cardPrice": null,
+      "cardPrice": 2299,
       "inStock": true
     }
   ],
@@ -216885,7 +216983,7 @@
       "date": "2026-12-01",
       "price": 2499,
       "listPrice": 3239,
-      "cardPrice": null,
+      "cardPrice": 2399,
       "inStock": true
     }
   ],
@@ -216943,7 +217041,7 @@
       "date": "2026-12-01",
       "price": 1999,
       "listPrice": 2999,
-      "cardPrice": null,
+      "cardPrice": 1969,
       "inStock": true
     }
   ],
@@ -216973,7 +217071,7 @@
       "date": "2026-12-01",
       "price": 4899,
       "listPrice": 5999,
-      "cardPrice": null,
+      "cardPrice": 4799,
       "inStock": true
     }
   ],
@@ -217570,10 +217668,10 @@
     },
     {
       "date": "2026-12-01",
-      "price": 79,
-      "listPrice": 139,
+      "price": 119,
+      "listPrice": 119,
       "cardPrice": null,
-      "inStock": true
+      "inStock": false
     }
   ],
   "plazavea:101633360": [
@@ -218555,7 +218653,7 @@
       "price": 79,
       "listPrice": 139,
       "cardPrice": null,
-      "inStock": true
+      "inStock": false
     }
   ],
   "oechsle:1001269286": [
@@ -221112,7 +221210,7 @@
       "price": 199.99,
       "listPrice": 441,
       "cardPrice": null,
-      "inStock": true
+      "inStock": false
     }
   ],
   "coolbox:100446581": [
@@ -227056,7 +227154,7 @@
       "price": 36,
       "listPrice": 46,
       "cardPrice": null,
-      "inStock": false
+      "inStock": true
     }
   ],
   "plazavea:101816491": [
@@ -227114,7 +227212,7 @@
       "price": 36,
       "listPrice": 46,
       "cardPrice": null,
-      "inStock": false
+      "inStock": true
     }
   ],
   "oechsle:3115839": [
@@ -241193,7 +241291,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 239,
+      "price": 199,
       "listPrice": 279,
       "cardPrice": null,
       "inStock": true
@@ -241383,6 +241481,13 @@
     },
     {
       "date": "2026-11-25",
+      "price": 209,
+      "listPrice": 399,
+      "cardPrice": null,
+      "inStock": true
+    },
+    {
+      "date": "2026-12-01",
       "price": 209,
       "listPrice": 399,
       "cardPrice": null,
@@ -243907,6 +244012,13 @@
     {
       "date": "2026-11-30",
       "price": 19.95,
+      "listPrice": 39.9,
+      "cardPrice": null,
+      "inStock": true
+    },
+    {
+      "date": "2026-12-01",
+      "price": 24.9,
       "listPrice": 39.9,
       "cardPrice": null,
       "inStock": true
@@ -249443,7 +249555,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 8999,
+      "price": 9999,
       "listPrice": 13999,
       "cardPrice": null,
       "inStock": true
@@ -249968,7 +250080,7 @@
       "price": 1399,
       "listPrice": 2599,
       "cardPrice": null,
-      "inStock": true
+      "inStock": false
     }
   ],
   "shopstar:1206340": [
@@ -250735,7 +250847,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 2999.01,
+      "price": 2699,
       "listPrice": 3299,
       "cardPrice": null,
       "inStock": true
@@ -267447,7 +267559,7 @@
       "date": "2026-12-01",
       "price": 2649,
       "listPrice": 3999,
-      "cardPrice": null,
+      "cardPrice": 2599,
       "inStock": true
     }
   ],
@@ -267505,7 +267617,7 @@
       "date": "2026-12-01",
       "price": 2599,
       "listPrice": 3599,
-      "cardPrice": null,
+      "cardPrice": 2549,
       "inStock": true
     }
   ],
@@ -267686,6 +267798,13 @@
       "listPrice": 2899,
       "cardPrice": null,
       "inStock": true
+    },
+    {
+      "date": "2026-12-01",
+      "price": 2199,
+      "listPrice": 2899,
+      "cardPrice": null,
+      "inStock": true
     }
   ],
   "falabella:157169033": [
@@ -267846,7 +267965,7 @@
       "date": "2026-12-01",
       "price": 1199,
       "listPrice": 1299,
-      "cardPrice": null,
+      "cardPrice": 1149,
       "inStock": true
     }
   ],
@@ -267993,6 +268112,13 @@
     {
       "date": "2026-11-30",
       "price": 849,
+      "listPrice": 999,
+      "cardPrice": null,
+      "inStock": true
+    },
+    {
+      "date": "2026-12-01",
+      "price": 869,
       "listPrice": 999,
       "cardPrice": null,
       "inStock": true
@@ -268418,11 +268544,25 @@
       "listPrice": 2899,
       "cardPrice": null,
       "inStock": true
+    },
+    {
+      "date": "2026-12-01",
+      "price": 2199,
+      "listPrice": 2899,
+      "cardPrice": null,
+      "inStock": true
     }
   ],
   "falabella:153423331": [
     {
       "date": "2026-11-24",
+      "price": 499,
+      "listPrice": 599,
+      "cardPrice": null,
+      "inStock": true
+    },
+    {
+      "date": "2026-12-01",
       "price": 499,
       "listPrice": 599,
       "cardPrice": null,
@@ -268552,6 +268692,13 @@
   "falabella:115232693": [
     {
       "date": "2026-11-24",
+      "price": 119.9,
+      "listPrice": 212,
+      "cardPrice": null,
+      "inStock": true
+    },
+    {
+      "date": "2026-12-01",
       "price": 119.9,
       "listPrice": 212,
       "cardPrice": null,
@@ -269310,7 +269457,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 169,
+      "price": 229,
       "listPrice": 229,
       "cardPrice": null,
       "inStock": true
@@ -270864,7 +271011,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 399,
+      "price": 349,
       "listPrice": 399,
       "cardPrice": null,
       "inStock": true
@@ -274411,6 +274558,13 @@
       "listPrice": 399,
       "cardPrice": null,
       "inStock": true
+    },
+    {
+      "date": "2026-12-01",
+      "price": 299,
+      "listPrice": 399,
+      "cardPrice": 283.9,
+      "inStock": true
     }
   ],
   "falabella:130880375": [
@@ -274599,7 +274753,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 1699,
+      "price": 1239,
       "listPrice": 1699,
       "cardPrice": null,
       "inStock": true
@@ -274873,6 +275027,13 @@
     },
     {
       "date": "2026-11-30",
+      "price": 2499,
+      "listPrice": 2999,
+      "cardPrice": null,
+      "inStock": true
+    },
+    {
+      "date": "2026-12-01",
       "price": 2499,
       "listPrice": 2999,
       "cardPrice": null,
@@ -284076,6 +284237,13 @@
       "listPrice": 589,
       "cardPrice": 369,
       "inStock": true
+    },
+    {
+      "date": "2026-12-01",
+      "price": 589,
+      "listPrice": 589,
+      "cardPrice": null,
+      "inStock": true
     }
   ],
   "coolbox:100441024": [
@@ -284241,7 +284409,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 1999,
+      "price": 1599,
       "listPrice": 1999,
       "cardPrice": null,
       "inStock": true
@@ -289943,7 +290111,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 95.9,
+      "price": 167.9,
       "listPrice": 239.9,
       "cardPrice": null,
       "inStock": true
@@ -290045,7 +290213,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 95.9,
+      "price": 89.9,
       "listPrice": 239.9,
       "cardPrice": null,
       "inStock": true
@@ -295043,7 +295211,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 124.9,
+      "price": 174.9,
       "listPrice": 249.9,
       "cardPrice": null,
       "inStock": true
@@ -295094,7 +295262,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 124.9,
+      "price": 174.9,
       "listPrice": 249.9,
       "cardPrice": null,
       "inStock": true
@@ -295145,7 +295313,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 129.9,
+      "price": 181.9,
       "listPrice": 259.9,
       "cardPrice": null,
       "inStock": true
@@ -301180,7 +301348,7 @@
       "price": 69,
       "listPrice": 99,
       "cardPrice": null,
-      "inStock": true
+      "inStock": false
     }
   ],
   "falabella:144856682": [
@@ -302987,7 +303155,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 1899,
+      "price": 1719,
       "listPrice": 1899,
       "cardPrice": null,
       "inStock": true
@@ -303038,7 +303206,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 1699,
+      "price": 1519,
       "listPrice": 1699,
       "cardPrice": null,
       "inStock": true
@@ -303140,7 +303308,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 2199,
+      "price": 2029,
       "listPrice": 2199,
       "cardPrice": null,
       "inStock": true
@@ -303191,7 +303359,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 4399,
+      "price": 4199,
       "listPrice": 4399,
       "cardPrice": null,
       "inStock": true
@@ -303449,7 +303617,7 @@
       "price": 549,
       "listPrice": 899,
       "cardPrice": null,
-      "inStock": false
+      "inStock": true
     }
   ],
   "shopstar:1035399": [
@@ -303905,7 +304073,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 3649,
+      "price": 3449,
       "listPrice": 3649,
       "cardPrice": null,
       "inStock": true
@@ -303956,7 +304124,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 399.01,
+      "price": 398.99,
       "listPrice": 769,
       "cardPrice": null,
       "inStock": true
@@ -305435,7 +305603,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 399.01,
+      "price": 549,
       "listPrice": 899,
       "cardPrice": null,
       "inStock": true
@@ -305642,7 +305810,7 @@
       "price": 3869,
       "listPrice": 3869,
       "cardPrice": null,
-      "inStock": false
+      "inStock": true
     }
   ],
   "plazavea:101400112": [
@@ -316797,7 +316965,7 @@
       "date": "2026-12-01",
       "price": 379,
       "listPrice": 499,
-      "cardPrice": 329,
+      "cardPrice": 349,
       "inStock": true
     }
   ],
@@ -322696,7 +322864,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 1529,
+      "price": 1569,
       "listPrice": 2499,
       "cardPrice": null,
       "inStock": true
@@ -322867,9 +323035,9 @@
     },
     {
       "date": "2026-12-01",
-      "price": 699,
+      "price": 499,
       "listPrice": 699,
-      "cardPrice": null,
+      "cardPrice": 479,
       "inStock": true
     }
   ],
@@ -324070,7 +324238,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 1179,
+      "price": 1399,
       "listPrice": 1799,
       "cardPrice": null,
       "inStock": true
@@ -330750,8 +330918,8 @@
     },
     {
       "date": "2026-12-01",
-      "price": 57.9,
-      "listPrice": 99.5,
+      "price": 96.5,
+      "listPrice": 96.5,
       "cardPrice": null,
       "inStock": true
     }
@@ -332538,7 +332706,7 @@
       "price": 259,
       "listPrice": 349,
       "cardPrice": null,
-      "inStock": true
+      "inStock": false
     }
   ],
   "carsa:7752": [
@@ -334014,10 +334182,10 @@
     },
     {
       "date": "2026-12-01",
-      "price": 2924,
+      "price": 3249,
       "listPrice": 3249,
       "cardPrice": null,
-      "inStock": true
+      "inStock": false
     }
   ],
   "plazavea:101668119": [
@@ -341813,7 +341981,7 @@
       "price": 699,
       "listPrice": 699,
       "cardPrice": null,
-      "inStock": true
+      "inStock": false
     }
   ],
   "shopstar:1405851": [
@@ -343136,7 +343304,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 26.9,
+      "price": 22.5,
       "listPrice": 26.9,
       "cardPrice": null,
       "inStock": true
@@ -343238,8 +343406,8 @@
     },
     {
       "date": "2026-12-01",
-      "price": 22.5,
-      "listPrice": 22.5,
+      "price": 16.28,
+      "listPrice": 21.7,
       "cardPrice": null,
       "inStock": true
     }
@@ -343289,7 +343457,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 52.9,
+      "price": 49.8,
       "listPrice": 66.4,
       "cardPrice": null,
       "inStock": true
@@ -343757,8 +343925,8 @@
     },
     {
       "date": "2026-12-01",
-      "price": 19.9,
-      "listPrice": 19.9,
+      "price": 20.5,
+      "listPrice": 20.5,
       "cardPrice": null,
       "inStock": true
     }
@@ -344573,8 +344741,8 @@
     },
     {
       "date": "2026-12-01",
-      "price": 16.9,
-      "listPrice": 16.9,
+      "price": 23.9,
+      "listPrice": 23.9,
       "cardPrice": null,
       "inStock": true
     }
@@ -348470,7 +348638,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 299.9,
+      "price": 329.9,
       "listPrice": 599,
       "cardPrice": null,
       "inStock": true
@@ -352232,10 +352400,10 @@
     },
     {
       "date": "2026-12-01",
-      "price": 399,
+      "price": 215,
       "listPrice": 399,
       "cardPrice": null,
-      "inStock": false
+      "inStock": true
     }
   ],
   "plazavea:101997932": [
@@ -363703,9 +363871,9 @@
     },
     {
       "date": "2026-12-01",
-      "price": 1399,
+      "price": 1199,
       "listPrice": 1399,
-      "cardPrice": null,
+      "cardPrice": 1099,
       "inStock": true
     }
   ],
@@ -363731,6 +363899,13 @@
       "price": 189.9,
       "listPrice": 199.9,
       "cardPrice": 169.9,
+      "inStock": true
+    },
+    {
+      "date": "2026-12-01",
+      "price": 199.9,
+      "listPrice": 199.9,
+      "cardPrice": null,
       "inStock": true
     }
   ],
@@ -365386,7 +365561,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 1179,
+      "price": 1399,
       "listPrice": 1799,
       "cardPrice": null,
       "inStock": true
@@ -366834,7 +367009,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 159,
+      "price": 189,
       "listPrice": 189,
       "cardPrice": null,
       "inStock": true
@@ -368259,7 +368434,7 @@
       "price": 3199,
       "listPrice": 5299,
       "cardPrice": null,
-      "inStock": false
+      "inStock": true
     }
   ],
   "shopstar:1177342": [
@@ -368879,7 +369054,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 999,
+      "price": 494,
       "listPrice": 999,
       "cardPrice": null,
       "inStock": true
@@ -369579,7 +369754,7 @@
       "date": "2026-12-01",
       "price": 189,
       "listPrice": 309,
-      "cardPrice": 169.9,
+      "cardPrice": null,
       "inStock": true
     }
   ],
@@ -373209,7 +373384,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 183.92,
+      "price": 229.9,
       "listPrice": 229.9,
       "cardPrice": null,
       "inStock": true
@@ -374121,6 +374296,13 @@
       "listPrice": 79.9,
       "cardPrice": null,
       "inStock": true
+    },
+    {
+      "date": "2026-12-01",
+      "price": 63.92,
+      "listPrice": 79.9,
+      "cardPrice": null,
+      "inStock": true
     }
   ],
   "falabella:883646833": [
@@ -374557,6 +374739,13 @@
       "listPrice": 59.9,
       "cardPrice": null,
       "inStock": true
+    },
+    {
+      "date": "2026-12-01",
+      "price": 59.9,
+      "listPrice": 59.9,
+      "cardPrice": null,
+      "inStock": true
     }
   ],
   "falabella:143684892": [
@@ -374775,6 +374964,13 @@
     {
       "date": "2026-11-26",
       "price": 111.93,
+      "listPrice": 159.9,
+      "cardPrice": null,
+      "inStock": true
+    },
+    {
+      "date": "2026-12-01",
+      "price": 159.9,
       "listPrice": 159.9,
       "cardPrice": null,
       "inStock": true
@@ -375329,6 +375525,13 @@
     {
       "date": "2026-11-30",
       "price": 338.31,
+      "listPrice": 729.9,
+      "cardPrice": null,
+      "inStock": true
+    },
+    {
+      "date": "2026-12-01",
+      "price": 375.9,
       "listPrice": 729.9,
       "cardPrice": null,
       "inStock": true
@@ -375986,7 +376189,7 @@
       "date": "2026-12-01",
       "price": 209.9,
       "listPrice": 262,
-      "cardPrice": 189.9,
+      "cardPrice": null,
       "inStock": true
     }
   ],
@@ -376302,7 +376505,7 @@
       "date": "2026-12-01",
       "price": 999,
       "listPrice": 1199,
-      "cardPrice": null,
+      "cardPrice": 949,
       "inStock": true
     }
   ],
@@ -376803,9 +377006,9 @@
     },
     {
       "date": "2026-12-01",
-      "price": 799,
+      "price": 649,
       "listPrice": 799,
-      "cardPrice": 569,
+      "cardPrice": 619,
       "inStock": true
     }
   ],
@@ -377839,6 +378042,13 @@
     },
     {
       "date": "2026-11-29",
+      "price": 99.9,
+      "listPrice": 99.9,
+      "cardPrice": null,
+      "inStock": true
+    },
+    {
+      "date": "2026-12-01",
       "price": 99.9,
       "listPrice": 99.9,
       "cardPrice": null,
@@ -379126,7 +379336,7 @@
       "date": "2026-12-01",
       "price": 479,
       "listPrice": 739,
-      "cardPrice": 399,
+      "cardPrice": null,
       "inStock": true
     }
   ],
@@ -380853,7 +381063,7 @@
       "date": "2026-12-01",
       "price": 479,
       "listPrice": 739,
-      "cardPrice": 399,
+      "cardPrice": null,
       "inStock": true
     }
   ],
@@ -381177,6 +381387,13 @@
     },
     {
       "date": "2026-11-30",
+      "price": 479,
+      "listPrice": 699,
+      "cardPrice": null,
+      "inStock": true
+    },
+    {
+      "date": "2026-12-01",
       "price": 479,
       "listPrice": 699,
       "cardPrice": null,
@@ -384289,7 +384506,7 @@
       "date": "2026-12-01",
       "price": 1349,
       "listPrice": 2099,
-      "cardPrice": null,
+      "cardPrice": 1299,
       "inStock": true
     }
   ],
@@ -384319,7 +384536,7 @@
       "date": "2026-12-01",
       "price": 1299,
       "listPrice": 1950,
-      "cardPrice": null,
+      "cardPrice": 1199,
       "inStock": true
     }
   ],
@@ -386565,7 +386782,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 949,
+      "price": 849,
       "listPrice": 949,
       "cardPrice": null,
       "inStock": true
@@ -390102,6 +390319,13 @@
       "listPrice": 99,
       "cardPrice": null,
       "inStock": true
+    },
+    {
+      "date": "2026-12-01",
+      "price": 99,
+      "listPrice": 99,
+      "cardPrice": null,
+      "inStock": true
     }
   ],
   "falabella:143288365": [
@@ -390398,7 +390622,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 89.95,
+      "price": 179.9,
       "listPrice": 179.9,
       "cardPrice": null,
       "inStock": true
@@ -391070,6 +391294,13 @@
       "listPrice": 149,
       "cardPrice": null,
       "inStock": true
+    },
+    {
+      "date": "2026-12-01",
+      "price": 69,
+      "listPrice": 149,
+      "cardPrice": null,
+      "inStock": true
     }
   ],
   "falabella:119290381": [
@@ -391558,7 +391789,7 @@
       "date": "2026-12-01",
       "price": 1599,
       "listPrice": 1649,
-      "cardPrice": null,
+      "cardPrice": 1499,
       "inStock": true
     }
   ],
@@ -391982,7 +392213,7 @@
       "price": 1899,
       "listPrice": 3399,
       "cardPrice": null,
-      "inStock": true
+      "inStock": false
     }
   ],
   "oechsle:2676552": [
@@ -392826,7 +393057,7 @@
       "date": "2026-12-01",
       "price": 209.9,
       "listPrice": 262,
-      "cardPrice": 189.9,
+      "cardPrice": null,
       "inStock": true
     }
   ],
@@ -392870,7 +393101,7 @@
       "date": "2026-12-01",
       "price": 209.9,
       "listPrice": 262,
-      "cardPrice": 189.9,
+      "cardPrice": null,
       "inStock": true
     }
   ],
@@ -392914,7 +393145,7 @@
       "date": "2026-12-01",
       "price": 105.9,
       "listPrice": 130,
-      "cardPrice": 99.9,
+      "cardPrice": null,
       "inStock": true
     }
   ],
@@ -392958,7 +393189,7 @@
       "date": "2026-12-01",
       "price": 201.9,
       "listPrice": 260,
-      "cardPrice": 179.9,
+      "cardPrice": null,
       "inStock": true
     }
   ],
@@ -393739,8 +393970,8 @@
     },
     {
       "date": "2026-12-01",
-      "price": 1179,
-      "listPrice": 1399,
+      "price": 1399,
+      "listPrice": 1999,
       "cardPrice": null,
       "inStock": true
     }
@@ -393910,7 +394141,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 99.9,
+      "price": 59.94,
       "listPrice": 99.9,
       "cardPrice": null,
       "inStock": true
@@ -395428,8 +395659,8 @@
     },
     {
       "date": "2026-12-01",
-      "price": 1179,
-      "listPrice": 1399,
+      "price": 1399,
+      "listPrice": 1999,
       "cardPrice": null,
       "inStock": true
     }
@@ -398769,6 +399000,13 @@
       "listPrice": 199,
       "cardPrice": null,
       "inStock": true
+    },
+    {
+      "date": "2026-12-01",
+      "price": 79.9,
+      "listPrice": 199,
+      "cardPrice": null,
+      "inStock": true
     }
   ],
   "oechsle:1001998721": [
@@ -399772,6 +400010,13 @@
       "listPrice": 250,
       "cardPrice": null,
       "inStock": true
+    },
+    {
+      "date": "2026-12-01",
+      "price": 159.9,
+      "listPrice": 250,
+      "cardPrice": null,
+      "inStock": true
     }
   ],
   "tottus:151947239": [
@@ -400305,6 +400550,13 @@
     },
     {
       "date": "2026-11-30",
+      "price": 159.9,
+      "listPrice": 250,
+      "cardPrice": null,
+      "inStock": true
+    },
+    {
+      "date": "2026-12-01",
       "price": 159.9,
       "listPrice": 250,
       "cardPrice": null,
@@ -402418,7 +402670,7 @@
       "price": 171.6,
       "listPrice": 429,
       "cardPrice": null,
-      "inStock": true
+      "inStock": false
     }
   ],
   "shopstar:16597970": [
@@ -404241,7 +404493,7 @@
       "price": 36,
       "listPrice": 46,
       "cardPrice": null,
-      "inStock": true
+      "inStock": false
     }
   ],
   "plazavea:102207583": [
@@ -405843,6 +406095,13 @@
     },
     {
       "date": "2026-11-27",
+      "price": 230,
+      "listPrice": 400,
+      "cardPrice": null,
+      "inStock": true
+    },
+    {
+      "date": "2026-12-01",
       "price": 230,
       "listPrice": 400,
       "cardPrice": null,
@@ -409548,6 +409807,13 @@
       "listPrice": 499,
       "cardPrice": null,
       "inStock": true
+    },
+    {
+      "date": "2026-12-01",
+      "price": 479,
+      "listPrice": 499,
+      "cardPrice": null,
+      "inStock": true
     }
   ],
   "falabella:147187103": [
@@ -410981,7 +411247,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 39.95,
+      "price": 79.9,
       "listPrice": 79.9,
       "cardPrice": null,
       "inStock": true
@@ -411018,7 +411284,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 139.5,
+      "price": 195.3,
       "listPrice": 279,
       "cardPrice": null,
       "inStock": true
@@ -411255,6 +411521,13 @@
   "falabella:155225101": [
     {
       "date": "2026-11-27",
+      "price": 49,
+      "listPrice": 99,
+      "cardPrice": null,
+      "inStock": true
+    },
+    {
+      "date": "2026-12-01",
       "price": 49,
       "listPrice": 99,
       "cardPrice": null,
@@ -411806,7 +412079,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 699,
+      "price": 799.9,
       "listPrice": 799.9,
       "cardPrice": 659,
       "inStock": true
@@ -414155,7 +414428,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 599,
+      "price": 699,
       "listPrice": 1299,
       "cardPrice": null,
       "inStock": true
@@ -419818,7 +420091,7 @@
       "price": 1999,
       "listPrice": 1999,
       "cardPrice": null,
-      "inStock": true
+      "inStock": false
     }
   ],
   "falabella:127176533": [
@@ -421697,7 +421970,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 79.9,
+      "price": 39.95,
       "listPrice": 79.9,
       "cardPrice": null,
       "inStock": true
@@ -423114,7 +423387,7 @@
       "price": 129.9,
       "listPrice": 129.9,
       "cardPrice": null,
-      "inStock": true
+      "inStock": false
     }
   ],
   "falabella:20815356": [
@@ -423807,7 +424080,7 @@
       "date": "2026-12-01",
       "price": 189,
       "listPrice": 309,
-      "cardPrice": 169.9,
+      "cardPrice": null,
       "inStock": true
     }
   ],
@@ -424677,6 +424950,13 @@
       "listPrice": 99.9,
       "cardPrice": null,
       "inStock": true
+    },
+    {
+      "date": "2026-12-01",
+      "price": 79.92,
+      "listPrice": 99.9,
+      "cardPrice": null,
+      "inStock": true
     }
   ],
   "falabella:145284273": [
@@ -425105,6 +425385,13 @@
     },
     {
       "date": "2026-11-30",
+      "price": 155,
+      "listPrice": 250,
+      "cardPrice": null,
+      "inStock": true
+    },
+    {
+      "date": "2026-12-01",
       "price": 155,
       "listPrice": 250,
       "cardPrice": null,
@@ -428520,7 +428807,7 @@
       "date": "2026-12-01",
       "price": 2299,
       "listPrice": 2549,
-      "cardPrice": 2099,
+      "cardPrice": null,
       "inStock": true
     }
   ],
@@ -429114,7 +429401,7 @@
       "date": "2026-12-01",
       "price": 1799,
       "listPrice": 3299,
-      "cardPrice": 1779,
+      "cardPrice": null,
       "inStock": true
     }
   ],
@@ -429336,7 +429623,7 @@
       "date": "2026-12-01",
       "price": 1799,
       "listPrice": 3299,
-      "cardPrice": 1779,
+      "cardPrice": null,
       "inStock": true
     }
   ],
@@ -430264,7 +430551,7 @@
       "date": "2026-12-01",
       "price": 201.9,
       "listPrice": 260,
-      "cardPrice": 179.9,
+      "cardPrice": null,
       "inStock": true
     }
   ],
@@ -430537,6 +430824,13 @@
       "listPrice": 69.9,
       "cardPrice": null,
       "inStock": true
+    },
+    {
+      "date": "2026-12-01",
+      "price": 69.9,
+      "listPrice": 69.9,
+      "cardPrice": null,
+      "inStock": true
     }
   ],
   "falabella:156391269": [
@@ -430549,6 +430843,13 @@
     },
     {
       "date": "2026-11-30",
+      "price": 105.9,
+      "listPrice": 190,
+      "cardPrice": null,
+      "inStock": true
+    },
+    {
+      "date": "2026-12-01",
       "price": 105.9,
       "listPrice": 190,
       "cardPrice": null,
@@ -431601,7 +431902,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 1199,
+      "price": 1299,
       "listPrice": 1899,
       "cardPrice": null,
       "inStock": true
@@ -431944,6 +432245,13 @@
       "listPrice": 899,
       "cardPrice": null,
       "inStock": true
+    },
+    {
+      "date": "2026-12-01",
+      "price": 559,
+      "listPrice": 899,
+      "cardPrice": null,
+      "inStock": true
     }
   ],
   "falabella:146177888": [
@@ -431956,6 +432264,13 @@
     },
     {
       "date": "2026-11-30",
+      "price": 699,
+      "listPrice": 1119,
+      "cardPrice": null,
+      "inStock": true
+    },
+    {
+      "date": "2026-12-01",
       "price": 699,
       "listPrice": 1119,
       "cardPrice": null,
@@ -432446,7 +432761,7 @@
       "date": "2026-12-01",
       "price": 1829,
       "listPrice": 2099,
-      "cardPrice": null,
+      "cardPrice": 1799,
       "inStock": true
     }
   ],
@@ -432460,7 +432775,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 129.9,
+      "price": 181.9,
       "listPrice": 259.9,
       "cardPrice": null,
       "inStock": true
@@ -432815,7 +433130,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 3629,
+      "price": 2949,
       "listPrice": 3629,
       "cardPrice": null,
       "inStock": true
@@ -432863,7 +433178,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 1949,
+      "price": 1499,
       "listPrice": 1949,
       "cardPrice": null,
       "inStock": true
@@ -432879,7 +433194,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 1949,
+      "price": 1499,
       "listPrice": 1949,
       "cardPrice": null,
       "inStock": true
@@ -433079,7 +433394,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 119.4,
+      "price": 139.3,
       "listPrice": 199,
       "cardPrice": null,
       "inStock": true
@@ -434374,6 +434689,13 @@
       "listPrice": 699,
       "cardPrice": 273.9,
       "inStock": true
+    },
+    {
+      "date": "2026-12-01",
+      "price": 289,
+      "listPrice": 699,
+      "cardPrice": 273.9,
+      "inStock": true
     }
   ],
   "falabella:120238542": [
@@ -434875,6 +435197,13 @@
   "falabella:80067606": [
     {
       "date": "2026-11-30",
+      "price": 29.5,
+      "listPrice": 36.9,
+      "cardPrice": null,
+      "inStock": true
+    },
+    {
+      "date": "2026-12-01",
       "price": 29.5,
       "listPrice": 36.9,
       "cardPrice": null,
@@ -436266,7 +436595,7 @@
       "date": "2026-12-01",
       "price": 799,
       "listPrice": 1329,
-      "cardPrice": null,
+      "cardPrice": 749,
       "inStock": true
     }
   ],
@@ -437155,7 +437484,7 @@
   "tottus:143355197": [
     {
       "date": "2026-12-01",
-      "price": 649,
+      "price": 719,
       "listPrice": 1499,
       "cardPrice": null,
       "inStock": true
@@ -437202,7 +437531,7 @@
       "date": "2026-12-01",
       "price": 319,
       "listPrice": 399,
-      "cardPrice": null,
+      "cardPrice": 299,
       "inStock": true
     }
   ],
@@ -437641,7 +437970,7 @@
   "falabella:143355197": [
     {
       "date": "2026-12-01",
-      "price": 649,
+      "price": 719,
       "listPrice": 1499,
       "cardPrice": null,
       "inStock": true
@@ -437778,6 +438107,195 @@
       "date": "2026-12-01",
       "price": 65.52,
       "listPrice": 81.9,
+      "cardPrice": null,
+      "inStock": true
+    }
+  ],
+  "tottus:150914718": [
+    {
+      "date": "2026-12-01",
+      "price": 79,
+      "listPrice": 79,
+      "cardPrice": null,
+      "inStock": true
+    }
+  ],
+  "tottus:133335928": [
+    {
+      "date": "2026-12-01",
+      "price": 581,
+      "listPrice": 726,
+      "cardPrice": 550.9,
+      "inStock": true
+    }
+  ],
+  "falabella:150914718": [
+    {
+      "date": "2026-12-01",
+      "price": 79,
+      "listPrice": 79,
+      "cardPrice": null,
+      "inStock": true
+    }
+  ],
+  "falabella:133335928": [
+    {
+      "date": "2026-12-01",
+      "price": 581,
+      "listPrice": 726,
+      "cardPrice": 550.9,
+      "inStock": true
+    }
+  ],
+  "falabella:129103658": [
+    {
+      "date": "2026-12-01",
+      "price": 769,
+      "listPrice": 1889,
+      "cardPrice": null,
+      "inStock": true
+    }
+  ],
+  "falabella:150928185": [
+    {
+      "date": "2026-12-01",
+      "price": 949,
+      "listPrice": 1119,
+      "cardPrice": null,
+      "inStock": true
+    }
+  ],
+  "tottus:80230078": [
+    {
+      "date": "2026-12-01",
+      "price": 1389,
+      "listPrice": 1479,
+      "cardPrice": null,
+      "inStock": true
+    }
+  ],
+  "falabella:150561007": [
+    {
+      "date": "2026-12-01",
+      "price": 129,
+      "listPrice": 189,
+      "cardPrice": null,
+      "inStock": true
+    }
+  ],
+  "tottus:151159996": [
+    {
+      "date": "2026-12-01",
+      "price": 230,
+      "listPrice": 400,
+      "cardPrice": null,
+      "inStock": true
+    }
+  ],
+  "falabella:148506618": [
+    {
+      "date": "2026-12-01",
+      "price": 1819,
+      "listPrice": 2919,
+      "cardPrice": null,
+      "inStock": true
+    }
+  ],
+  "tottus:154966998": [
+    {
+      "date": "2026-12-01",
+      "price": 999,
+      "listPrice": 2200,
+      "cardPrice": null,
+      "inStock": true
+    }
+  ],
+  "falabella:153001319": [
+    {
+      "date": "2026-12-01",
+      "price": 309,
+      "listPrice": 499,
+      "cardPrice": null,
+      "inStock": true
+    }
+  ],
+  "falabella:80230078": [
+    {
+      "date": "2026-12-01",
+      "price": 1389,
+      "listPrice": 1479,
+      "cardPrice": null,
+      "inStock": true
+    }
+  ],
+  "falabella:prod8810039": [
+    {
+      "date": "2026-12-01",
+      "price": 89.9,
+      "listPrice": 89.9,
+      "cardPrice": null,
+      "inStock": true
+    }
+  ],
+  "falabella:149054420": [
+    {
+      "date": "2026-12-01",
+      "price": 130.9,
+      "listPrice": 249.9,
+      "cardPrice": 123.9,
+      "inStock": true
+    }
+  ],
+  "falabella:153522506": [
+    {
+      "date": "2026-12-01",
+      "price": 111.9,
+      "listPrice": 229.9,
+      "cardPrice": null,
+      "inStock": true
+    }
+  ],
+  "falabella:883914470": [
+    {
+      "date": "2026-12-01",
+      "price": 99.9,
+      "listPrice": 99.9,
+      "cardPrice": 79.9,
+      "inStock": true
+    }
+  ],
+  "falabella:154966998": [
+    {
+      "date": "2026-12-01",
+      "price": 999,
+      "listPrice": 2200,
+      "cardPrice": null,
+      "inStock": true
+    }
+  ],
+  "falabella:157984778": [
+    {
+      "date": "2026-12-01",
+      "price": 184.99,
+      "listPrice": 258.9,
+      "cardPrice": null,
+      "inStock": true
+    }
+  ],
+  "falabella:145768814": [
+    {
+      "date": "2026-12-01",
+      "price": 98.9,
+      "listPrice": 199.9,
+      "cardPrice": null,
+      "inStock": true
+    }
+  ],
+  "falabella:143375220": [
+    {
+      "date": "2026-12-01",
+      "price": 139.9,
+      "listPrice": 368.6,
       "cardPrice": null,
       "inStock": true
     }
