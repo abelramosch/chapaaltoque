@@ -1,16 +1,16 @@
 {
-  "lastUpdatedAt": "2026-12-09T14:01:49.347Z",
+  "lastUpdatedAt": "2026-12-09T16:01:43.650Z",
   "lastUpdatedDate": "2026-12-09",
-  "elapsedMs": 79273,
+  "elapsedMs": 75265,
   "usdToPen": 3.472,
-  "totalProducts": 11503,
+  "totalProducts": 11510,
   "activeStores": 30,
   "totalConfiguredStores": 31,
-  "allTimeLows": 268,
-  "droppedToday": 121,
-  "fakeDiscounts": 5236,
-  "bugazosCount": 26,
-  "groupsCount": 1039,
+  "allTimeLows": 274,
+  "droppedToday": 128,
+  "fakeDiscounts": 5237,
+  "bugazosCount": 24,
+  "groupsCount": 1041,
   "activeCampaignsCount": 17,
   "campaignsScannedAt": "2026-12-09T14:40:49.737Z",
   "campaigns": [
@@ -26,13 +26,13 @@
       ],
       "maxPromoPct": null,
       "avgDiscountPct": 30,
-      "realDealsCount": 1588,
-      "inflatedCount": 997,
-      "totalProducts": 3231,
-      "droppedToday": 62,
+      "realDealsCount": 1589,
+      "inflatedCount": 999,
+      "totalProducts": 3233,
+      "droppedToday": 64,
       "authenticity": "real",
       "authenticityLabel": "Rebajas reales",
-      "isNewToday": true
+      "isNewToday": false
     },
     {
       "storeId": "casaideas",
@@ -52,7 +52,7 @@
       "droppedToday": 0,
       "authenticity": "real",
       "authenticityLabel": "Rebajas reales",
-      "isNewToday": true
+      "isNewToday": false
     },
     {
       "storeId": "tottus",
@@ -66,10 +66,10 @@
       ],
       "maxPromoPct": 50,
       "avgDiscountPct": 23,
-      "realDealsCount": 288,
-      "inflatedCount": 234,
+      "realDealsCount": 289,
+      "inflatedCount": 233,
       "totalProducts": 807,
-      "droppedToday": 24,
+      "droppedToday": 25,
       "authenticity": "real",
       "authenticityLabel": "Rebajas reales",
       "isNewToday": false
@@ -115,6 +115,26 @@
       "isNewToday": false
     },
     {
+      "storeId": "makro",
+      "storeName": "Makro Perú",
+      "primaryId": "navidad",
+      "label": "Navidad",
+      "emoji": "🎄",
+      "priority": 92,
+      "tags": [
+        "Navidad"
+      ],
+      "maxPromoPct": null,
+      "avgDiscountPct": 8,
+      "realDealsCount": 29,
+      "inflatedCount": 19,
+      "totalProducts": 201,
+      "droppedToday": 0,
+      "authenticity": "mixed",
+      "authenticityLabel": "Ofertas selectivas",
+      "isNewToday": false
+    },
+    {
       "storeId": "footloose",
       "storeName": "Footloose",
       "primaryId": "navidad",
@@ -132,7 +152,7 @@
       "droppedToday": 0,
       "authenticity": "hype",
       "authenticityLabel": "Ojo: varias bases infladas",
-      "isNewToday": true
+      "isNewToday": false
     },
     {
       "storeId": "electrolux",
@@ -152,7 +172,7 @@
       "droppedToday": 0,
       "authenticity": "hype",
       "authenticityLabel": "Ojo: varias bases infladas",
-      "isNewToday": true
+      "isNewToday": false
     },
     {
       "storeId": "carsa",
@@ -172,7 +192,7 @@
       "droppedToday": 0,
       "authenticity": "hype",
       "authenticityLabel": "Ojo: varias bases infladas",
-      "isNewToday": true
+      "isNewToday": false
     },
     {
       "storeId": "shopstar",
@@ -192,7 +212,7 @@
       "droppedToday": 1,
       "authenticity": "hype",
       "authenticityLabel": "Ojo: varias bases infladas",
-      "isNewToday": true
+      "isNewToday": false
     },
     {
       "storeId": "metro",
@@ -213,7 +233,7 @@
       "droppedToday": 2,
       "authenticity": "hype",
       "authenticityLabel": "Ojo: varias bases infladas",
-      "isNewToday": true
+      "isNewToday": false
     },
     {
       "storeId": "estilos",
@@ -229,7 +249,7 @@
       "avgDiscountPct": 22,
       "realDealsCount": 138,
       "inflatedCount": 171,
-      "totalProducts": 502,
+      "totalProducts": 503,
       "droppedToday": 0,
       "authenticity": "hype",
       "authenticityLabel": "Ojo: varias bases infladas",
@@ -247,13 +267,13 @@
       ],
       "maxPromoPct": null,
       "avgDiscountPct": 19,
-      "realDealsCount": 58,
-      "inflatedCount": 158,
+      "realDealsCount": 60,
+      "inflatedCount": 156,
       "totalProducts": 409,
-      "droppedToday": 3,
+      "droppedToday": 4,
       "authenticity": "hype",
       "authenticityLabel": "Ojo: varias bases infladas",
-      "isNewToday": true
+      "isNewToday": false
     },
     {
       "storeId": "triathlon",
@@ -293,26 +313,6 @@
       "droppedToday": 0,
       "authenticity": "hype",
       "authenticityLabel": "Ojo: varias bases infladas",
-      "isNewToday": true
-    },
-    {
-      "storeId": "makro",
-      "storeName": "Makro Perú",
-      "primaryId": "navidad",
-      "label": "Navidad",
-      "emoji": "🎄",
-      "priority": 92,
-      "tags": [
-        "Navidad"
-      ],
-      "maxPromoPct": null,
-      "avgDiscountPct": 8,
-      "realDealsCount": 28,
-      "inflatedCount": 20,
-      "totalProducts": 201,
-      "droppedToday": 0,
-      "authenticity": "hype",
-      "authenticityLabel": "Ojo: varias bases infladas",
       "isNewToday": false
     },
     {
@@ -333,7 +333,7 @@
       "droppedToday": 1,
       "authenticity": "hype",
       "authenticityLabel": "Ojo: varias bases infladas",
-      "isNewToday": true
+      "isNewToday": false
     },
     {
       "storeId": "cassinelli",
@@ -353,7 +353,7 @@
       "droppedToday": 0,
       "authenticity": "mixed",
       "authenticityLabel": "Ofertas selectivas",
-      "isNewToday": true
+      "isNewToday": false
     }
   ],
   "storesStatus": {
@@ -371,7 +371,7 @@
       "failedJobs": 0,
       "productsFetched": 652,
       "lastError": null,
-      "catalogCount": 3231,
+      "catalogCount": 3233,
       "campaign": {
         "storeId": "falabella",
         "storeName": "Falabella",
@@ -384,13 +384,13 @@
         ],
         "maxPromoPct": null,
         "avgDiscountPct": 30,
-        "realDealsCount": 1588,
-        "inflatedCount": 997,
-        "totalProducts": 3231,
-        "droppedToday": 62,
+        "realDealsCount": 1589,
+        "inflatedCount": 999,
+        "totalProducts": 3233,
+        "droppedToday": 64,
         "authenticity": "real",
         "authenticityLabel": "Rebajas reales",
-        "isNewToday": true
+        "isNewToday": false
       }
     },
     "tottus": {
@@ -405,7 +405,7 @@
       "enabled": true,
       "okJobs": 59,
       "failedJobs": 0,
-      "productsFetched": 297,
+      "productsFetched": 300,
       "lastError": null,
       "catalogCount": 807,
       "campaign": {
@@ -420,10 +420,10 @@
         ],
         "maxPromoPct": 50,
         "avgDiscountPct": 23,
-        "realDealsCount": 288,
-        "inflatedCount": 234,
+        "realDealsCount": 289,
+        "inflatedCount": 233,
         "totalProducts": 807,
-        "droppedToday": 24,
+        "droppedToday": 25,
         "authenticity": "real",
         "authenticityLabel": "Rebajas reales",
         "isNewToday": false
@@ -441,9 +441,9 @@
       "enabled": true,
       "okJobs": 102,
       "failedJobs": 0,
-      "productsFetched": 629,
+      "productsFetched": 633,
       "lastError": null,
-      "catalogCount": 989,
+      "catalogCount": 991,
       "campaign": null
     },
     "oechsle": {
@@ -475,9 +475,9 @@
       "enabled": true,
       "okJobs": 51,
       "failedJobs": 0,
-      "productsFetched": 289,
+      "productsFetched": 290,
       "lastError": null,
-      "catalogCount": 482,
+      "catalogCount": 484,
       "campaign": null
     },
     "wong": {
@@ -507,13 +507,13 @@
         ],
         "maxPromoPct": null,
         "avgDiscountPct": 19,
-        "realDealsCount": 58,
-        "inflatedCount": 158,
+        "realDealsCount": 60,
+        "inflatedCount": 156,
         "totalProducts": 409,
-        "droppedToday": 3,
+        "droppedToday": 4,
         "authenticity": "hype",
         "authenticityLabel": "Ojo: varias bases infladas",
-        "isNewToday": true
+        "isNewToday": false
       }
     },
     "metro": {
@@ -550,7 +550,7 @@
         "droppedToday": 2,
         "authenticity": "hype",
         "authenticityLabel": "Ojo: varias bases infladas",
-        "isNewToday": true
+        "isNewToday": false
       }
     },
     "coolbox": {
@@ -565,7 +565,7 @@
       "enabled": true,
       "okJobs": 56,
       "failedJobs": 0,
-      "productsFetched": 346,
+      "productsFetched": 345,
       "lastError": null,
       "catalogCount": 433,
       "campaign": {
@@ -586,7 +586,7 @@
         "droppedToday": 1,
         "authenticity": "hype",
         "authenticityLabel": "Ojo: varias bases infladas",
-        "isNewToday": true
+        "isNewToday": false
       }
     },
     "carsa": {
@@ -601,7 +601,7 @@
       "enabled": true,
       "okJobs": 49,
       "failedJobs": 0,
-      "productsFetched": 316,
+      "productsFetched": 318,
       "lastError": null,
       "catalogCount": 450,
       "campaign": {
@@ -622,7 +622,7 @@
         "droppedToday": 0,
         "authenticity": "hype",
         "authenticityLabel": "Ojo: varias bases infladas",
-        "isNewToday": true
+        "isNewToday": false
       }
     },
     "shopstar": {
@@ -637,7 +637,7 @@
       "enabled": true,
       "okJobs": 86,
       "failedJobs": 0,
-      "productsFetched": 519,
+      "productsFetched": 520,
       "lastError": null,
       "catalogCount": 824,
       "campaign": {
@@ -658,7 +658,7 @@
         "droppedToday": 1,
         "authenticity": "hype",
         "authenticityLabel": "Ojo: varias bases infladas",
-        "isNewToday": true
+        "isNewToday": false
       }
     },
     "estilos": {
@@ -675,7 +675,7 @@
       "failedJobs": 0,
       "productsFetched": 294,
       "lastError": null,
-      "catalogCount": 502,
+      "catalogCount": 503,
       "campaign": {
         "storeId": "estilos",
         "storeName": "Estilos",
@@ -690,7 +690,7 @@
         "avgDiscountPct": 22,
         "realDealsCount": 138,
         "inflatedCount": 171,
-        "totalProducts": 502,
+        "totalProducts": 503,
         "droppedToday": 0,
         "authenticity": "hype",
         "authenticityLabel": "Ojo: varias bases infladas",
@@ -836,7 +836,7 @@
         "droppedToday": 0,
         "authenticity": "hype",
         "authenticityLabel": "Ojo: varias bases infladas",
-        "isNewToday": true
+        "isNewToday": false
       }
     },
     "casaideas": {
@@ -872,7 +872,7 @@
         "droppedToday": 0,
         "authenticity": "real",
         "authenticityLabel": "Rebajas reales",
-        "isNewToday": true
+        "isNewToday": false
       }
     },
     "aruma": {
@@ -942,7 +942,7 @@
         "droppedToday": 0,
         "authenticity": "hype",
         "authenticityLabel": "Ojo: varias bases infladas",
-        "isNewToday": true
+        "isNewToday": false
       }
     },
     "paraiso": {
@@ -989,12 +989,12 @@
         ],
         "maxPromoPct": null,
         "avgDiscountPct": 8,
-        "realDealsCount": 28,
-        "inflatedCount": 20,
+        "realDealsCount": 29,
+        "inflatedCount": 19,
         "totalProducts": 201,
         "droppedToday": 0,
-        "authenticity": "hype",
-        "authenticityLabel": "Ojo: varias bases infladas",
+        "authenticity": "mixed",
+        "authenticityLabel": "Ofertas selectivas",
         "isNewToday": false
       }
     },
@@ -1031,7 +1031,7 @@
         "droppedToday": 0,
         "authenticity": "mixed",
         "authenticityLabel": "Ofertas selectivas",
-        "isNewToday": true
+        "isNewToday": false
       }
     },
     "topitop": {
@@ -1084,7 +1084,7 @@
         "droppedToday": 0,
         "authenticity": "hype",
         "authenticityLabel": "Ojo: varias bases infladas",
-        "isNewToday": true
+        "isNewToday": false
       }
     },
     "miniso": {
