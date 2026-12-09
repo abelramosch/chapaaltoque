@@ -11,18 +11,17 @@
   "fakeDiscounts": 5236,
   "bugazosCount": 26,
   "groupsCount": 1039,
-  "activeCampaignsCount": 16,
-  "campaignsScannedAt": "2026-12-09T11:59:38.261Z",
+  "activeCampaignsCount": 17,
+  "campaignsScannedAt": "2026-12-09T14:40:49.737Z",
   "campaigns": [
     {
       "storeId": "falabella",
       "storeName": "Falabella",
-      "primaryId": "black_friday",
-      "label": "Black Friday",
-      "emoji": "🔥",
-      "priority": 100,
+      "primaryId": "navidad",
+      "label": "Navidad",
+      "emoji": "🎄",
+      "priority": 92,
       "tags": [
-        "Black Friday",
         "Navidad"
       ],
       "maxPromoPct": null,
@@ -33,163 +32,17 @@
       "droppedToday": 62,
       "authenticity": "real",
       "authenticityLabel": "Rebajas reales",
-      "isNewToday": false
-    },
-    {
-      "storeId": "oechsle",
-      "storeName": "Oechsle",
-      "primaryId": "black_friday",
-      "label": "Black Friday",
-      "emoji": "🔥",
-      "priority": 100,
-      "tags": [
-        "Black Friday",
-        "Cyber Wow"
-      ],
-      "maxPromoPct": 50,
-      "avgDiscountPct": 28,
-      "realDealsCount": 171,
-      "inflatedCount": 432,
-      "totalProducts": 832,
-      "droppedToday": 5,
-      "authenticity": "hype",
-      "authenticityLabel": "Ojo: varias bases infladas",
-      "isNewToday": false
-    },
-    {
-      "storeId": "coolbox",
-      "storeName": "Coolbox",
-      "primaryId": "black_friday",
-      "label": "Black Friday",
-      "emoji": "🔥",
-      "priority": 100,
-      "tags": [
-        "Black Friday",
-        "Cyber Wow"
-      ],
-      "maxPromoPct": null,
-      "avgDiscountPct": 24,
-      "realDealsCount": 134,
-      "inflatedCount": 156,
-      "totalProducts": 433,
-      "droppedToday": 1,
-      "authenticity": "hype",
-      "authenticityLabel": "Ojo: varias bases infladas",
-      "isNewToday": false
-    },
-    {
-      "storeId": "xiaomi",
-      "storeName": "Xiaomi QTC (Mi Store)",
-      "primaryId": "black_week",
-      "label": "Black Week",
-      "emoji": "🔥",
-      "priority": 95,
-      "tags": [
-        "Black Week"
-      ],
-      "maxPromoPct": null,
-      "avgDiscountPct": 22,
-      "realDealsCount": 24,
-      "inflatedCount": 13,
-      "totalProducts": 58,
-      "droppedToday": 0,
-      "authenticity": "mixed",
-      "authenticityLabel": "Ofertas selectivas",
-      "isNewToday": false
-    },
-    {
-      "storeId": "cassinelli",
-      "storeName": "Cassinelli",
-      "primaryId": "black_days",
-      "label": "Black Days",
-      "emoji": "🔥",
-      "priority": 90,
-      "tags": [
-        "Black Days",
-        "Cyber Wow"
-      ],
-      "maxPromoPct": null,
-      "avgDiscountPct": 25,
-      "realDealsCount": 8,
-      "inflatedCount": 13,
-      "totalProducts": 42,
-      "droppedToday": 0,
-      "authenticity": "mixed",
-      "authenticityLabel": "Ofertas selectivas",
-      "isNewToday": false
-    },
-    {
-      "storeId": "carsa",
-      "storeName": "Carsa",
-      "primaryId": "cyber_wow",
-      "label": "Cyber Wow",
-      "emoji": "⚡",
-      "priority": 88,
-      "tags": [
-        "Cyber Wow",
-        "Navidad"
-      ],
-      "maxPromoPct": null,
-      "avgDiscountPct": 29,
-      "realDealsCount": 148,
-      "inflatedCount": 230,
-      "totalProducts": 450,
-      "droppedToday": 0,
-      "authenticity": "hype",
-      "authenticityLabel": "Ojo: varias bases infladas",
-      "isNewToday": false
-    },
-    {
-      "storeId": "metro",
-      "storeName": "Metro",
-      "primaryId": "cyber_wow",
-      "label": "Cyber Wow",
-      "emoji": "⚡",
-      "priority": 88,
-      "tags": [
-        "Cyber Wow",
-        "Cierra Puertas"
-      ],
-      "maxPromoPct": 70,
-      "avgDiscountPct": 22,
-      "realDealsCount": 53,
-      "inflatedCount": 161,
-      "totalProducts": 358,
-      "droppedToday": 2,
-      "authenticity": "hype",
-      "authenticityLabel": "Ojo: varias bases infladas",
-      "isNewToday": false
-    },
-    {
-      "storeId": "wong",
-      "storeName": "Wong",
-      "primaryId": "cyber_wow",
-      "label": "Cyber Wow",
-      "emoji": "⚡",
-      "priority": 88,
-      "tags": [
-        "Cyber Wow",
-        "Cierra Puertas"
-      ],
-      "maxPromoPct": 70,
-      "avgDiscountPct": 19,
-      "realDealsCount": 58,
-      "inflatedCount": 158,
-      "totalProducts": 409,
-      "droppedToday": 3,
-      "authenticity": "hype",
-      "authenticityLabel": "Ojo: varias bases infladas",
-      "isNewToday": false
+      "isNewToday": true
     },
     {
       "storeId": "casaideas",
       "storeName": "Casaideas",
-      "primaryId": "cierra_puertas",
-      "label": "Cierra Puertas",
-      "emoji": "🏷️",
-      "priority": 75,
+      "primaryId": "navidad",
+      "label": "Navidad",
+      "emoji": "🎄",
+      "priority": 92,
       "tags": [
-        "Cierra Puertas"
+        "Navidad"
       ],
       "maxPromoPct": null,
       "avgDiscountPct": 30,
@@ -199,7 +52,7 @@
       "droppedToday": 0,
       "authenticity": "real",
       "authenticityLabel": "Rebajas reales",
-      "isNewToday": false
+      "isNewToday": true
     },
     {
       "storeId": "tottus",
@@ -207,7 +60,7 @@
       "primaryId": "navidad",
       "label": "Navidad",
       "emoji": "🎄",
-      "priority": 70,
+      "priority": 92,
       "tags": [
         "Navidad"
       ],
@@ -227,7 +80,7 @@
       "primaryId": "navidad",
       "label": "Navidad",
       "emoji": "🎄",
-      "priority": 70,
+      "priority": 92,
       "tags": [
         "Navidad"
       ],
@@ -247,7 +100,7 @@
       "primaryId": "navidad",
       "label": "Navidad",
       "emoji": "🎄",
-      "priority": 70,
+      "priority": 92,
       "tags": [
         "Navidad"
       ],
@@ -262,15 +115,115 @@
       "isNewToday": false
     },
     {
+      "storeId": "footloose",
+      "storeName": "Footloose",
+      "primaryId": "navidad",
+      "label": "Navidad",
+      "emoji": "🎄",
+      "priority": 92,
+      "tags": [
+        "Navidad"
+      ],
+      "maxPromoPct": null,
+      "avgDiscountPct": 41,
+      "realDealsCount": 0,
+      "inflatedCount": 40,
+      "totalProducts": 41,
+      "droppedToday": 0,
+      "authenticity": "hype",
+      "authenticityLabel": "Ojo: varias bases infladas",
+      "isNewToday": true
+    },
+    {
+      "storeId": "electrolux",
+      "storeName": "Electrolux Perú",
+      "primaryId": "navidad",
+      "label": "Navidad",
+      "emoji": "🎄",
+      "priority": 92,
+      "tags": [
+        "Navidad"
+      ],
+      "maxPromoPct": null,
+      "avgDiscountPct": 37,
+      "realDealsCount": 17,
+      "inflatedCount": 73,
+      "totalProducts": 99,
+      "droppedToday": 0,
+      "authenticity": "hype",
+      "authenticityLabel": "Ojo: varias bases infladas",
+      "isNewToday": true
+    },
+    {
+      "storeId": "carsa",
+      "storeName": "Carsa",
+      "primaryId": "navidad",
+      "label": "Navidad",
+      "emoji": "🎄",
+      "priority": 92,
+      "tags": [
+        "Navidad"
+      ],
+      "maxPromoPct": null,
+      "avgDiscountPct": 29,
+      "realDealsCount": 148,
+      "inflatedCount": 230,
+      "totalProducts": 450,
+      "droppedToday": 0,
+      "authenticity": "hype",
+      "authenticityLabel": "Ojo: varias bases infladas",
+      "isNewToday": true
+    },
+    {
+      "storeId": "shopstar",
+      "storeName": "Shopstar",
+      "primaryId": "navidad",
+      "label": "Navidad",
+      "emoji": "🎄",
+      "priority": 92,
+      "tags": [
+        "Navidad"
+      ],
+      "maxPromoPct": null,
+      "avgDiscountPct": 27,
+      "realDealsCount": 232,
+      "inflatedCount": 371,
+      "totalProducts": 824,
+      "droppedToday": 1,
+      "authenticity": "hype",
+      "authenticityLabel": "Ojo: varias bases infladas",
+      "isNewToday": true
+    },
+    {
+      "storeId": "metro",
+      "storeName": "Metro",
+      "primaryId": "navidad",
+      "label": "Navidad",
+      "emoji": "🎄",
+      "priority": 92,
+      "tags": [
+        "Navidad",
+        "Aniversario"
+      ],
+      "maxPromoPct": 70,
+      "avgDiscountPct": 22,
+      "realDealsCount": 53,
+      "inflatedCount": 161,
+      "totalProducts": 358,
+      "droppedToday": 2,
+      "authenticity": "hype",
+      "authenticityLabel": "Ojo: varias bases infladas",
+      "isNewToday": true
+    },
+    {
       "storeId": "estilos",
       "storeName": "Estilos",
       "primaryId": "navidad",
       "label": "Navidad",
       "emoji": "🎄",
-      "priority": 70,
+      "priority": 92,
       "tags": [
-        "Navidad",
-        "Liquidación"
+        "Navidad"
       ],
       "maxPromoPct": null,
       "avgDiscountPct": 22,
@@ -283,12 +236,32 @@
       "isNewToday": false
     },
     {
+      "storeId": "wong",
+      "storeName": "Wong",
+      "primaryId": "navidad",
+      "label": "Navidad",
+      "emoji": "🎄",
+      "priority": 92,
+      "tags": [
+        "Navidad"
+      ],
+      "maxPromoPct": null,
+      "avgDiscountPct": 19,
+      "realDealsCount": 58,
+      "inflatedCount": 158,
+      "totalProducts": 409,
+      "droppedToday": 3,
+      "authenticity": "hype",
+      "authenticityLabel": "Ojo: varias bases infladas",
+      "isNewToday": true
+    },
+    {
       "storeId": "triathlon",
       "storeName": "Triathlon Sport",
       "primaryId": "navidad",
       "label": "Navidad",
       "emoji": "🎄",
-      "priority": 70,
+      "priority": 92,
       "tags": [
         "Navidad"
       ],
@@ -303,12 +276,32 @@
       "isNewToday": false
     },
     {
+      "storeId": "renzocosta",
+      "storeName": "Renzo Costa",
+      "primaryId": "navidad",
+      "label": "Navidad",
+      "emoji": "🎄",
+      "priority": 92,
+      "tags": [
+        "Navidad"
+      ],
+      "maxPromoPct": null,
+      "avgDiscountPct": 9,
+      "realDealsCount": 3,
+      "inflatedCount": 11,
+      "totalProducts": 45,
+      "droppedToday": 0,
+      "authenticity": "hype",
+      "authenticityLabel": "Ojo: varias bases infladas",
+      "isNewToday": true
+    },
+    {
       "storeId": "makro",
       "storeName": "Makro Perú",
       "primaryId": "navidad",
       "label": "Navidad",
       "emoji": "🎄",
-      "priority": 70,
+      "priority": 92,
       "tags": [
         "Navidad"
       ],
@@ -323,24 +316,44 @@
       "isNewToday": false
     },
     {
-      "storeId": "aruma",
-      "storeName": "Aruma",
-      "primaryId": "liquidacion",
-      "label": "Liquidación",
-      "emoji": "🏷️",
-      "priority": 55,
+      "storeId": "coolbox",
+      "storeName": "Coolbox",
+      "primaryId": "cool_days",
+      "label": "Cool Days",
+      "emoji": "⚡",
+      "priority": 82,
       "tags": [
-        "Liquidación"
+        "Cool Days"
       ],
       "maxPromoPct": null,
-      "avgDiscountPct": 2,
-      "realDealsCount": 3,
-      "inflatedCount": 1,
-      "totalProducts": 58,
-      "droppedToday": 0,
+      "avgDiscountPct": 24,
+      "realDealsCount": 134,
+      "inflatedCount": 156,
+      "totalProducts": 433,
+      "droppedToday": 1,
       "authenticity": "hype",
       "authenticityLabel": "Ojo: varias bases infladas",
-      "isNewToday": false
+      "isNewToday": true
+    },
+    {
+      "storeId": "cassinelli",
+      "storeName": "Cassinelli",
+      "primaryId": "aniversario",
+      "label": "Aniversario",
+      "emoji": "🎉",
+      "priority": 66,
+      "tags": [
+        "Aniversario"
+      ],
+      "maxPromoPct": null,
+      "avgDiscountPct": 25,
+      "realDealsCount": 8,
+      "inflatedCount": 13,
+      "totalProducts": 42,
+      "droppedToday": 0,
+      "authenticity": "mixed",
+      "authenticityLabel": "Ofertas selectivas",
+      "isNewToday": true
     }
   ],
   "storesStatus": {
@@ -362,12 +375,11 @@
       "campaign": {
         "storeId": "falabella",
         "storeName": "Falabella",
-        "primaryId": "black_friday",
-        "label": "Black Friday",
-        "emoji": "🔥",
-        "priority": 100,
+        "primaryId": "navidad",
+        "label": "Navidad",
+        "emoji": "🎄",
+        "priority": 92,
         "tags": [
-          "Black Friday",
           "Navidad"
         ],
         "maxPromoPct": null,
@@ -378,7 +390,7 @@
         "droppedToday": 62,
         "authenticity": "real",
         "authenticityLabel": "Rebajas reales",
-        "isNewToday": false
+        "isNewToday": true
       }
     },
     "tottus": {
@@ -402,7 +414,7 @@
         "primaryId": "navidad",
         "label": "Navidad",
         "emoji": "🎄",
-        "priority": 70,
+        "priority": 92,
         "tags": [
           "Navidad"
         ],
@@ -449,27 +461,7 @@
       "productsFetched": 531,
       "lastError": null,
       "catalogCount": 832,
-      "campaign": {
-        "storeId": "oechsle",
-        "storeName": "Oechsle",
-        "primaryId": "black_friday",
-        "label": "Black Friday",
-        "emoji": "🔥",
-        "priority": 100,
-        "tags": [
-          "Black Friday",
-          "Cyber Wow"
-        ],
-        "maxPromoPct": 50,
-        "avgDiscountPct": 28,
-        "realDealsCount": 171,
-        "inflatedCount": 432,
-        "totalProducts": 832,
-        "droppedToday": 5,
-        "authenticity": "hype",
-        "authenticityLabel": "Ojo: varias bases infladas",
-        "isNewToday": false
-      }
+      "campaign": null
     },
     "promart": {
       "id": "promart",
@@ -506,15 +498,14 @@
       "campaign": {
         "storeId": "wong",
         "storeName": "Wong",
-        "primaryId": "cyber_wow",
-        "label": "Cyber Wow",
-        "emoji": "⚡",
-        "priority": 88,
+        "primaryId": "navidad",
+        "label": "Navidad",
+        "emoji": "🎄",
+        "priority": 92,
         "tags": [
-          "Cyber Wow",
-          "Cierra Puertas"
+          "Navidad"
         ],
-        "maxPromoPct": 70,
+        "maxPromoPct": null,
         "avgDiscountPct": 19,
         "realDealsCount": 58,
         "inflatedCount": 158,
@@ -522,7 +513,7 @@
         "droppedToday": 3,
         "authenticity": "hype",
         "authenticityLabel": "Ojo: varias bases infladas",
-        "isNewToday": false
+        "isNewToday": true
       }
     },
     "metro": {
@@ -543,13 +534,13 @@
       "campaign": {
         "storeId": "metro",
         "storeName": "Metro",
-        "primaryId": "cyber_wow",
-        "label": "Cyber Wow",
-        "emoji": "⚡",
-        "priority": 88,
+        "primaryId": "navidad",
+        "label": "Navidad",
+        "emoji": "🎄",
+        "priority": 92,
         "tags": [
-          "Cyber Wow",
-          "Cierra Puertas"
+          "Navidad",
+          "Aniversario"
         ],
         "maxPromoPct": 70,
         "avgDiscountPct": 22,
@@ -559,7 +550,7 @@
         "droppedToday": 2,
         "authenticity": "hype",
         "authenticityLabel": "Ojo: varias bases infladas",
-        "isNewToday": false
+        "isNewToday": true
       }
     },
     "coolbox": {
@@ -580,13 +571,12 @@
       "campaign": {
         "storeId": "coolbox",
         "storeName": "Coolbox",
-        "primaryId": "black_friday",
-        "label": "Black Friday",
-        "emoji": "🔥",
-        "priority": 100,
+        "primaryId": "cool_days",
+        "label": "Cool Days",
+        "emoji": "⚡",
+        "priority": 82,
         "tags": [
-          "Black Friday",
-          "Cyber Wow"
+          "Cool Days"
         ],
         "maxPromoPct": null,
         "avgDiscountPct": 24,
@@ -596,7 +586,7 @@
         "droppedToday": 1,
         "authenticity": "hype",
         "authenticityLabel": "Ojo: varias bases infladas",
-        "isNewToday": false
+        "isNewToday": true
       }
     },
     "carsa": {
@@ -617,12 +607,11 @@
       "campaign": {
         "storeId": "carsa",
         "storeName": "Carsa",
-        "primaryId": "cyber_wow",
-        "label": "Cyber Wow",
-        "emoji": "⚡",
-        "priority": 88,
+        "primaryId": "navidad",
+        "label": "Navidad",
+        "emoji": "🎄",
+        "priority": 92,
         "tags": [
-          "Cyber Wow",
           "Navidad"
         ],
         "maxPromoPct": null,
@@ -633,7 +622,7 @@
         "droppedToday": 0,
         "authenticity": "hype",
         "authenticityLabel": "Ojo: varias bases infladas",
-        "isNewToday": false
+        "isNewToday": true
       }
     },
     "shopstar": {
@@ -651,7 +640,26 @@
       "productsFetched": 519,
       "lastError": null,
       "catalogCount": 824,
-      "campaign": null
+      "campaign": {
+        "storeId": "shopstar",
+        "storeName": "Shopstar",
+        "primaryId": "navidad",
+        "label": "Navidad",
+        "emoji": "🎄",
+        "priority": 92,
+        "tags": [
+          "Navidad"
+        ],
+        "maxPromoPct": null,
+        "avgDiscountPct": 27,
+        "realDealsCount": 232,
+        "inflatedCount": 371,
+        "totalProducts": 824,
+        "droppedToday": 1,
+        "authenticity": "hype",
+        "authenticityLabel": "Ojo: varias bases infladas",
+        "isNewToday": true
+      }
     },
     "estilos": {
       "id": "estilos",
@@ -674,10 +682,9 @@
         "primaryId": "navidad",
         "label": "Navidad",
         "emoji": "🎄",
-        "priority": 70,
+        "priority": 92,
         "tags": [
-          "Navidad",
-          "Liquidación"
+          "Navidad"
         ],
         "maxPromoPct": null,
         "avgDiscountPct": 22,
@@ -728,7 +735,7 @@
         "primaryId": "navidad",
         "label": "Navidad",
         "emoji": "🎄",
-        "priority": 70,
+        "priority": 92,
         "tags": [
           "Navidad"
         ],
@@ -758,26 +765,7 @@
       "productsFetched": 47,
       "lastError": null,
       "catalogCount": 58,
-      "campaign": {
-        "storeId": "xiaomi",
-        "storeName": "Xiaomi QTC (Mi Store)",
-        "primaryId": "black_week",
-        "label": "Black Week",
-        "emoji": "🔥",
-        "priority": 95,
-        "tags": [
-          "Black Week"
-        ],
-        "maxPromoPct": null,
-        "avgDiscountPct": 22,
-        "realDealsCount": 24,
-        "inflatedCount": 13,
-        "totalProducts": 58,
-        "droppedToday": 0,
-        "authenticity": "mixed",
-        "authenticityLabel": "Ofertas selectivas",
-        "isNewToday": false
-      }
+      "campaign": null
     },
     "triathlon": {
       "id": "triathlon",
@@ -800,7 +788,7 @@
         "primaryId": "navidad",
         "label": "Navidad",
         "emoji": "🎄",
-        "priority": 70,
+        "priority": 92,
         "tags": [
           "Navidad"
         ],
@@ -830,7 +818,26 @@
       "productsFetched": 25,
       "lastError": null,
       "catalogCount": 41,
-      "campaign": null
+      "campaign": {
+        "storeId": "footloose",
+        "storeName": "Footloose",
+        "primaryId": "navidad",
+        "label": "Navidad",
+        "emoji": "🎄",
+        "priority": 92,
+        "tags": [
+          "Navidad"
+        ],
+        "maxPromoPct": null,
+        "avgDiscountPct": 41,
+        "realDealsCount": 0,
+        "inflatedCount": 40,
+        "totalProducts": 41,
+        "droppedToday": 0,
+        "authenticity": "hype",
+        "authenticityLabel": "Ojo: varias bases infladas",
+        "isNewToday": true
+      }
     },
     "casaideas": {
       "id": "casaideas",
@@ -850,12 +857,12 @@
       "campaign": {
         "storeId": "casaideas",
         "storeName": "Casaideas",
-        "primaryId": "cierra_puertas",
-        "label": "Cierra Puertas",
-        "emoji": "🏷️",
-        "priority": 75,
+        "primaryId": "navidad",
+        "label": "Navidad",
+        "emoji": "🎄",
+        "priority": 92,
         "tags": [
-          "Cierra Puertas"
+          "Navidad"
         ],
         "maxPromoPct": null,
         "avgDiscountPct": 30,
@@ -865,7 +872,7 @@
         "droppedToday": 0,
         "authenticity": "real",
         "authenticityLabel": "Rebajas reales",
-        "isNewToday": false
+        "isNewToday": true
       }
     },
     "aruma": {
@@ -883,26 +890,7 @@
       "productsFetched": 35,
       "lastError": null,
       "catalogCount": 58,
-      "campaign": {
-        "storeId": "aruma",
-        "storeName": "Aruma",
-        "primaryId": "liquidacion",
-        "label": "Liquidación",
-        "emoji": "🏷️",
-        "priority": 55,
-        "tags": [
-          "Liquidación"
-        ],
-        "maxPromoPct": null,
-        "avgDiscountPct": 2,
-        "realDealsCount": 3,
-        "inflatedCount": 1,
-        "totalProducts": 58,
-        "droppedToday": 0,
-        "authenticity": "hype",
-        "authenticityLabel": "Ojo: varias bases infladas",
-        "isNewToday": false
-      }
+      "campaign": null
     },
     "oster": {
       "id": "oster",
@@ -936,7 +924,26 @@
       "productsFetched": 72,
       "lastError": null,
       "catalogCount": 99,
-      "campaign": null
+      "campaign": {
+        "storeId": "electrolux",
+        "storeName": "Electrolux Perú",
+        "primaryId": "navidad",
+        "label": "Navidad",
+        "emoji": "🎄",
+        "priority": 92,
+        "tags": [
+          "Navidad"
+        ],
+        "maxPromoPct": null,
+        "avgDiscountPct": 37,
+        "realDealsCount": 17,
+        "inflatedCount": 73,
+        "totalProducts": 99,
+        "droppedToday": 0,
+        "authenticity": "hype",
+        "authenticityLabel": "Ojo: varias bases infladas",
+        "isNewToday": true
+      }
     },
     "paraiso": {
       "id": "paraiso",
@@ -976,7 +983,7 @@
         "primaryId": "navidad",
         "label": "Navidad",
         "emoji": "🎄",
-        "priority": 70,
+        "priority": 92,
         "tags": [
           "Navidad"
         ],
@@ -1009,13 +1016,12 @@
       "campaign": {
         "storeId": "cassinelli",
         "storeName": "Cassinelli",
-        "primaryId": "black_days",
-        "label": "Black Days",
-        "emoji": "🔥",
-        "priority": 90,
+        "primaryId": "aniversario",
+        "label": "Aniversario",
+        "emoji": "🎉",
+        "priority": 66,
         "tags": [
-          "Black Days",
-          "Cyber Wow"
+          "Aniversario"
         ],
         "maxPromoPct": null,
         "avgDiscountPct": 25,
@@ -1025,7 +1031,7 @@
         "droppedToday": 0,
         "authenticity": "mixed",
         "authenticityLabel": "Ofertas selectivas",
-        "isNewToday": false
+        "isNewToday": true
       }
     },
     "topitop": {
@@ -1060,7 +1066,26 @@
       "productsFetched": 28,
       "lastError": null,
       "catalogCount": 45,
-      "campaign": null
+      "campaign": {
+        "storeId": "renzocosta",
+        "storeName": "Renzo Costa",
+        "primaryId": "navidad",
+        "label": "Navidad",
+        "emoji": "🎄",
+        "priority": 92,
+        "tags": [
+          "Navidad"
+        ],
+        "maxPromoPct": null,
+        "avgDiscountPct": 9,
+        "realDealsCount": 3,
+        "inflatedCount": 11,
+        "totalProducts": 45,
+        "droppedToday": 0,
+        "authenticity": "hype",
+        "authenticityLabel": "Ojo: varias bases infladas",
+        "isNewToday": true
+      }
     },
     "miniso": {
       "id": "miniso",
@@ -1100,7 +1125,7 @@
         "primaryId": "navidad",
         "label": "Navidad",
         "emoji": "🎄",
-        "priority": 70,
+        "priority": 92,
         "tags": [
           "Navidad"
         ],

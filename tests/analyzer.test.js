@@ -16,6 +16,10 @@ import {
 } from '../scraper/http.js';
 import { compactCatalogForPublic, recordPricePoint } from '../scraper/storage.js';
 import { isVtexOfferInStock, normalizeVtexProduct } from '../scraper/adapters/vtex.js';
+import {
+  extractCampaignSignalsFromHtml,
+  matchActiveCampaigns
+} from '../scraper/campaign-matcher.js';
 
 test('parsePriceNumber parses Peruvian PEN, USD, and EU formatted prices', () => {
   assert.equal(parsePriceNumber('S/ 1,299.90'), 1299.9);
@@ -481,5 +485,46 @@ test('analyzeProduct never flags flat, penny-drop, or inflated items as isAllTim
   assert.equal(inflatedAnalyzed.stats.isFakeDiscount, true);
   assert.equal(inflatedAnalyzed.stats.isAllTimeLow, false);
 });
+
+test('campaign-matcher blocks stale Black Friday/Cyber Wow in December and detects real Navidad & Cool Days', () => {
+  const dec9 = new Date('2026-12-09T15:00:00Z');
+  const nov27 = new Date('2026-11-27T15:00:00Z');
+
+  // 1. Falabella Dec 9: stale Black Friday in title alongside Navidad -> must resolve to Navidad
+  const falHtml = `<html><head>
+    <title>falabella.com | Black Friday 2026 ¡OFERTAS EXCLUSIVAS! Navidad</title>
+    <meta name="description" content="Navidad Llegó el Black Friday a Falabella Perú">
+  </head><body></body></html>`;
+  const falDec = matchActiveCampaigns(extractCampaignSignalsFromHtml(falHtml), dec9);
+  assert.equal(falDec.primary?.id, 'navidad');
+  assert.deepEqual(falDec.tags, ['Navidad']);
+
+  // Same HTML on Nov 27 -> Black Friday IS in season and wins
+  const falNov = matchActiveCampaigns(extractCampaignSignalsFromHtml(falHtml), nov27);
+  assert.equal(falNov.primary?.id, 'black_friday');
+
+  // 2. Oechsle evergreen SEO boilerplate ("Vive el Cyber WOW, Black Friday y Navidad") -> ignored
+  const oechsleHtml = `<html><head>
+    <title>Oechsle Perú | Tienda online</title>
+    <meta name="description" content="Vive el Cyber WOW, Black Friday y Navidad en Oechsle.pe.">
+  </head><body><h2>Cyber WOW y Black Friday en Oechsle.pe</h2></body></html>`;
+  const oechsleDec = matchActiveCampaigns(extractCampaignSignalsFromHtml(oechsleHtml), dec9);
+  assert.equal(oechsleDec.primary, null);
+
+  // 3. Coolbox Dec 9: real "Cool Days" title + VTEX store.custom#cyber-wow noise -> Cool Days
+  const coolboxHtml = `<html><head>
+    <title>Cool Days Coolbox: Ofertas en Tecnología del 7 al 13 de Dic</title>
+  </head><body><script>{"routeId":"vtex.store@2.x:store.custom#cyber-wow","src":"header-cyber-wow-logo.svg"}</script></body></html>`;
+  const coolDec = matchActiveCampaigns(extractCampaignSignalsFromHtml(coolboxHtml), dec9);
+  assert.equal(coolDec.primary?.id, 'cool_days');
+
+  // 4. Wong/Casaideas archived VTEX image URLs (CyberWow 13-10, Cierra Puertas 270624) + real Navidad
+  const wongHtml = `<html><body><script>
+    {"src":"https://wongio.vteximg.com.br/arquivos/BTN-ACTIVACION-1-CYBERWOW-WONG-13-10.jpg","alt":"Muñecos de Navidad The Elf on the Shelf"}
+  </script></body></html>`;
+  const wongDec = matchActiveCampaigns(extractCampaignSignalsFromHtml(wongHtml), dec9);
+  assert.equal(wongDec.primary?.id, 'navidad');
+});
+
 
 
