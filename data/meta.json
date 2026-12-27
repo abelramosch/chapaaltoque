@@ -1,16 +1,16 @@
 {
-  "lastUpdatedAt": "2026-12-27T11:59:43.944Z",
+  "lastUpdatedAt": "2026-12-27T14:01:50.499Z",
   "lastUpdatedDate": "2026-12-27",
-  "elapsedMs": 80941,
+  "elapsedMs": 79378,
   "usdToPen": 3.486,
-  "totalProducts": 14349,
+  "totalProducts": 14353,
   "activeStores": 30,
   "totalConfiguredStores": 31,
-  "allTimeLows": 412,
-  "droppedToday": 154,
-  "fakeDiscounts": 6395,
-  "bugazosCount": 41,
-  "groupsCount": 1080,
+  "allTimeLows": 407,
+  "droppedToday": 153,
+  "fakeDiscounts": 6402,
+  "bugazosCount": 42,
+  "groupsCount": 1078,
   "activeCampaignsCount": 2,
   "campaignsScannedAt": "2026-12-27T11:59:43.939Z",
   "campaigns": [
@@ -52,7 +52,7 @@
       "droppedToday": 0,
       "authenticity": "hype",
       "authenticityLabel": "Ojo: varias bases infladas",
-      "isNewToday": true
+      "isNewToday": false
     }
   ],
   "storesStatus": {
@@ -70,7 +70,7 @@
       "failedJobs": 0,
       "productsFetched": 652,
       "lastError": null,
-      "catalogCount": 4573,
+      "catalogCount": 4577,
       "campaign": null
     },
     "tottus": {
@@ -85,7 +85,7 @@
       "enabled": true,
       "okJobs": 59,
       "failedJobs": 0,
-      "productsFetched": 299,
+      "productsFetched": 300,
       "lastError": null,
       "catalogCount": 1157,
       "campaign": null
@@ -102,7 +102,7 @@
       "enabled": true,
       "okJobs": 102,
       "failedJobs": 0,
-      "productsFetched": 625,
+      "productsFetched": 627,
       "lastError": null,
       "catalogCount": 1119,
       "campaign": null
@@ -119,7 +119,7 @@
       "enabled": true,
       "okJobs": 85,
       "failedJobs": 0,
-      "productsFetched": 526,
+      "productsFetched": 527,
       "lastError": null,
       "catalogCount": 1059,
       "campaign": null
@@ -191,7 +191,7 @@
         "droppedToday": 0,
         "authenticity": "hype",
         "authenticityLabel": "Ojo: varias bases infladas",
-        "isNewToday": true
+        "isNewToday": false
       }
     },
     "coolbox": {
@@ -206,7 +206,7 @@
       "enabled": true,
       "okJobs": 56,
       "failedJobs": 0,
-      "productsFetched": 345,
+      "productsFetched": 346,
       "lastError": null,
       "catalogCount": 485,
       "campaign": null
@@ -223,7 +223,7 @@
       "enabled": true,
       "okJobs": 49,
       "failedJobs": 0,
-      "productsFetched": 310,
+      "productsFetched": 311,
       "lastError": null,
       "catalogCount": 515,
       "campaign": null
@@ -238,10 +238,10 @@
       "badgeBg": "#E0F2FE",
       "badgeText": "#075985",
       "enabled": true,
-      "okJobs": 84,
-      "failedJobs": 2,
-      "productsFetched": 507,
-      "lastError": "HTTP 500",
+      "okJobs": 86,
+      "failedJobs": 0,
+      "productsFetched": 519,
+      "lastError": null,
       "catalogCount": 905,
       "campaign": null
     },
