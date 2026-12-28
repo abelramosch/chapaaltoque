@@ -1,18 +1,18 @@
 {
-  "lastUpdatedAt": "2026-12-28T16:01:46.953Z",
+  "lastUpdatedAt": "2026-12-28T17:59:46.751Z",
   "lastUpdatedDate": "2026-12-28",
-  "elapsedMs": 69633,
+  "elapsedMs": 86527,
   "usdToPen": 3.491,
-  "totalProducts": 14409,
+  "totalProducts": 14474,
   "activeStores": 30,
   "totalConfiguredStores": 31,
   "allTimeLows": 360,
-  "droppedToday": 232,
-  "fakeDiscounts": 6314,
-  "bugazosCount": 52,
-  "groupsCount": 1072,
-  "activeCampaignsCount": 2,
-  "campaignsScannedAt": "2026-12-28T11:59:34.923Z",
+  "droppedToday": 252,
+  "fakeDiscounts": 6350,
+  "bugazosCount": 61,
+  "groupsCount": 1106,
+  "activeCampaignsCount": 3,
+  "campaignsScannedAt": "2026-12-28T17:59:46.746Z",
   "campaigns": [
     {
       "storeId": "cassinelli",
@@ -44,15 +44,35 @@
       "tags": [
         "Aniversario"
       ],
-      "maxPromoPct": 50,
+      "maxPromoPct": 60,
       "avgDiscountPct": 23,
-      "realDealsCount": 60,
-      "inflatedCount": 165,
+      "realDealsCount": 61,
+      "inflatedCount": 164,
       "totalProducts": 382,
       "droppedToday": 6,
       "authenticity": "hype",
       "authenticityLabel": "Ojo: varias bases infladas",
       "isNewToday": false
+    },
+    {
+      "storeId": "oechsle",
+      "storeName": "Oechsle",
+      "primaryId": "liquidacion",
+      "label": "Liquidación",
+      "emoji": "🏷️",
+      "priority": 55,
+      "tags": [
+        "Liquidación"
+      ],
+      "maxPromoPct": null,
+      "avgDiscountPct": 28,
+      "realDealsCount": 239,
+      "inflatedCount": 526,
+      "totalProducts": 1060,
+      "droppedToday": 12,
+      "authenticity": "hype",
+      "authenticityLabel": "Ojo: varias bases infladas",
+      "isNewToday": true
     }
   ],
   "storesStatus": {
@@ -68,9 +88,9 @@
       "enabled": true,
       "okJobs": 104,
       "failedJobs": 0,
-      "productsFetched": 652,
+      "productsFetched": 589,
       "lastError": null,
-      "catalogCount": 4603,
+      "catalogCount": 4606,
       "campaign": null
     },
     "tottus": {
@@ -85,9 +105,9 @@
       "enabled": true,
       "okJobs": 59,
       "failedJobs": 0,
-      "productsFetched": 309,
+      "productsFetched": 307,
       "lastError": null,
-      "catalogCount": 1170,
+      "catalogCount": 1212,
       "campaign": null
     },
     "plazavea": {
@@ -102,7 +122,7 @@
       "enabled": true,
       "okJobs": 102,
       "failedJobs": 0,
-      "productsFetched": 616,
+      "productsFetched": 621,
       "lastError": null,
       "catalogCount": 1119,
       "campaign": null
@@ -119,10 +139,29 @@
       "enabled": true,
       "okJobs": 85,
       "failedJobs": 0,
-      "productsFetched": 523,
+      "productsFetched": 526,
       "lastError": null,
-      "catalogCount": 1059,
-      "campaign": null
+      "catalogCount": 1060,
+      "campaign": {
+        "storeId": "oechsle",
+        "storeName": "Oechsle",
+        "primaryId": "liquidacion",
+        "label": "Liquidación",
+        "emoji": "🏷️",
+        "priority": 55,
+        "tags": [
+          "Liquidación"
+        ],
+        "maxPromoPct": null,
+        "avgDiscountPct": 28,
+        "realDealsCount": 239,
+        "inflatedCount": 526,
+        "totalProducts": 1060,
+        "droppedToday": 12,
+        "authenticity": "hype",
+        "authenticityLabel": "Ojo: varias bases infladas",
+        "isNewToday": true
+      }
     },
     "promart": {
       "id": "promart",
@@ -170,7 +209,7 @@
       "enabled": true,
       "okJobs": 59,
       "failedJobs": 0,
-      "productsFetched": 231,
+      "productsFetched": 232,
       "lastError": null,
       "catalogCount": 382,
       "campaign": {
@@ -183,10 +222,10 @@
         "tags": [
           "Aniversario"
         ],
-        "maxPromoPct": 50,
+        "maxPromoPct": 60,
         "avgDiscountPct": 23,
-        "realDealsCount": 60,
-        "inflatedCount": 165,
+        "realDealsCount": 61,
+        "inflatedCount": 164,
         "totalProducts": 382,
         "droppedToday": 6,
         "authenticity": "hype",
@@ -206,7 +245,7 @@
       "enabled": true,
       "okJobs": 56,
       "failedJobs": 0,
-      "productsFetched": 344,
+      "productsFetched": 345,
       "lastError": null,
       "catalogCount": 489,
       "campaign": null
@@ -223,7 +262,7 @@
       "enabled": true,
       "okJobs": 49,
       "failedJobs": 0,
-      "productsFetched": 309,
+      "productsFetched": 302,
       "lastError": null,
       "catalogCount": 518,
       "campaign": null
@@ -242,7 +281,7 @@
       "failedJobs": 0,
       "productsFetched": 519,
       "lastError": null,
-      "catalogCount": 905,
+      "catalogCount": 906,
       "campaign": null
     },
     "estilos": {
@@ -378,7 +417,7 @@
       "failedJobs": 0,
       "productsFetched": 35,
       "lastError": null,
-      "catalogCount": 76,
+      "catalogCount": 77,
       "campaign": null
     },
     "oster": {
@@ -410,7 +449,7 @@
       "enabled": true,
       "okJobs": 26,
       "failedJobs": 0,
-      "productsFetched": 72,
+      "productsFetched": 73,
       "lastError": null,
       "catalogCount": 117,
       "campaign": null
@@ -499,7 +538,7 @@
       "failedJobs": 0,
       "productsFetched": 24,
       "lastError": null,
-      "catalogCount": 55,
+      "catalogCount": 56,
       "campaign": null
     },
     "renzocosta": {
@@ -550,7 +589,7 @@
       "failedJobs": 0,
       "productsFetched": 220,
       "lastError": null,
-      "catalogCount": 632,
+      "catalogCount": 647,
       "campaign": null
     },
     "tailoy": {
@@ -567,7 +606,7 @@
       "failedJobs": 0,
       "productsFetched": 169,
       "lastError": null,
-      "catalogCount": 378,
+      "catalogCount": 379,
       "campaign": null
     },
     "infotec": {
