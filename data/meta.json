@@ -1,18 +1,18 @@
 {
-  "lastUpdatedAt": "2026-12-28T03:01:33.471Z",
-  "lastUpdatedDate": "2026-12-27",
-  "elapsedMs": 59817,
+  "lastUpdatedAt": "2026-12-28T11:59:34.928Z",
+  "lastUpdatedDate": "2026-12-28",
+  "elapsedMs": 72790,
   "usdToPen": 3.491,
-  "totalProducts": 14382,
+  "totalProducts": 14393,
   "activeStores": 30,
   "totalConfiguredStores": 31,
-  "allTimeLows": 412,
-  "droppedToday": 174,
-  "fakeDiscounts": 6409,
-  "bugazosCount": 48,
-  "groupsCount": 1086,
+  "allTimeLows": 358,
+  "droppedToday": 205,
+  "fakeDiscounts": 6307,
+  "bugazosCount": 49,
+  "groupsCount": 1058,
   "activeCampaignsCount": 2,
-  "campaignsScannedAt": "2026-12-28T03:01:33.465Z",
+  "campaignsScannedAt": "2026-12-28T11:59:34.923Z",
   "campaigns": [
     {
       "storeId": "cassinelli",
@@ -45,11 +45,11 @@
         "Aniversario"
       ],
       "maxPromoPct": 50,
-      "avgDiscountPct": 24,
-      "realDealsCount": 74,
-      "inflatedCount": 168,
+      "avgDiscountPct": 23,
+      "realDealsCount": 64,
+      "inflatedCount": 165,
       "totalProducts": 382,
-      "droppedToday": 0,
+      "droppedToday": 3,
       "authenticity": "hype",
       "authenticityLabel": "Ojo: varias bases infladas",
       "isNewToday": false
@@ -66,12 +66,11 @@
       "badgeBg": "#ECFCCB",
       "badgeText": "#3F6212",
       "enabled": true,
-      "okJobs": 0,
-      "failedJobs": 4,
-      "productsFetched": 0,
-      "lastError": "HTTP 403",
-      "skippedByCircuitBreaker": 100,
-      "catalogCount": 4594,
+      "okJobs": 104,
+      "failedJobs": 0,
+      "productsFetched": 652,
+      "lastError": null,
+      "catalogCount": 4596,
       "campaign": null
     },
     "tottus": {
@@ -84,12 +83,11 @@
       "badgeBg": "#ECFDF5",
       "badgeText": "#166534",
       "enabled": true,
-      "okJobs": 0,
-      "failedJobs": 4,
-      "productsFetched": 0,
-      "lastError": "HTTP 403",
-      "skippedByCircuitBreaker": 55,
-      "catalogCount": 1160,
+      "okJobs": 59,
+      "failedJobs": 0,
+      "productsFetched": 299,
+      "lastError": null,
+      "catalogCount": 1164,
       "campaign": null
     },
     "plazavea": {
@@ -104,7 +102,7 @@
       "enabled": true,
       "okJobs": 102,
       "failedJobs": 0,
-      "productsFetched": 623,
+      "productsFetched": 625,
       "lastError": null,
       "catalogCount": 1119,
       "campaign": null
@@ -121,7 +119,7 @@
       "enabled": true,
       "okJobs": 85,
       "failedJobs": 0,
-      "productsFetched": 526,
+      "productsFetched": 527,
       "lastError": null,
       "catalogCount": 1059,
       "campaign": null
@@ -138,7 +136,7 @@
       "enabled": true,
       "okJobs": 51,
       "failedJobs": 0,
-      "productsFetched": 274,
+      "productsFetched": 273,
       "lastError": null,
       "catalogCount": 572,
       "campaign": null
@@ -186,11 +184,11 @@
           "Aniversario"
         ],
         "maxPromoPct": 50,
-        "avgDiscountPct": 24,
-        "realDealsCount": 74,
-        "inflatedCount": 168,
+        "avgDiscountPct": 23,
+        "realDealsCount": 64,
+        "inflatedCount": 165,
         "totalProducts": 382,
-        "droppedToday": 0,
+        "droppedToday": 3,
         "authenticity": "hype",
         "authenticityLabel": "Ojo: varias bases infladas",
         "isNewToday": false
@@ -208,7 +206,7 @@
       "enabled": true,
       "okJobs": 56,
       "failedJobs": 0,
-      "productsFetched": 345,
+      "productsFetched": 346,
       "lastError": null,
       "catalogCount": 488,
       "campaign": null
@@ -227,7 +225,7 @@
       "failedJobs": 0,
       "productsFetched": 310,
       "lastError": null,
-      "catalogCount": 516,
+      "catalogCount": 518,
       "campaign": null
     },
     "shopstar": {
@@ -242,7 +240,7 @@
       "enabled": true,
       "okJobs": 86,
       "failedJobs": 0,
-      "productsFetched": 520,
+      "productsFetched": 524,
       "lastError": null,
       "catalogCount": 905,
       "campaign": null
@@ -261,7 +259,7 @@
       "failedJobs": 0,
       "productsFetched": 286,
       "lastError": null,
-      "catalogCount": 553,
+      "catalogCount": 555,
       "campaign": null
     },
     "sony": {
@@ -293,7 +291,7 @@
       "enabled": true,
       "okJobs": 1,
       "failedJobs": 0,
-      "productsFetched": 67,
+      "productsFetched": 66,
       "lastError": null,
       "catalogCount": 106,
       "campaign": null
@@ -361,7 +359,7 @@
       "enabled": true,
       "okJobs": 13,
       "failedJobs": 0,
-      "productsFetched": 35,
+      "productsFetched": 36,
       "lastError": null,
       "catalogCount": 43,
       "campaign": null
@@ -414,7 +412,7 @@
       "failedJobs": 0,
       "productsFetched": 72,
       "lastError": null,
-      "catalogCount": 115,
+      "catalogCount": 116,
       "campaign": null
     },
     "paraiso": {
@@ -567,7 +565,7 @@
       "enabled": true,
       "okJobs": 35,
       "failedJobs": 0,
-      "productsFetched": 170,
+      "productsFetched": 169,
       "lastError": null,
       "catalogCount": 378,
       "campaign": null
