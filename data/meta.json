@@ -1,16 +1,16 @@
 {
-  "lastUpdatedAt": "2026-12-29T14:01:35.973Z",
+  "lastUpdatedAt": "2026-12-29T16:01:46.496Z",
   "lastUpdatedDate": "2026-12-29",
-  "elapsedMs": 65126,
+  "elapsedMs": 72767,
   "usdToPen": 3.496,
-  "totalProducts": 14592,
+  "totalProducts": 14607,
   "activeStores": 30,
   "totalConfiguredStores": 31,
-  "allTimeLows": 349,
-  "droppedToday": 228,
-  "fakeDiscounts": 6431,
-  "bugazosCount": 60,
-  "groupsCount": 1150,
+  "allTimeLows": 362,
+  "droppedToday": 247,
+  "fakeDiscounts": 6303,
+  "bugazosCount": 53,
+  "groupsCount": 1153,
   "activeCampaignsCount": 3,
   "campaignsScannedAt": "2026-12-29T12:00:08.016Z",
   "campaigns": [
@@ -65,11 +65,11 @@
         "Liquidación"
       ],
       "maxPromoPct": null,
-      "avgDiscountPct": 28,
-      "realDealsCount": 236,
-      "inflatedCount": 534,
+      "avgDiscountPct": 23,
+      "realDealsCount": 176,
+      "inflatedCount": 450,
       "totalProducts": 1063,
-      "droppedToday": 8,
+      "droppedToday": 1,
       "authenticity": "hype",
       "authenticityLabel": "Ojo: varias bases infladas",
       "isNewToday": false
@@ -90,7 +90,7 @@
       "failedJobs": 0,
       "productsFetched": 652,
       "lastError": null,
-      "catalogCount": 4630,
+      "catalogCount": 4634,
       "campaign": null
     },
     "tottus": {
@@ -105,9 +105,9 @@
       "enabled": true,
       "okJobs": 59,
       "failedJobs": 0,
-      "productsFetched": 300,
+      "productsFetched": 305,
       "lastError": null,
-      "catalogCount": 1268,
+      "catalogCount": 1276,
       "campaign": null
     },
     "plazavea": {
@@ -122,7 +122,7 @@
       "enabled": true,
       "okJobs": 102,
       "failedJobs": 0,
-      "productsFetched": 621,
+      "productsFetched": 616,
       "lastError": null,
       "catalogCount": 1122,
       "campaign": null
@@ -139,7 +139,7 @@
       "enabled": true,
       "okJobs": 85,
       "failedJobs": 0,
-      "productsFetched": 528,
+      "productsFetched": 526,
       "lastError": null,
       "catalogCount": 1063,
       "campaign": {
@@ -153,11 +153,11 @@
           "Liquidación"
         ],
         "maxPromoPct": null,
-        "avgDiscountPct": 28,
-        "realDealsCount": 236,
-        "inflatedCount": 534,
+        "avgDiscountPct": 23,
+        "realDealsCount": 176,
+        "inflatedCount": 450,
         "totalProducts": 1063,
-        "droppedToday": 8,
+        "droppedToday": 1,
         "authenticity": "hype",
         "authenticityLabel": "Ojo: varias bases infladas",
         "isNewToday": false
@@ -175,9 +175,9 @@
       "enabled": true,
       "okJobs": 51,
       "failedJobs": 0,
-      "productsFetched": 272,
+      "productsFetched": 278,
       "lastError": null,
-      "catalogCount": 574,
+      "catalogCount": 575,
       "campaign": null
     },
     "wong": {
@@ -209,7 +209,7 @@
       "enabled": true,
       "okJobs": 59,
       "failedJobs": 0,
-      "productsFetched": 230,
+      "productsFetched": 229,
       "lastError": null,
       "catalogCount": 382,
       "campaign": {
@@ -245,7 +245,7 @@
       "enabled": true,
       "okJobs": 56,
       "failedJobs": 0,
-      "productsFetched": 346,
+      "productsFetched": 344,
       "lastError": null,
       "catalogCount": 495,
       "campaign": null
@@ -262,7 +262,7 @@
       "enabled": true,
       "okJobs": 49,
       "failedJobs": 0,
-      "productsFetched": 310,
+      "productsFetched": 311,
       "lastError": null,
       "catalogCount": 527,
       "campaign": null
@@ -279,7 +279,7 @@
       "enabled": true,
       "okJobs": 86,
       "failedJobs": 0,
-      "productsFetched": 519,
+      "productsFetched": 518,
       "lastError": null,
       "catalogCount": 908,
       "campaign": null
@@ -298,7 +298,7 @@
       "failedJobs": 0,
       "productsFetched": 286,
       "lastError": null,
-      "catalogCount": 559,
+      "catalogCount": 561,
       "campaign": null
     },
     "sony": {
@@ -330,7 +330,7 @@
       "enabled": true,
       "okJobs": 1,
       "failedJobs": 0,
-      "productsFetched": 66,
+      "productsFetched": 65,
       "lastError": null,
       "catalogCount": 106,
       "campaign": null
