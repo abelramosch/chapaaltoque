@@ -1,16 +1,16 @@
 {
-  "lastUpdatedAt": "2026-12-30T20:01:35.192Z",
+  "lastUpdatedAt": "2026-12-30T22:01:31.548Z",
   "lastUpdatedDate": "2026-12-30",
-  "elapsedMs": 65976,
+  "elapsedMs": 61236,
   "usdToPen": 3.502,
-  "totalProducts": 14748,
+  "totalProducts": 14768,
   "activeStores": 30,
   "totalConfiguredStores": 31,
-  "allTimeLows": 408,
-  "droppedToday": 260,
-  "fakeDiscounts": 6453,
-  "bugazosCount": 51,
-  "groupsCount": 1104,
+  "allTimeLows": 415,
+  "droppedToday": 273,
+  "fakeDiscounts": 6450,
+  "bugazosCount": 65,
+  "groupsCount": 1099,
   "activeCampaignsCount": 3,
   "campaignsScannedAt": "2026-12-30T20:01:35.188Z",
   "campaigns": [
@@ -46,8 +46,8 @@
       ],
       "maxPromoPct": 60,
       "avgDiscountPct": 23,
-      "realDealsCount": 59,
-      "inflatedCount": 170,
+      "realDealsCount": 61,
+      "inflatedCount": 168,
       "totalProducts": 383,
       "droppedToday": 2,
       "authenticity": "hype",
@@ -66,8 +66,8 @@
       ],
       "maxPromoPct": null,
       "avgDiscountPct": 28,
-      "realDealsCount": 240,
-      "inflatedCount": 539,
+      "realDealsCount": 246,
+      "inflatedCount": 533,
       "totalProducts": 1072,
       "droppedToday": 6,
       "authenticity": "hype",
@@ -90,7 +90,7 @@
       "failedJobs": 0,
       "productsFetched": 652,
       "lastError": null,
-      "catalogCount": 4676,
+      "catalogCount": 4681,
       "campaign": null
     },
     "tottus": {
@@ -105,9 +105,9 @@
       "enabled": true,
       "okJobs": 59,
       "failedJobs": 0,
-      "productsFetched": 310,
+      "productsFetched": 309,
       "lastError": null,
-      "catalogCount": 1290,
+      "catalogCount": 1294,
       "campaign": null
     },
     "plazavea": {
@@ -122,7 +122,7 @@
       "enabled": true,
       "okJobs": 102,
       "failedJobs": 0,
-      "productsFetched": 620,
+      "productsFetched": 621,
       "lastError": null,
       "catalogCount": 1131,
       "campaign": null
@@ -139,7 +139,7 @@
       "enabled": true,
       "okJobs": 85,
       "failedJobs": 0,
-      "productsFetched": 529,
+      "productsFetched": 527,
       "lastError": null,
       "catalogCount": 1072,
       "campaign": {
@@ -154,8 +154,8 @@
         ],
         "maxPromoPct": null,
         "avgDiscountPct": 28,
-        "realDealsCount": 240,
-        "inflatedCount": 539,
+        "realDealsCount": 246,
+        "inflatedCount": 533,
         "totalProducts": 1072,
         "droppedToday": 6,
         "authenticity": "hype",
@@ -177,7 +177,7 @@
       "failedJobs": 0,
       "productsFetched": 279,
       "lastError": null,
-      "catalogCount": 583,
+      "catalogCount": 584,
       "campaign": null
     },
     "wong": {
@@ -209,7 +209,7 @@
       "enabled": true,
       "okJobs": 59,
       "failedJobs": 0,
-      "productsFetched": 232,
+      "productsFetched": 233,
       "lastError": null,
       "catalogCount": 383,
       "campaign": {
@@ -224,8 +224,8 @@
         ],
         "maxPromoPct": 60,
         "avgDiscountPct": 23,
-        "realDealsCount": 59,
-        "inflatedCount": 170,
+        "realDealsCount": 61,
+        "inflatedCount": 168,
         "totalProducts": 383,
         "droppedToday": 2,
         "authenticity": "hype",
@@ -245,9 +245,9 @@
       "enabled": true,
       "okJobs": 56,
       "failedJobs": 0,
-      "productsFetched": 343,
+      "productsFetched": 342,
       "lastError": null,
-      "catalogCount": 502,
+      "catalogCount": 504,
       "campaign": null
     },
     "carsa": {
@@ -262,7 +262,7 @@
       "enabled": true,
       "okJobs": 49,
       "failedJobs": 0,
-      "productsFetched": 311,
+      "productsFetched": 310,
       "lastError": null,
       "catalogCount": 541,
       "campaign": null
@@ -279,7 +279,7 @@
       "enabled": true,
       "okJobs": 86,
       "failedJobs": 0,
-      "productsFetched": 520,
+      "productsFetched": 521,
       "lastError": null,
       "catalogCount": 909,
       "campaign": null
@@ -449,7 +449,7 @@
       "enabled": true,
       "okJobs": 26,
       "failedJobs": 0,
-      "productsFetched": 72,
+      "productsFetched": 74,
       "lastError": null,
       "catalogCount": 119,
       "campaign": null
@@ -589,7 +589,7 @@
       "failedJobs": 0,
       "productsFetched": 220,
       "lastError": null,
-      "catalogCount": 672,
+      "catalogCount": 680,
       "campaign": null
     },
     "tailoy": {
