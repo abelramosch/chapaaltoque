@@ -1,18 +1,18 @@
 {
-  "lastUpdatedAt": "2026-12-30T03:01:41.130Z",
-  "lastUpdatedDate": "2026-12-29",
-  "elapsedMs": 65740,
+  "lastUpdatedAt": "2026-12-30T11:59:55.986Z",
+  "lastUpdatedDate": "2026-12-30",
+  "elapsedMs": 87240,
   "usdToPen": 3.502,
-  "totalProducts": 14691,
+  "totalProducts": 14711,
   "activeStores": 30,
   "totalConfiguredStores": 31,
-  "allTimeLows": 388,
-  "droppedToday": 288,
-  "fakeDiscounts": 6435,
-  "bugazosCount": 61,
-  "groupsCount": 1183,
+  "allTimeLows": 397,
+  "droppedToday": 223,
+  "fakeDiscounts": 6415,
+  "bugazosCount": 56,
+  "groupsCount": 1094,
   "activeCampaignsCount": 3,
-  "campaignsScannedAt": "2026-12-30T03:01:41.125Z",
+  "campaignsScannedAt": "2026-12-30T11:59:55.980Z",
   "campaigns": [
     {
       "storeId": "cassinelli",
@@ -25,11 +25,11 @@
         "Aniversario"
       ],
       "maxPromoPct": null,
-      "avgDiscountPct": 27,
-      "realDealsCount": 10,
+      "avgDiscountPct": 28,
+      "realDealsCount": 11,
       "inflatedCount": 20,
       "totalProducts": 53,
-      "droppedToday": 0,
+      "droppedToday": 1,
       "authenticity": "hype",
       "authenticityLabel": "Ojo: varias bases infladas",
       "isNewToday": false
@@ -46,10 +46,10 @@
       ],
       "maxPromoPct": 60,
       "avgDiscountPct": 23,
-      "realDealsCount": 59,
-      "inflatedCount": 170,
+      "realDealsCount": 61,
+      "inflatedCount": 168,
       "totalProducts": 383,
-      "droppedToday": 4,
+      "droppedToday": 2,
       "authenticity": "hype",
       "authenticityLabel": "Ojo: varias bases infladas",
       "isNewToday": false
@@ -66,10 +66,10 @@
       ],
       "maxPromoPct": null,
       "avgDiscountPct": 28,
-      "realDealsCount": 248,
-      "inflatedCount": 530,
-      "totalProducts": 1070,
-      "droppedToday": 12,
+      "realDealsCount": 239,
+      "inflatedCount": 540,
+      "totalProducts": 1072,
+      "droppedToday": 0,
       "authenticity": "hype",
       "authenticityLabel": "Ojo: varias bases infladas",
       "isNewToday": false
@@ -90,7 +90,7 @@
       "failedJobs": 0,
       "productsFetched": 652,
       "lastError": null,
-      "catalogCount": 4659,
+      "catalogCount": 4666,
       "campaign": null
     },
     "tottus": {
@@ -105,9 +105,9 @@
       "enabled": true,
       "okJobs": 59,
       "failedJobs": 0,
-      "productsFetched": 308,
+      "productsFetched": 307,
       "lastError": null,
-      "catalogCount": 1284,
+      "catalogCount": 1285,
       "campaign": null
     },
     "plazavea": {
@@ -122,9 +122,9 @@
       "enabled": true,
       "okJobs": 102,
       "failedJobs": 0,
-      "productsFetched": 622,
+      "productsFetched": 621,
       "lastError": null,
-      "catalogCount": 1125,
+      "catalogCount": 1131,
       "campaign": null
     },
     "oechsle": {
@@ -139,9 +139,9 @@
       "enabled": true,
       "okJobs": 85,
       "failedJobs": 0,
-      "productsFetched": 529,
+      "productsFetched": 528,
       "lastError": null,
-      "catalogCount": 1070,
+      "catalogCount": 1072,
       "campaign": {
         "storeId": "oechsle",
         "storeName": "Oechsle",
@@ -154,10 +154,10 @@
         ],
         "maxPromoPct": null,
         "avgDiscountPct": 28,
-        "realDealsCount": 248,
-        "inflatedCount": 530,
-        "totalProducts": 1070,
-        "droppedToday": 12,
+        "realDealsCount": 239,
+        "inflatedCount": 540,
+        "totalProducts": 1072,
+        "droppedToday": 0,
         "authenticity": "hype",
         "authenticityLabel": "Ojo: varias bases infladas",
         "isNewToday": false
@@ -177,7 +177,7 @@
       "failedJobs": 0,
       "productsFetched": 279,
       "lastError": null,
-      "catalogCount": 581,
+      "catalogCount": 583,
       "campaign": null
     },
     "wong": {
@@ -192,7 +192,7 @@
       "enabled": true,
       "okJobs": 59,
       "failedJobs": 0,
-      "productsFetched": 236,
+      "productsFetched": 238,
       "lastError": null,
       "catalogCount": 461,
       "campaign": null
@@ -209,7 +209,7 @@
       "enabled": true,
       "okJobs": 59,
       "failedJobs": 0,
-      "productsFetched": 229,
+      "productsFetched": 232,
       "lastError": null,
       "catalogCount": 383,
       "campaign": {
@@ -224,10 +224,10 @@
         ],
         "maxPromoPct": 60,
         "avgDiscountPct": 23,
-        "realDealsCount": 59,
-        "inflatedCount": 170,
+        "realDealsCount": 61,
+        "inflatedCount": 168,
         "totalProducts": 383,
-        "droppedToday": 4,
+        "droppedToday": 2,
         "authenticity": "hype",
         "authenticityLabel": "Ojo: varias bases infladas",
         "isNewToday": false
@@ -245,7 +245,7 @@
       "enabled": true,
       "okJobs": 56,
       "failedJobs": 0,
-      "productsFetched": 345,
+      "productsFetched": 343,
       "lastError": null,
       "catalogCount": 498,
       "campaign": null
@@ -279,7 +279,7 @@
       "enabled": true,
       "okJobs": 86,
       "failedJobs": 0,
-      "productsFetched": 523,
+      "productsFetched": 518,
       "lastError": null,
       "catalogCount": 909,
       "campaign": null
@@ -398,7 +398,7 @@
       "enabled": true,
       "okJobs": 13,
       "failedJobs": 0,
-      "productsFetched": 36,
+      "productsFetched": 37,
       "lastError": null,
       "catalogCount": 44,
       "campaign": null
@@ -485,7 +485,7 @@
       "failedJobs": 0,
       "productsFetched": 143,
       "lastError": null,
-      "catalogCount": 218,
+      "catalogCount": 220,
       "campaign": null
     },
     "cassinelli": {
@@ -514,11 +514,11 @@
           "Aniversario"
         ],
         "maxPromoPct": null,
-        "avgDiscountPct": 27,
-        "realDealsCount": 10,
+        "avgDiscountPct": 28,
+        "realDealsCount": 11,
         "inflatedCount": 20,
         "totalProducts": 53,
-        "droppedToday": 0,
+        "droppedToday": 1,
         "authenticity": "hype",
         "authenticityLabel": "Ojo: varias bases infladas",
         "isNewToday": false
@@ -553,7 +553,7 @@
       "enabled": true,
       "okJobs": 6,
       "failedJobs": 0,
-      "productsFetched": 28,
+      "productsFetched": 27,
       "lastError": null,
       "catalogCount": 57,
       "campaign": null
@@ -585,10 +585,10 @@
       "badgeBg": "#DBEAFE",
       "badgeText": "#1E40AF",
       "enabled": true,
-      "okJobs": 12,
-      "failedJobs": 0,
-      "productsFetched": 220,
-      "lastError": null,
+      "okJobs": 0,
+      "failedJobs": 12,
+      "productsFetched": 0,
+      "lastError": "HTTP 403",
       "catalogCount": 661,
       "campaign": null
     },
@@ -605,7 +605,7 @@
       "okJobs": 0,
       "failedJobs": 4,
       "productsFetched": 0,
-      "lastError": "HTTP 503",
+      "lastError": "HTTP 404",
       "skippedByCircuitBreaker": 31,
       "catalogCount": 379,
       "campaign": null
