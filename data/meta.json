@@ -1,16 +1,16 @@
 {
-  "lastUpdatedAt": "2026-12-30T14:01:34.961Z",
+  "lastUpdatedAt": "2026-12-30T16:15:37.805Z",
   "lastUpdatedDate": "2026-12-30",
-  "elapsedMs": 60193,
+  "elapsedMs": 61887,
   "usdToPen": 3.502,
-  "totalProducts": 14714,
+  "totalProducts": 14725,
   "activeStores": 30,
   "totalConfiguredStores": 31,
-  "allTimeLows": 398,
-  "droppedToday": 226,
-  "fakeDiscounts": 6432,
-  "bugazosCount": 57,
-  "groupsCount": 1100,
+  "allTimeLows": 396,
+  "droppedToday": 233,
+  "fakeDiscounts": 6424,
+  "bugazosCount": 56,
+  "groupsCount": 1094,
   "activeCampaignsCount": 3,
   "campaignsScannedAt": "2026-12-30T11:59:55.980Z",
   "campaigns": [
@@ -67,7 +67,7 @@
       "maxPromoPct": null,
       "avgDiscountPct": 28,
       "realDealsCount": 241,
-      "inflatedCount": 537,
+      "inflatedCount": 538,
       "totalProducts": 1072,
       "droppedToday": 0,
       "authenticity": "hype",
@@ -90,7 +90,7 @@
       "failedJobs": 0,
       "productsFetched": 652,
       "lastError": null,
-      "catalogCount": 4668,
+      "catalogCount": 4671,
       "campaign": null
     },
     "tottus": {
@@ -105,7 +105,7 @@
       "enabled": true,
       "okJobs": 59,
       "failedJobs": 0,
-      "productsFetched": 309,
+      "productsFetched": 310,
       "lastError": null,
       "catalogCount": 1286,
       "campaign": null
@@ -122,7 +122,7 @@
       "enabled": true,
       "okJobs": 102,
       "failedJobs": 0,
-      "productsFetched": 621,
+      "productsFetched": 614,
       "lastError": null,
       "catalogCount": 1131,
       "campaign": null
@@ -155,7 +155,7 @@
         "maxPromoPct": null,
         "avgDiscountPct": 28,
         "realDealsCount": 241,
-        "inflatedCount": 537,
+        "inflatedCount": 538,
         "totalProducts": 1072,
         "droppedToday": 0,
         "authenticity": "hype",
@@ -192,7 +192,7 @@
       "enabled": true,
       "okJobs": 59,
       "failedJobs": 0,
-      "productsFetched": 238,
+      "productsFetched": 237,
       "lastError": null,
       "catalogCount": 461,
       "campaign": null
@@ -209,7 +209,7 @@
       "enabled": true,
       "okJobs": 59,
       "failedJobs": 0,
-      "productsFetched": 232,
+      "productsFetched": 231,
       "lastError": null,
       "catalogCount": 383,
       "campaign": {
@@ -245,7 +245,7 @@
       "enabled": true,
       "okJobs": 56,
       "failedJobs": 0,
-      "productsFetched": 344,
+      "productsFetched": 343,
       "lastError": null,
       "catalogCount": 498,
       "campaign": null
@@ -262,7 +262,7 @@
       "enabled": true,
       "okJobs": 49,
       "failedJobs": 0,
-      "productsFetched": 311,
+      "productsFetched": 310,
       "lastError": null,
       "catalogCount": 538,
       "campaign": null
@@ -279,7 +279,7 @@
       "enabled": true,
       "okJobs": 86,
       "failedJobs": 0,
-      "productsFetched": 519,
+      "productsFetched": 518,
       "lastError": null,
       "catalogCount": 909,
       "campaign": null
@@ -589,7 +589,7 @@
       "failedJobs": 0,
       "productsFetched": 220,
       "lastError": null,
-      "catalogCount": 661,
+      "catalogCount": 669,
       "campaign": null
     },
     "tailoy": {
