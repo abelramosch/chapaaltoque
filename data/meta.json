@@ -1,18 +1,18 @@
 {
-  "lastUpdatedAt": "2026-12-31T17:59:14.023Z",
+  "lastUpdatedAt": "2026-12-31T20:01:43.875Z",
   "lastUpdatedDate": "2026-12-31",
-  "elapsedMs": 56381,
+  "elapsedMs": 71924,
   "usdToPen": 3.503,
-  "totalProducts": 15292,
+  "totalProducts": 15324,
   "activeStores": 31,
   "totalConfiguredStores": 32,
-  "allTimeLows": 416,
-  "droppedToday": 219,
-  "fakeDiscounts": 6558,
-  "bugazosCount": 58,
-  "groupsCount": 1145,
+  "allTimeLows": 414,
+  "droppedToday": 235,
+  "fakeDiscounts": 6562,
+  "bugazosCount": 57,
+  "groupsCount": 1150,
   "activeCampaignsCount": 3,
-  "campaignsScannedAt": "2026-12-31T11:59:44.300Z",
+  "campaignsScannedAt": "2026-12-31T20:01:43.869Z",
   "campaigns": [
     {
       "storeId": "cassinelli",
@@ -46,8 +46,8 @@
       ],
       "maxPromoPct": 60,
       "avgDiscountPct": 23,
-      "realDealsCount": 67,
-      "inflatedCount": 167,
+      "realDealsCount": 66,
+      "inflatedCount": 168,
       "totalProducts": 386,
       "droppedToday": 8,
       "authenticity": "hype",
@@ -66,10 +66,10 @@
       ],
       "maxPromoPct": null,
       "avgDiscountPct": 29,
-      "realDealsCount": 262,
+      "realDealsCount": 261,
       "inflatedCount": 564,
       "totalProducts": 1128,
-      "droppedToday": 3,
+      "droppedToday": 4,
       "authenticity": "hype",
       "authenticityLabel": "Ojo: varias bases infladas",
       "isNewToday": false
@@ -90,7 +90,7 @@
       "failedJobs": 0,
       "productsFetched": 724,
       "lastError": null,
-      "catalogCount": 4762,
+      "catalogCount": 4770,
       "campaign": null
     },
     "tottus": {
@@ -107,7 +107,7 @@
       "failedJobs": 0,
       "productsFetched": 307,
       "lastError": null,
-      "catalogCount": 1302,
+      "catalogCount": 1303,
       "campaign": null
     },
     "plazavea": {
@@ -122,9 +122,9 @@
       "enabled": true,
       "okJobs": 111,
       "failedJobs": 0,
-      "productsFetched": 698,
+      "productsFetched": 695,
       "lastError": null,
-      "catalogCount": 1203,
+      "catalogCount": 1214,
       "campaign": null
     },
     "oechsle": {
@@ -139,7 +139,7 @@
       "enabled": true,
       "okJobs": 94,
       "failedJobs": 0,
-      "productsFetched": 605,
+      "productsFetched": 606,
       "lastError": null,
       "catalogCount": 1128,
       "campaign": {
@@ -154,10 +154,10 @@
         ],
         "maxPromoPct": null,
         "avgDiscountPct": 29,
-        "realDealsCount": 262,
+        "realDealsCount": 261,
         "inflatedCount": 564,
         "totalProducts": 1128,
-        "droppedToday": 3,
+        "droppedToday": 4,
         "authenticity": "hype",
         "authenticityLabel": "Ojo: varias bases infladas",
         "isNewToday": false
@@ -224,8 +224,8 @@
         ],
         "maxPromoPct": 60,
         "avgDiscountPct": 23,
-        "realDealsCount": 67,
-        "inflatedCount": 167,
+        "realDealsCount": 66,
+        "inflatedCount": 168,
         "totalProducts": 386,
         "droppedToday": 8,
         "authenticity": "hype",
@@ -264,7 +264,7 @@
       "failedJobs": 0,
       "productsFetched": 311,
       "lastError": null,
-      "catalogCount": 545,
+      "catalogCount": 549,
       "campaign": null
     },
     "shopstar": {
@@ -279,9 +279,9 @@
       "enabled": true,
       "okJobs": 95,
       "failedJobs": 0,
-      "productsFetched": 592,
+      "productsFetched": 598,
       "lastError": null,
-      "catalogCount": 977,
+      "catalogCount": 978,
       "campaign": null
     },
     "estilos": {
@@ -313,7 +313,7 @@
       "enabled": true,
       "okJobs": 16,
       "failedJobs": 0,
-      "productsFetched": 86,
+      "productsFetched": 85,
       "lastError": null,
       "catalogCount": 102,
       "campaign": null
@@ -398,7 +398,7 @@
       "enabled": true,
       "okJobs": 13,
       "failedJobs": 0,
-      "productsFetched": 33,
+      "productsFetched": 36,
       "lastError": null,
       "catalogCount": 44,
       "campaign": null
@@ -620,12 +620,11 @@
       "badgeBg": "#E0F2FE",
       "badgeText": "#0369A1",
       "enabled": true,
-      "okJobs": 0,
-      "failedJobs": 6,
-      "productsFetched": 0,
-      "lastError": "This operation was aborted",
-      "skippedByCircuitBreaker": 28,
-      "catalogCount": 186,
+      "okJobs": 34,
+      "failedJobs": 0,
+      "productsFetched": 141,
+      "lastError": null,
+      "catalogCount": 193,
       "campaign": null
     },
     "sercoplus": {
