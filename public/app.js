@@ -192,6 +192,9 @@ const KNOWN_BRAND_ALIASES = {
 
   // Relojes
   invicta: 'Invicta',
+  'invicta peru': 'Invicta',
+  technomarine: 'Technomarine',
+  glycine: 'Glycine',
   casio: 'Casio',
   'g-shock': 'Casio',
   gshock: 'Casio',
@@ -343,7 +346,7 @@ const state = {
   ghPollTimer: null,
 
   // UI state
-  activeTab: 'deals', // deals | bugazos | anticyber | groups | watchlist | live-search | stores
+  activeTab: 'deals', // deals | relojes | bugazos | anticyber | groups | watchlist | live-search | stores
   viewMode: typeof window !== 'undefined' && window.innerWidth < 768 ? 'grid' : 'table',
   pageSize: 60,
   groupsQuery: '',
@@ -354,6 +357,7 @@ const state = {
     brand: 'all',
     verdict: 'all',
     cyber: 'all',
+    watchFilter: 'all',
     sort: 'featured',
     minPrice: '',
     maxPrice: '',
@@ -422,7 +426,7 @@ function applyModeUi() {
 function restoreStateFromUrl() {
   try {
     const params = new URLSearchParams(window.location.search);
-    const validTabs = new Set(['deals', 'bugazos', 'anticyber', 'groups', 'watchlist', 'live-search', 'stores']);
+    const validTabs = new Set(['deals', 'relojes', 'bugazos', 'anticyber', 'groups', 'watchlist', 'live-search', 'stores']);
     const tab = params.get('tab');
     if (tab && validTabs.has(tab)) {
       state.activeTab = tab;
@@ -430,7 +434,12 @@ function restoreStateFromUrl() {
     const q = params.get('q');
     if (q) state.filters.search = q;
     const cat = params.get('cat');
-    if (cat) state.filters.category = cat;
+    if (cat === 'relojes' && !tab) {
+      state.activeTab = 'relojes';
+      state.filters.category = 'all';
+    } else if (cat) {
+      state.filters.category = cat;
+    }
     const store = params.get('store');
     if (store) state.filters.store = store;
     const brand = params.get('brand');
@@ -439,6 +448,10 @@ function restoreStateFromUrl() {
     if (verdict) state.filters.verdict = verdict;
     const cyber = params.get('cyber');
     if (cyber && ['all', 'real_drop', 'cyber_trap'].includes(cyber)) state.filters.cyber = cyber;
+    const watch = params.get('watch');
+    if (watch && ['all', 'invicta', 'casio', 'invicta_official', 'under299', 'multistore'].includes(watch)) {
+      state.filters.watchFilter = watch;
+    }
     const sort = params.get('sort');
     const validSorts = new Set(['featured', 'score', 'real_discount', 'store_discount', 'drop_today', 'price_asc', 'price_desc']);
     if (sort && validSorts.has(sort)) state.filters.sort = sort;
@@ -461,11 +474,12 @@ function syncUrlWithState() {
     };
     setOrDel('tab', state.activeTab, 'deals');
     setOrDel('q', state.filters.search.trim(), '');
-    setOrDel('cat', state.filters.category, 'all');
+    setOrDel('cat', state.activeTab === 'relojes' ? 'all' : state.filters.category, 'all');
     setOrDel('store', state.filters.store, 'all');
     setOrDel('brand', state.filters.brand, 'all');
     setOrDel('verdict', state.filters.verdict, 'all');
     setOrDel('cyber', state.filters.cyber, 'all');
+    setOrDel('watch', state.activeTab === 'relojes' ? state.filters.watchFilter : 'all', 'all');
     setOrDel('sort', state.filters.sort, 'featured');
     setOrDel('min', state.filters.minPrice, '');
     setOrDel('max', state.filters.maxPrice, '');
@@ -499,6 +513,9 @@ function syncFilterInputsFromState() {
 
   document.querySelectorAll('#anticyber-subfilters .chip-btn').forEach((b) => {
     b.classList.toggle('active', b.dataset.cyber === state.filters.cyber);
+  });
+  document.querySelectorAll('#relojes-subfilters .chip-btn').forEach((b) => {
+    b.classList.toggle('active', b.dataset.watchFilter === state.filters.watchFilter);
   });
   document.querySelectorAll('.tab-btn').forEach((b) => {
     const active = b.dataset.tab === state.activeTab;
@@ -730,14 +747,16 @@ function applyTheme(theme) {
 // Filter Population & Filtering Logic
 // ============================================================================
 function populateFilterOptions() {
-  // Category chips (hide "Mi Seguimiento" when empty so visitors don't see a dead 0-item tab)
+  // Category chips (hide "Relojes" since it has its own dedicated top tab, and hide empty "Mi Seguimiento")
   const chipsEl = document.getElementById('category-chips');
   const catCounts = {};
   for (const p of state.catalog) {
     catCounts[p.category] = (catCounts[p.category] || 0) + 1;
   }
   const visibleCats = state.categories.filter(
-    (c) => c.id !== 'personal' || (catCounts.personal || 0) > 0 || state.filters.category === 'personal'
+    (c) =>
+      c.id !== 'relojes' &&
+      (c.id !== 'personal' || (catCounts.personal || 0) > 0 || state.filters.category === 'personal')
   );
   const allCats = [{ id: 'all', label: 'Todas las categorías' }, ...visibleCats];
   chipsEl.innerHTML = allCats
@@ -750,10 +769,12 @@ function populateFilterOptions() {
     )
     .join('');
 
-  // Store select
+  // Store select (scoped to watches when on the dedicated Relojes tab)
   const storeSelect = document.getElementById('filter-store');
   const storeCounts = {};
+  const isRelojesTab = state.activeTab === 'relojes';
   for (const p of state.catalog) {
+    if (isRelojesTab && p.category !== 'relojes') continue;
     storeCounts[p.storeId] = (storeCounts[p.storeId] || 0) + 1;
   }
   const activeStores = Object.entries(storeCounts).sort((a, b) => b[1] - a[1]);
@@ -765,6 +786,9 @@ function populateFilterOptions() {
         return `<option value="${escapeHtml(id)}">${escapeHtml(name)} (${count})</option>`;
       })
       .join('');
+  if (state.filters.store !== 'all' && !storeCounts[state.filters.store]) {
+    state.filters.store = 'all';
+  }
   storeSelect.value = state.filters.store;
 
   populateBrandOptions();
@@ -774,10 +798,12 @@ function populateBrandOptions() {
   const brandSelect = document.getElementById('filter-brand');
   if (!brandSelect) return;
 
-  // Scope brand counts to the currently selected store & category for crisp UX
+  const isRelojesTab = state.activeTab === 'relojes';
+  // Scope brand counts to the currently selected store & category (or Relojes tab) for crisp UX
   const scoped = state.catalog.filter((p) => {
+    if (isRelojesTab && p.category !== 'relojes') return false;
     if (state.filters.store !== 'all' && p.storeId !== state.filters.store) return false;
-    if (state.filters.category !== 'all' && p.category !== state.filters.category) return false;
+    if (!isRelojesTab && state.filters.category !== 'all' && p.category !== state.filters.category) return false;
     return true;
   });
 
@@ -878,8 +904,16 @@ function interleaveFeaturedProducts(scoreSortedList) {
   return [...head, ...rest];
 }
 
+function isInvictaWatch(p) {
+  return p.brandKey === 'invicta' || /\binvicta\b/i.test(`${p.title || ''} ${p.brand || ''}`);
+}
+
+function isCasioWatch(p) {
+  return p.brandKey === 'casio' || /\b(casio|g-?shock|edifice|baby-?g)\b/i.test(`${p.title || ''} ${p.brand || ''}`);
+}
+
 function getFilteredProducts() {
-  const { search, category, store, brand, verdict, cyber, sort, minPrice, maxPrice, inStockOnly } = state.filters;
+  const { search, category, store, brand, verdict, cyber, watchFilter, sort, minPrice, maxPrice, inStockOnly } = state.filters;
   const q = search.trim().toLowerCase();
   const minP = Number(minPrice) > 0 ? Number(minPrice) : 0;
   const maxP = Number(maxPrice) > 0 ? Number(maxPrice) : Infinity;
@@ -887,7 +921,14 @@ function getFilteredProducts() {
   let list = state.catalog.filter((p) => {
     if (inStockOnly && p.inStock === false) return false;
 
-    if (state.activeTab === 'bugazos') {
+    if (state.activeTab === 'relojes') {
+      if (p.category !== 'relojes') return false;
+      if (watchFilter === 'invicta' && !isInvictaWatch(p)) return false;
+      if (watchFilter === 'casio' && !isCasioWatch(p)) return false;
+      if (watchFilter === 'invicta_official' && p.storeId !== 'invicta') return false;
+      if (watchFilter === 'under299' && getUserPrice(p).price > 299) return false;
+      if (watchFilter === 'multistore' && (p.peerCount || 1) < 2) return false;
+    } else if (state.activeTab === 'bugazos') {
       if (!p.stats.isBugazo) return false;
     } else if (state.activeTab === 'anticyber') {
       const isReal = p.stats.cyberStatus === 'real_drop' || p.stats.verdict === 'all_time_low';
@@ -895,9 +936,14 @@ function getFilteredProducts() {
       if (cyber === 'real_drop' && !isReal) return false;
       if (cyber === 'cyber_trap' && !isTrap) return false;
       if (cyber === 'all' && !isReal && !isTrap) return false;
+    } else if (state.activeTab === 'deals') {
+      // Keep Relojes cleanly in its own dedicated tab when browsing default unfiltered Mejores Ofertas
+      if (category === 'all' && !q && store === 'all' && brand === 'all' && p.category === 'relojes') {
+        return false;
+      }
     }
 
-    if (category !== 'all' && p.category !== category) return false;
+    if (state.activeTab !== 'relojes' && category !== 'all' && p.category !== category) return false;
     if (store !== 'all' && p.storeId !== store) return false;
     if (brand !== 'all' && p.brandKey !== brand) return false;
 
@@ -1004,15 +1050,13 @@ function renderCampaignsStrip() {
 
   row.querySelectorAll('[data-campaign-store]').forEach((btn) => {
     btn.addEventListener('click', () => {
-      state.filters.store = btn.dataset.campaignStore;
+      const targetStore = btn.dataset.campaignStore;
+      state.filters.store = targetStore;
       state.filters.brand = 'all';
       state.filters.verdict = 'all';
-      const storeSel = document.getElementById('filter-store');
-      const verdictSel = document.getElementById('filter-verdict');
-      if (storeSel) storeSel.value = state.filters.store;
-      if (verdictSel) verdictSel.value = 'all';
-      populateBrandOptions();
-      switchTab('deals');
+      state.filters.watchFilter = 'all';
+      const targetTab = targetStore === 'invicta' ? 'relojes' : 'deals';
+      switchTab(targetTab);
     });
   });
 }
@@ -1032,6 +1076,7 @@ function renderKpis() {
   const inflated = state.catalog.filter((p) => p.stats.cyberStatus === 'cyber_trap' || p.stats.isFakeDiscount || p.stats.listPriceInflated).length;
   const bugazos = state.catalog.filter((p) => p.stats.isBugazo).length;
   const antiCyberTotal = realDrops + inflated;
+  const watchesInStock = state.catalog.filter((p) => p.category === 'relojes' && p.inStock !== false);
 
   setText('kpi-total', total.toLocaleString('es-PE'));
   setText('kpi-stores', activeStores);
@@ -1040,6 +1085,7 @@ function renderKpis() {
   setText('kpi-inflated', inflated.toLocaleString('es-PE'));
 
   const groupsCount = state.groupsLoaded ? state.groups.length : (state.meta?.groupsCount || state.groups.length || 0);
+  setText('badge-relojes', watchesInStock.length);
   setText('badge-bugazos', bugazos);
   setText('badge-anticyber', antiCyberTotal);
   setText('badge-groups', groupsCount);
@@ -1056,6 +1102,26 @@ function renderKpis() {
     if (btnTrap) btnTrap.textContent = `Trampas / Inflados (${inflated})`;
   }
 
+  // Update Relojes subfilter chip counts
+  const subWatch = document.getElementById('relojes-subfilters');
+  if (subWatch) {
+    const invCount = watchesInStock.filter(isInvictaWatch).length;
+    const casioCount = watchesInStock.filter(isCasioWatch).length;
+    const officialCount = watchesInStock.filter((p) => p.storeId === 'invicta').length;
+    const under299Count = watchesInStock.filter((p) => getUserPrice(p).price <= 299).length;
+    const multiCount = watchesInStock.filter((p) => (p.peerCount || 1) >= 2).length;
+    const setChip = (key, label) => {
+      const el = subWatch.querySelector(`[data-watch-filter="${key}"]`);
+      if (el) el.textContent = label;
+    };
+    setChip('all', `Todos (${watchesInStock.length})`);
+    setChip('invicta', `Invicta (${invCount})`);
+    setChip('casio', `Casio / G-Shock (${casioCount})`);
+    setChip('invicta_official', `Tienda Invicta Perú (${officialCount})`);
+    setChip('under299', `Hasta S/ 299 (${under299Count})`);
+    setChip('multistore', `Comparar tiendas (${multiCount})`);
+  }
+
   const summary = document.getElementById('last-updated-summary');
   if (state.meta?.lastUpdatedAt) {
     const dt = new Date(state.meta.lastUpdatedAt);
@@ -1070,7 +1136,7 @@ function renderKpis() {
 }
 
 function renderActivePanel() {
-  const isCatalog = ['deals', 'bugazos', 'anticyber'].includes(state.activeTab);
+  const isCatalog = ['deals', 'relojes', 'bugazos', 'anticyber'].includes(state.activeTab);
   document.getElementById('panel-catalog').hidden = !isCatalog;
   document.getElementById('catalog-view-controls').hidden = !isCatalog;
   document.getElementById('panel-groups').hidden = state.activeTab !== 'groups';
@@ -1088,9 +1154,23 @@ function renderActivePanel() {
 function renderCatalog() {
   const banner = document.getElementById('catalog-mode-banner');
   const subCyber = document.getElementById('anticyber-subfilters');
-  if (state.activeTab === 'bugazos') {
+  const subWatch = document.getElementById('relojes-subfilters');
+  const catRow = document.getElementById('filter-row-categories');
+  if (catRow) catRow.hidden = state.activeTab === 'relojes';
+
+  if (state.activeTab === 'relojes') {
     banner.hidden = false;
     subCyber.hidden = true;
+    if (subWatch) subWatch.hidden = false;
+    setText('catalog-mode-title', '⌚ Relojería Perú — Invicta, Casio / G-Shock y Tienda Oficial Invicta Perú');
+    setText(
+      'catalog-mode-desc',
+      'Apartado dedicado de relojes con ofertas actualizadas de Invicta Perú (invicta.com.pe), Falabella, PlazaVea, Oechsle y Shopstar, con comparativa de precios entre tiendas.'
+    );
+  } else if (state.activeTab === 'bugazos') {
+    banner.hidden = false;
+    subCyber.hidden = true;
+    if (subWatch) subWatch.hidden = true;
     setText('catalog-mode-title', '⚡ Detector de Bugazos Reales (Sin Precios Base Inflados)');
     setText(
       'catalog-mode-desc',
@@ -1099,6 +1179,7 @@ function renderCatalog() {
   } else if (state.activeTab === 'anticyber') {
     banner.hidden = false;
     subCyber.hidden = false;
+    if (subWatch) subWatch.hidden = true;
     setText('catalog-mode-title', '🕵️ Verificador Anti-Cyber y Precios Base Inflados');
     setText(
       'catalog-mode-desc',
@@ -1107,11 +1188,14 @@ function renderCatalog() {
   } else {
     banner.hidden = true;
     subCyber.hidden = true;
+    if (subWatch) subWatch.hidden = true;
   }
 
   const filtered = getFilteredProducts();
   const visible = filtered.slice(0, state.pageSize);
-  const countLabel = `${filtered.length.toLocaleString('es-PE')} ${filtered.length === 1 ? 'producto' : 'productos'}`;
+  const unitSingular = state.activeTab === 'relojes' ? 'reloj' : 'producto';
+  const unitPlural = state.activeTab === 'relojes' ? 'relojes' : 'productos';
+  const countLabel = `${filtered.length.toLocaleString('es-PE')} ${filtered.length === 1 ? unitSingular : unitPlural}`;
 
   setText('results-count', countLabel);
   setText('results-count-mobile', countLabel);
@@ -1133,7 +1217,8 @@ function renderCatalog() {
 
   const hasFilters =
     Boolean(state.filters.search) ||
-    state.filters.category !== 'all' ||
+    (state.activeTab !== 'relojes' && state.filters.category !== 'all') ||
+    (state.activeTab === 'relojes' && state.filters.watchFilter !== 'all') ||
     state.filters.store !== 'all' ||
     state.filters.brand !== 'all' ||
     state.filters.verdict !== 'all' ||
@@ -1723,11 +1808,11 @@ function renderStoresPanel() {
 
   grid.querySelectorAll('[data-jump-store]').forEach((card) => {
     card.addEventListener('click', () => {
-      state.filters.store = card.dataset.jumpStore;
+      const targetStore = card.dataset.jumpStore;
+      state.filters.store = targetStore;
       state.filters.brand = 'all';
-      document.getElementById('filter-store').value = state.filters.store;
-      populateBrandOptions();
-      switchTab('deals');
+      state.filters.watchFilter = 'all';
+      switchTab(targetStore === 'invicta' ? 'relojes' : 'deals');
     });
   });
 
@@ -1741,8 +1826,9 @@ function renderStoresPanel() {
   for (const p of state.catalog) {
     const isDeal = ['all_time_low', 'great_deal'].includes(p.stats.verdict);
     if (p.isKnownBrand) {
-      const entry = brandMap.get(p.brandKey) || { key: p.brandKey, label: p.brandLabel, count: 0, deals: 0, isKnown: true };
+      const entry = brandMap.get(p.brandKey) || { key: p.brandKey, label: p.brandLabel, count: 0, deals: 0, watchCount: 0, isKnown: true };
       entry.count += 1;
+      if (p.category === 'relojes') entry.watchCount += 1;
       if (isDeal) entry.deals += 1;
       brandMap.set(p.brandKey, entry);
     } else {
@@ -1757,7 +1843,7 @@ function renderStoresPanel() {
   brandsGrid.innerHTML = brandCards
     .map(
       (b) => `
-      <div class="brand-card ${b.isKnown ? '' : 'brand-card-generic'}" data-jump-brand="${escapeHtml(b.key)}">
+      <div class="brand-card ${b.isKnown ? '' : 'brand-card-generic'}" data-jump-brand="${escapeHtml(b.key)}" data-is-watch-brand="${b.watchCount && b.watchCount / b.count >= 0.7 ? '1' : '0'}">
         <span class="brand-card-name">${escapeHtml(b.label)}</span>
         <div class="brand-card-meta mono">
           <span>${b.count} prod.</span>
@@ -1773,10 +1859,8 @@ function renderStoresPanel() {
       state.filters.store = 'all';
       state.filters.category = 'all';
       state.filters.brand = card.dataset.jumpBrand;
-      document.getElementById('filter-store').value = 'all';
-      populateFilterOptions();
-      document.getElementById('filter-brand').value = state.filters.brand;
-      switchTab('deals');
+      state.filters.watchFilter = 'all';
+      switchTab(card.dataset.isWatchBrand === '1' ? 'relojes' : 'deals');
     });
   });
 }
@@ -2810,6 +2894,7 @@ function resetCatalogFilters() {
     brand: 'all',
     verdict: 'all',
     cyber: 'all',
+    watchFilter: 'all',
     sort: 'featured',
     minPrice: '',
     maxPrice: '',
@@ -2832,12 +2917,17 @@ function switchTab(tab) {
   if (tab === 'live-search' && state.mode !== 'server') {
     tab = 'deals';
   }
+  const prevTab = state.activeTab;
   state.activeTab = tab;
   state.pageSize = 60;
   if (tab === 'bugazos' || tab === 'anticyber') {
     state.filters.verdict = 'all';
     const vSel = document.getElementById('filter-verdict');
     if (vSel) vSel.value = 'all';
+  }
+  if (prevTab === 'relojes' || tab === 'relojes') {
+    populateFilterOptions();
+    syncFilterInputsFromState();
   }
   document.querySelectorAll('.tab-btn').forEach((b) => {
     const active = b.dataset.tab === tab;
@@ -2935,7 +3025,7 @@ function bindEvents() {
     state.filters.search = searchInput.value;
     state.pageSize = 60;
     if (clearSearchBtn) clearSearchBtn.hidden = !searchInput.value;
-    if (['deals', 'bugazos', 'anticyber'].includes(state.activeTab)) {
+    if (['deals', 'relojes', 'bugazos', 'anticyber'].includes(state.activeTab)) {
       renderCatalog();
     }
   });
@@ -2945,7 +3035,7 @@ function bindEvents() {
     state.filters.search = '';
     clearSearchBtn.hidden = true;
     state.pageSize = 60;
-    if (['deals', 'bugazos', 'anticyber'].includes(state.activeTab)) {
+    if (['deals', 'relojes', 'bugazos', 'anticyber'].includes(state.activeTab)) {
       renderCatalog();
     }
     searchInput.focus();
@@ -2960,7 +3050,7 @@ function bindEvents() {
     } else {
       state.filters.search = q;
       if (clearSearchBtn) clearSearchBtn.hidden = false;
-      if (!['deals', 'bugazos', 'anticyber'].includes(state.activeTab)) {
+      if (!['deals', 'relojes', 'bugazos', 'anticyber'].includes(state.activeTab)) {
         switchTab('deals');
       } else {
         renderCatalog();
@@ -2991,6 +3081,19 @@ function bindEvents() {
     document.querySelectorAll('#anticyber-subfilters .chip-btn').forEach((b) =>
       b.classList.toggle('active', b === btn)
     );
+    renderCatalog();
+  });
+
+  // Relojes dedicated section subfilter chips
+  document.getElementById('relojes-subfilters')?.addEventListener('click', (e) => {
+    const btn = e.target.closest('[data-watch-filter]');
+    if (!btn) return;
+    state.filters.watchFilter = btn.dataset.watchFilter;
+    state.filters.store = 'all';
+    state.filters.brand = 'all';
+    state.pageSize = 60;
+    populateFilterOptions();
+    syncFilterInputsFromState();
     renderCatalog();
   });
 

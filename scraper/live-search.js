@@ -5,6 +5,7 @@ import { searchFalabellaStore } from './adapters/falabella.js';
 import { searchPrestashopStore } from './adapters/prestashop.js';
 import { searchMagentoStore } from './adapters/magento.js';
 import { searchMiOfficialStore } from './adapters/mi-official.js';
+import { searchShopifyStore } from './adapters/shopify.js';
 
 export async function searchSingleStore(store, query, limit = 8, category = 'tecnologia', options = {}) {
   switch (store.engine) {
@@ -18,6 +19,8 @@ export async function searchSingleStore(store, query, limit = 8, category = 'tec
       return searchMagentoStore(store, query, limit, category, options);
     case 'mi_official':
       return searchMiOfficialStore(store, query, limit, category);
+    case 'shopify':
+      return searchShopifyStore(store, query, limit, category, options);
     default:
       return [];
   }

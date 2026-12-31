@@ -461,6 +461,30 @@ export const STORES = [
     badgeText: '#1E3A8A',
     specialties: ['tecnologia', 'gaming'],
     enabled: true
+  },
+
+  // === RELOJERÍA OFICIAL PERÚ ===
+  {
+    id: 'invicta',
+    name: 'Invicta Perú',
+    domain: 'invicta.com.pe',
+    baseUrl: 'https://invicta.com.pe',
+    engine: 'shopify',
+    currency: 'PEN',
+    cardName: null,
+    accent: '#CA8A04',
+    badgeBg: '#FEF9C3',
+    badgeText: '#854D0E',
+    specialties: ['relojes'],
+    collections: [
+      { handle: 'relojes-a-solo-a-299-soles-hombre-mujer', category: 'relojes', limit: 60 },
+      { handle: 'relojes-para-hombre-mujer-hasta-el-75-off', category: 'relojes', limit: 80 },
+      { handle: 'reloj-en-oferta-hombre-y-mujer', category: 'relojes', limit: 80 },
+      { handle: 'coleccion-pro-diver-edicion-2026', category: 'relojes', limit: 40 },
+      { handle: 'relojes-para-hombre', category: 'relojes', limit: 120 },
+      { handle: 'relojes-para-mujer', category: 'relojes', limit: 60 }
+    ],
+    enabled: true
   }
 ];
 

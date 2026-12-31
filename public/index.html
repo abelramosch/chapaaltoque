@@ -169,6 +169,10 @@
         <button type="button" role="tab" class="tab-btn active" data-tab="deals" id="tab-deals" aria-selected="true">
           Mejores Ofertas
         </button>
+        <button type="button" role="tab" class="tab-btn" data-tab="relojes" id="tab-relojes" aria-selected="false">
+          ⌚ Relojes
+          <span class="tab-badge mono" id="badge-relojes">0</span>
+        </button>
         <button type="button" role="tab" class="tab-btn" data-tab="bugazos" id="tab-bugazos" aria-selected="false">
           ⚡ Bugazos
           <span class="tab-badge mono" id="badge-bugazos">0</span>
@@ -205,9 +209,9 @@
       </div>
     </nav>
 
-    <!-- VIEW 1, 2 & 3: DEALS / BUGAZOS / ANTI-CYBER CATALOG -->
+    <!-- VIEW 1, 2 & 3: DEALS / RELOJES / BUGAZOS / ANTI-CYBER CATALOG -->
     <section id="panel-catalog" class="panel">
-      <!-- Context Banner for Bugazos / Anti-Cyber modes -->
+      <!-- Context Banner for Relojes / Bugazos / Anti-Cyber modes -->
       <div class="mode-banner" id="catalog-mode-banner" hidden>
         <div class="mode-banner-copy">
           <strong id="catalog-mode-title"></strong>
@@ -218,11 +222,19 @@
           <button type="button" class="chip-btn" data-cyber="real_drop">Ofertas reales comprobadas</button>
           <button type="button" class="chip-btn" data-cyber="cyber_trap">Trampas / Inflados</button>
         </div>
+        <div class="filter-chips" id="relojes-subfilters" hidden>
+          <button type="button" class="chip-btn active" data-watch-filter="all">Todos</button>
+          <button type="button" class="chip-btn" data-watch-filter="invicta">Invicta</button>
+          <button type="button" class="chip-btn" data-watch-filter="casio">Casio / G-Shock</button>
+          <button type="button" class="chip-btn" data-watch-filter="invicta_official">Tienda Invicta Perú</button>
+          <button type="button" class="chip-btn" data-watch-filter="under299">Hasta S/ 299</button>
+          <button type="button" class="chip-btn" data-watch-filter="multistore">Comparar tiendas</button>
+        </div>
       </div>
 
       <!-- Filters Toolbar -->
       <div class="filters-panel" id="filters-panel">
-        <div class="filter-row filter-row-categories">
+        <div class="filter-row filter-row-categories" id="filter-row-categories">
           <div class="filter-chips category-chips-scroll" id="category-chips" aria-label="Filtrar por categoría"></div>
         </div>
 
@@ -834,6 +846,6 @@
     </div>
   </footer>
 
-  <script type="module" src="./app.js?v=20261231"></script>
+  <script type="module" src="./app.js?v=20261231b"></script>
 </body>
 </html>

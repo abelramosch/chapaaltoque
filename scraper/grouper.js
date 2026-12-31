@@ -153,10 +153,14 @@ export function buildMultiStoreGroups(catalog = []) {
         const codeMatch = seed.fp.modelCodes.some((c) => c.length >= 4 && cand.fp.modelCodes.includes(c));
         const { overlap, jaccard } = jaccardAndOverlap(seed.fp.tokens, cand.fp.tokens);
 
+        // Watches carry unique model reference numbers (e.g. 30023 vs 51150, GA-2100 vs GA-700):
+        // require an exact model code match so different Pro Diver / Casio models never collide.
         const isMatch =
-          (codeMatch && overlap >= 2) ||
-          (seed.fp.brand && seed.fp.brand === cand.fp.brand && overlap >= 3 && jaccard >= 0.42) ||
-          (overlap >= 4 && jaccard >= 0.52);
+          seed.product.category === 'relojes'
+            ? codeMatch && overlap >= 2
+            : (codeMatch && overlap >= 2) ||
+              (seed.fp.brand && seed.fp.brand === cand.fp.brand && overlap >= 3 && jaccard >= 0.42) ||
+              (overlap >= 4 && jaccard >= 0.52);
 
         if (isMatch) {
           cluster.push(cand);

@@ -12,6 +12,7 @@ import {
 import { searchSingleStore } from './live-search.js';
 import { verifyVtexStockBatch } from './adapters/vtex.js';
 import { fetchMiOfficialCatalog } from './adapters/mi-official.js';
+import { fetchShopifyCatalog } from './adapters/shopify.js';
 import { discoverMagentoSeasonalPaths, fetchMagentoCategoryPage } from './adapters/magento.js';
 import { scrapeProductUrl } from './adapters/url-scraper.js';
 import { analyzeProduct, deduplicateStoreListings, normalizeProductCategory } from './analyzer.js';
@@ -83,7 +84,7 @@ export async function runDailyScrape(options = {}) {
   // Build scraping jobs: standard keyword search, mi_official events, Magento category/seasonal pages, and VTEX discount radar
   const jobs = [];
   const searchStores = enabledStores.filter(
-    (s) => s.engine !== 'mi_official' && !s.useCategoryPages
+    (s) => s.engine !== 'mi_official' && s.engine !== 'shopify' && !s.useCategoryPages
   );
 
   for (const catCfg of watchConfig.categories) {
@@ -126,6 +127,15 @@ export async function runDailyScrape(options = {}) {
       type: 'mi_official',
       store,
       query: 'campañas activas y tienda oficial'
+    });
+  }
+
+  // Dedicated official collections scan for Shopify stores (e.g. Invicta Perú)
+  for (const store of enabledStores.filter((s) => s.engine === 'shopify')) {
+    jobs.push({
+      type: 'shopify_collections',
+      store,
+      query: 'colecciones y ofertas oficiales'
     });
   }
 
@@ -293,6 +303,9 @@ export async function runDailyScrape(options = {}) {
           mergeFetchedItems(job.store.id, items, Boolean(job.isCustomWatch));
         } else if (job.type === 'mi_official') {
           const items = await fetchMiOfficialCatalog(job.store);
+          mergeFetchedItems(job.store.id, items, false);
+        } else if (job.type === 'shopify_collections') {
+          const items = await fetchShopifyCatalog(job.store, { quick });
           mergeFetchedItems(job.store.id, items, false);
         } else if (job.type === 'magento_categories') {
           const seasonalPaths = await discoverMagentoSeasonalPaths(job.store);

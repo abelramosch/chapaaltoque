@@ -3,14 +3,16 @@ import { detectStoreFromUrl } from '../../config/stores.js';
 import { fetchWithTimeout, getUsdToPenRate, makeProductId, parsePriceNumber } from '../http.js';
 import { fetchVtexProductByUrl } from './vtex.js';
 import { fetchFalabellaProductByUrl } from './falabella.js';
+import { fetchShopifyProductByUrl } from './shopify.js';
 
 /**
  * Extractor universal de productos a partir de CUALQUIER URL de tienda en Perú.
  * Intenta en orden:
  *  1. API nativa VTEX (si es tienda VTEX)
  *  2. Datos SSR Falabella/Tottus (__NEXT_DATA__)
- *  3. Schema.org JSON-LD (@type: Product)
- *  4. OpenGraph / Meta tags de e-commerce + selectores HTML estándar
+ *  3. API nativa Shopify (/products/<handle>.json)
+ *  4. Schema.org JSON-LD (@type: Product)
+ *  5. OpenGraph / Meta tags de e-commerce + selectores HTML estándar
  */
 export async function scrapeProductUrl(rawUrl, category = 'personal') {
   const url = rawUrl.trim();
@@ -32,6 +34,16 @@ export async function scrapeProductUrl(rawUrl, category = 'personal') {
     try {
       const falProd = await fetchFalabellaProductByUrl(knownStore, url);
       if (falProd) return { ...falProd, category };
+    } catch {
+      // Fallback to HTML parsing
+    }
+  }
+
+  // 3. Native Shopify JSON fast path
+  if (knownStore?.engine === 'shopify') {
+    try {
+      const shopifyProd = await fetchShopifyProductByUrl(knownStore, url);
+      if (shopifyProd) return { ...shopifyProd, category };
     } catch {
       // Fallback to HTML parsing
     }

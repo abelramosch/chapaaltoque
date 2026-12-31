@@ -16,6 +16,7 @@ import {
 } from '../scraper/http.js';
 import { compactCatalogForPublic, recordPricePoint } from '../scraper/storage.js';
 import { isVtexOfferInStock, normalizeVtexProduct } from '../scraper/adapters/vtex.js';
+import { normalizeShopifyProduct } from '../scraper/adapters/shopify.js';
 import {
   extractCampaignSignalsFromHtml,
   matchActiveCampaigns
@@ -562,6 +563,17 @@ test('relojes category normalizes Invicta/Casio watches cleanly and groups ident
       price: 824,
       listPrice: 999,
       inStock: true
+    },
+    {
+      id: 'invicta:w3',
+      storeId: 'invicta',
+      storeName: 'Invicta Perú',
+      title: 'RELOJ PARA HOMBRE INVICTA PRO DIVER 51150 - BROWN',
+      brand: 'Invicta',
+      category: 'relojes',
+      price: 299,
+      listPrice: 1249,
+      inStock: true
     }
   ];
   const { groups } = buildMultiStoreGroups(watches);
@@ -569,6 +581,68 @@ test('relojes category normalizes Invicta/Casio watches cleanly and groups ident
   assert.equal(groups[0].storeCount, 2);
   assert.equal(groups[0].minPrice, 389);
 });
+
+test('normalizeShopifyProduct normalizes Invicta Peru watches, filters sunglasses, and detects OOS', () => {
+  const store = {
+    id: 'invicta',
+    name: 'Invicta Perú',
+    baseUrl: 'https://invicta.com.pe',
+    currency: 'PEN'
+  };
+
+  const watch = normalizeShopifyProduct(
+    store,
+    {
+      id: 1001,
+      title: 'RELOJ  PARA HOMBRE INVICTA PRO DIVER 30023 - ORO, ACERO',
+      handle: 'reloj-para-hombre-invicta-pro-diver-30023',
+      vendor: 'Invicta Perú',
+      product_type: 'RELOJES',
+      images: [{ src: 'https://invicta.com.pe/cdn/shop/files/30023.jpg' }],
+      variants: [{ sku: '30023', price: '299.00', compare_at_price: '999.00', available: true }]
+    },
+    'relojes',
+    { inStockOnly: true }
+  );
+  assert.ok(watch);
+  assert.equal(watch.brand, 'Invicta');
+  assert.equal(watch.price, 299);
+  assert.equal(watch.listPrice, 999);
+  assert.equal(watch.inStock, true);
+  assert.equal(watch.url, 'https://invicta.com.pe/products/reloj-para-hombre-invicta-pro-diver-30023');
+
+  const sunglasses = normalizeShopifyProduct(
+    store,
+    {
+      id: 1002,
+      title: 'Lentes De Sol Invicta Aviator I 28147 con Filtro UV',
+      handle: 'lentes-aviator',
+      vendor: 'INVICTA',
+      product_type: 'LENTES',
+      variants: [{ sku: '28147', price: '149.00', compare_at_price: '289.00', available: true }]
+    },
+    'relojes',
+    { inStockOnly: true }
+  );
+  assert.equal(sunglasses, null);
+
+  const oos = normalizeShopifyProduct(
+    store,
+    {
+      id: 1003,
+      title: 'RELOJ INVICTA PRO DIVER 69238',
+      handle: 'reloj-69238',
+      vendor: 'INVICTA',
+      product_type: 'RELOJES',
+      variants: [{ sku: '69238', price: '299.00', compare_at_price: '1149.00', available: false }]
+    },
+    'relojes',
+    { inStockOnly: true, includeOutOfStockMarkers: true }
+  );
+  assert.equal(oos.inStock, false);
+  assert.equal(oos._outOfStockMarker, true);
+});
+
 
 
 

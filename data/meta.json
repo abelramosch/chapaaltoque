@@ -1,16 +1,16 @@
 {
-  "lastUpdatedAt": "2026-12-31T16:30:59.788Z",
+  "lastUpdatedAt": "2026-12-31T16:56:36.709Z",
   "lastUpdatedDate": "2026-12-31",
   "elapsedMs": 52011,
   "usdToPen": 3.503,
-  "totalProducts": 15070,
-  "activeStores": 30,
-  "totalConfiguredStores": 31,
+  "totalProducts": 15271,
+  "activeStores": 31,
+  "totalConfiguredStores": 32,
   "allTimeLows": 410,
   "droppedToday": 218,
-  "fakeDiscounts": 6543,
-  "bugazosCount": 60,
-  "groupsCount": 1142,
+  "fakeDiscounts": 6542,
+  "bugazosCount": 57,
+  "groupsCount": 1134,
   "activeCampaignsCount": 3,
   "campaignsScannedAt": "2026-12-31T11:59:44.300Z",
   "campaigns": [
@@ -660,6 +660,23 @@
       "lastError": "HTTP 403",
       "skippedByCircuitBreaker": 19,
       "catalogCount": 102,
+      "campaign": null
+    },
+    "invicta": {
+      "id": "invicta",
+      "name": "Invicta Perú",
+      "domain": "invicta.com.pe",
+      "baseUrl": "https://invicta.com.pe",
+      "engine": "shopify",
+      "currency": "PEN",
+      "badgeBg": "#FEF9C3",
+      "badgeText": "#854D0E",
+      "enabled": true,
+      "okJobs": 1,
+      "failedJobs": 0,
+      "productsFetched": 201,
+      "lastError": null,
+      "catalogCount": 201,
       "campaign": null
     }
   }
