@@ -190,6 +190,26 @@ const KNOWN_BRAND_ALIASES = {
   'ga.ma': 'GA.MA',
   dyson: 'Dyson',
 
+  // Relojes
+  invicta: 'Invicta',
+  casio: 'Casio',
+  'g-shock': 'Casio',
+  gshock: 'Casio',
+  edifice: 'Casio',
+  'baby-g': 'Casio',
+  seiko: 'Seiko',
+  fossil: 'Fossil',
+  citizen: 'Citizen',
+  orient: 'Orient',
+  tissot: 'Tissot',
+  festina: 'Festina',
+  bulova: 'Bulova',
+  timex: 'Timex',
+  guess: 'Guess',
+  'michael kors': 'Michael Kors',
+  'tommy hilfiger': 'Tommy Hilfiger',
+  timberland: 'Timberland',
+
   // Hogar, Cocina, Moda, Viaje & Supermercado Perú
   rotoplas: 'Rotoplas',
   sole: 'Sole',
@@ -253,8 +273,8 @@ function resolveProductBrand(product) {
     }
   }
 
-  // Fallback: infer well-known brand from product title if raw brand was blank
-  if (!normRaw || normRaw === 'sin marca') {
+  // Fallback: infer well-known brand from product title if raw brand was blank or seller-labelled in relojes
+  if (!normRaw || normRaw === 'sin marca' || product.category === 'relojes') {
     const normTitle = normalizeBrandText(product.title);
     for (const { regex, canonical } of TITLE_BRAND_PATTERNS) {
       if (regex.test(normTitle)) {
@@ -628,6 +648,7 @@ async function loadInitialData() {
       { id: 'hogar', label: 'Hogar & Ferretería' },
       { id: 'deporte', label: 'Deporte & Movilidad' },
       { id: 'moda', label: 'Moda & Viajes' },
+      { id: 'relojes', label: 'Relojes' },
       { id: 'belleza', label: 'Belleza & Cuidado' },
       { id: 'supermercado', label: 'Supermercado & Licores' },
       { id: 'personal', label: 'Mi Seguimiento' }

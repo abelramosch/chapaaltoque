@@ -526,5 +526,50 @@ test('campaign-matcher blocks stale Black Friday/Cyber Wow in December and detec
   assert.equal(wongDec.primary?.id, 'navidad');
 });
 
+test('relojes category normalizes Invicta/Casio watches cleanly and groups identical references across stores', () => {
+  assert.equal(
+    normalizeProductCategory({ title: 'Reloj Invicta Hombre 26974', brand: 'INVICTA', category: 'moda' }),
+    'relojes'
+  );
+  assert.equal(
+    normalizeProductCategory({ title: 'Calculadora Casio FX-570LA', brand: 'CASIO', category: 'relojes' }),
+    'tecnologia'
+  );
+  assert.equal(
+    normalizeProductCategory({ title: 'Smartwatch Galaxy Watch 8 Black', brand: 'Samsung', category: 'relojes' }),
+    'celulares'
+  );
+
+  const watches = [
+    {
+      id: 'falabella:w1',
+      storeId: 'falabella',
+      storeName: 'Falabella',
+      title: 'PRO DIVER 6981 NEGRO DORADO RELOJ HOMBRE',
+      brand: 'INVICTA',
+      category: 'relojes',
+      price: 389,
+      listPrice: 899,
+      inStock: true
+    },
+    {
+      id: 'plazavea:w2',
+      storeId: 'plazavea',
+      storeName: 'PlazaVea',
+      title: 'Reloj Invicta Hombre 6981',
+      brand: 'INVICTA',
+      category: 'relojes',
+      price: 824,
+      listPrice: 999,
+      inStock: true
+    }
+  ];
+  const { groups } = buildMultiStoreGroups(watches);
+  assert.equal(groups.length, 1);
+  assert.equal(groups[0].storeCount, 2);
+  assert.equal(groups[0].minPrice, 389);
+});
+
+
 
 

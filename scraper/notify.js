@@ -14,6 +14,7 @@ const CATEGORY_META = {
   hogar: { emoji: '🛋️', label: 'Hogar' },
   deporte: { emoji: '👟', label: 'Deporte' },
   moda: { emoji: '👕', label: 'Moda' },
+  relojes: { emoji: '⌚', label: 'Relojes' },
   belleza: { emoji: '✨', label: 'Belleza' },
   supermercado: { emoji: '🛒', label: 'Supermercado' },
   personal: { emoji: '⭐', label: 'Seguimiento' }

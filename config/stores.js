@@ -17,7 +17,7 @@ export const STORES = [
     accent: '#AAD500',
     badgeBg: '#ECFCCB',
     badgeText: '#3F6212',
-    specialties: ['tecnologia', 'televisores', 'celulares', 'electro', 'gaming', 'deporte', 'hogar', 'belleza', 'moda'],
+    specialties: ['tecnologia', 'televisores', 'celulares', 'electro', 'gaming', 'deporte', 'hogar', 'belleza', 'moda', 'relojes'],
     enabled: true
   },
   {
@@ -48,7 +48,7 @@ export const STORES = [
     accent: '#E30613',
     badgeBg: '#FEE2E2',
     badgeText: '#991B1B',
-    specialties: ['tecnologia', 'televisores', 'celulares', 'electro', 'gaming', 'hogar', 'supermercado', 'moda'],
+    specialties: ['tecnologia', 'televisores', 'celulares', 'electro', 'gaming', 'hogar', 'supermercado', 'moda', 'relojes'],
     enabled: true
   },
   {
@@ -62,7 +62,7 @@ export const STORES = [
     accent: '#D91A2A',
     badgeBg: '#FFE4E6',
     badgeText: '#9F1239',
-    specialties: ['tecnologia', 'televisores', 'celulares', 'electro', 'deporte', 'belleza', 'moda'],
+    specialties: ['tecnologia', 'televisores', 'celulares', 'electro', 'deporte', 'belleza', 'moda', 'relojes'],
     enabled: true
   },
   {
@@ -146,7 +146,7 @@ export const STORES = [
     accent: '#0284C7',
     badgeBg: '#E0F2FE',
     badgeText: '#075985',
-    specialties: ['tecnologia', 'audio', 'celulares', 'electro', 'gaming', 'deporte', 'moda'],
+    specialties: ['tecnologia', 'audio', 'celulares', 'electro', 'gaming', 'deporte', 'moda', 'relojes'],
     enabled: true
   },
   {
@@ -489,6 +489,7 @@ export const CATEGORIES = [
   { id: 'hogar', label: 'Hogar & Ferretería' },
   { id: 'deporte', label: 'Deporte & Movilidad' },
   { id: 'moda', label: 'Moda & Viajes' },
+  { id: 'relojes', label: 'Relojes' },
   { id: 'belleza', label: 'Belleza & Cuidado' },
   { id: 'supermercado', label: 'Supermercado & Licores' },
   { id: 'personal', label: 'Mi Seguimiento' }

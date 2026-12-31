@@ -39,7 +39,7 @@ function normalizeText(str) {
 /**
  * Extrae posibles códigos de modelo alfanuméricos (ej: oled55c4, wh-1000xm5, s24, a55, rtx4060, ag15-71p).
  */
-export function extractModelCodes(title = '') {
+export function extractModelCodes(title = '', category = '') {
   const norm = normalizeText(title);
   const words = norm.split(' ');
   const codes = [];
@@ -47,6 +47,13 @@ export function extractModelCodes(title = '') {
     if (w.length < 3 || w.length > 22) continue;
     const hasLetter = /[a-z]/.test(w);
     const hasDigit = /\d/.test(w);
+    if (category === 'relojes' && /^\d{4,5}$/.test(w)) {
+      const n = Number(w);
+      if (!(n >= 2020 && n <= 2030) && n % 1000 !== 0) {
+        codes.push(w);
+      }
+      continue;
+    }
     if (!hasLetter || !hasDigit) continue;
     // Exclude pure generic measurement units like 16gb, 512gb, 256gb, 1tb, 100ml, 55p, 60hz, 120w
     if (/^\d+(gb|tb|mb|ml|oz|kg|lt|l|w|hz|mah|mp|cm|mm|v|rpm|btu|p)$/.test(w)) continue;
@@ -56,7 +63,7 @@ export function extractModelCodes(title = '') {
   return [...new Set(codes)];
 }
 
-export function extractSignificantTokens(title = '', brand = '') {
+export function extractSignificantTokens(title = '', brand = '', category = '') {
   const normBrand = normalizeText(brand);
   const normTitle = normalizeText(title);
   const tokens = normTitle
@@ -66,7 +73,7 @@ export function extractSignificantTokens(title = '', brand = '') {
   return {
     brand: normBrand,
     tokens: [...new Set(tokens)],
-    modelCodes: extractModelCodes(title),
+    modelCodes: extractModelCodes(title, category),
     isAccessory
   };
 }
@@ -102,7 +109,7 @@ export function buildMultiStoreGroups(catalog = []) {
     .filter((p) => p && p.inStock !== false)
     .map((p) => ({
       product: p,
-      fp: extractSignificantTokens(p.title, p.brand)
+      fp: extractSignificantTokens(p.title, p.brand, p.category)
     }));
 
   // Index by category to keep clustering fast and accurate

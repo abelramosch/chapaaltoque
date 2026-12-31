@@ -155,6 +155,20 @@
       "limitPerStore": 6
     },
     {
+      "category": "relojes",
+      "queries": [
+        { "query": "reloj invicta", "minPrice": 120, "limit": 12, "stores": ["falabella", "plazavea", "oechsle", "shopstar"] },
+        { "query": "invicta pro diver", "minPrice": 140, "limit": 10, "stores": ["falabella", "plazavea", "oechsle", "shopstar"] },
+        { "query": "reloj casio", "minPrice": 60, "limit": 12, "stores": ["falabella", "plazavea", "oechsle", "shopstar"] },
+        { "query": "g-shock", "minPrice": 180, "limit": 10, "stores": ["falabella", "plazavea", "oechsle", "shopstar"] },
+        { "query": "reloj casio edifice", "minPrice": 180, "limit": 8, "stores": ["falabella", "plazavea", "oechsle", "shopstar"] },
+        { "query": "reloj casio vintage", "minPrice": 70, "limit": 8, "stores": ["falabella", "plazavea", "oechsle", "shopstar"] },
+        { "query": "reloj hombre", "minPrice": 100, "limit": 6, "stores": ["falabella", "plazavea", "oechsle", "shopstar"] },
+        { "query": "reloj mujer", "minPrice": 100, "limit": 6, "stores": ["falabella", "plazavea", "oechsle", "shopstar"] }
+      ],
+      "limitPerStore": 10
+    },
+    {
       "category": "belleza",
       "queries": [
         "perfume eau de parfum",
@@ -195,6 +209,7 @@
     { "category": "audio", "query": "audifonos", "minPrice": 90, "limitPerStore": 5 },
     { "category": "hogar", "query": "colchon", "minPrice": 180, "limitPerStore": 5 },
     { "category": "deporte", "query": "zapatillas", "minPrice": 120, "limitPerStore": 5 },
+    { "category": "relojes", "query": "reloj", "minPrice": 120, "limitPerStore": 6 },
     { "category": "belleza", "query": "perfume", "minPrice": 60, "limitPerStore": 5 },
     { "category": "supermercado", "query": "whisky", "minPrice": 50, "limitPerStore": 5 }
   ]

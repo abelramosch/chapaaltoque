@@ -426,14 +426,37 @@ const TOY_MISCLASS_RE =
 
 const TECH_SENSITIVE_CATEGORIES = new Set(['tecnologia', 'electro', 'gaming', 'celulares', 'televisores', 'audio']);
 
+const SMARTWATCH_RE = /\bsmartwatch\b|\bapple watch\b|\bgalaxy watch\b|\bwatch fit\b|\breloj inteligente\b|\bnickwatch\b/i;
+const WATCH_BRAND_RE = /\binvicta\b|\bg-?shock\b|\bedifice\b|\bbaby-?g\b|\bcasio\b/i;
+const NON_WRISTWATCH_RE = /\bcalculadora\b|\bteclado musical\b|\bpiano\b|\breloj de pared\b|\bdespertador\b|\breloj de mesa\b/i;
+
 export function normalizeProductCategory(product) {
   if (!product || product.isCustomWatch) return product?.category || 'hogar';
   const cat = product.category || 'hogar';
+  const text = `${product.title || ''} ${product.brand || ''}`;
   if (TECH_SENSITIVE_CATEGORIES.has(cat)) {
-    const text = `${product.title || ''} ${product.brand || ''}`;
     if (TOY_MISCLASS_RE.test(text)) {
       return 'hogar';
     }
+  }
+  if (cat === 'relojes') {
+    if (SMARTWATCH_RE.test(text) || /\bcarcasa submarina\b|\bpara smartphones?\b|\bhousing\b.*\bsmartphone\b/i.test(text)) {
+      return 'celulares';
+    }
+    if (/\bmicroondas\b|\bhorno\b|\brefrigeradora\b|\blavadora\b|\blicuadora\b|\bcafetera\b|\bfreidora\b/i.test(text)) {
+      return 'electro';
+    }
+    if (/\bcalculadora\b|\bteclado musical\b|\bpiano\b/i.test(text)) return 'tecnologia';
+    if (/\breloj de pared\b|\bdespertador\b|\breloj de mesa\b/i.test(text)) return 'hogar';
+    return 'relojes';
+  }
+  if (
+    WATCH_BRAND_RE.test(text) &&
+    /\breloj\b|\bpro diver\b|\bg-?shock\b|\bedifice\b/i.test(text) &&
+    !SMARTWATCH_RE.test(text) &&
+    !NON_WRISTWATCH_RE.test(text)
+  ) {
+    return 'relojes';
   }
   return cat;
 }
