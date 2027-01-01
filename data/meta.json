@@ -1,16 +1,16 @@
 {
-  "lastUpdatedAt": "2027-01-01T20:01:37.675Z",
+  "lastUpdatedAt": "2027-01-01T22:01:22.972Z",
   "lastUpdatedDate": "2027-01-01",
-  "elapsedMs": 68505,
+  "elapsedMs": 57092,
   "usdToPen": 3.503,
-  "totalProducts": 15465,
+  "totalProducts": 15472,
   "activeStores": 31,
   "totalConfiguredStores": 32,
-  "allTimeLows": 412,
-  "droppedToday": 331,
-  "fakeDiscounts": 6276,
-  "bugazosCount": 55,
-  "groupsCount": 1124,
+  "allTimeLows": 422,
+  "droppedToday": 344,
+  "fakeDiscounts": 6279,
+  "bugazosCount": 58,
+  "groupsCount": 1138,
   "activeCampaignsCount": 3,
   "campaignsScannedAt": "2027-01-01T20:01:37.670Z",
   "campaigns": [
@@ -26,13 +26,13 @@
       ],
       "maxPromoPct": null,
       "avgDiscountPct": 23,
-      "realDealsCount": 548,
-      "inflatedCount": 315,
-      "totalProducts": 1309,
+      "realDealsCount": 547,
+      "inflatedCount": 317,
+      "totalProducts": 1310,
       "droppedToday": 52,
       "authenticity": "real",
       "authenticityLabel": "Rebajas reales",
-      "isNewToday": true
+      "isNewToday": false
     },
     {
       "storeId": "cassinelli",
@@ -66,8 +66,8 @@
       ],
       "maxPromoPct": null,
       "avgDiscountPct": 26,
-      "realDealsCount": 235,
-      "inflatedCount": 508,
+      "realDealsCount": 236,
+      "inflatedCount": 507,
       "totalProducts": 1134,
       "droppedToday": 21,
       "authenticity": "hype",
@@ -90,7 +90,7 @@
       "failedJobs": 0,
       "productsFetched": 724,
       "lastError": null,
-      "catalogCount": 4847,
+      "catalogCount": 4852,
       "campaign": null
     },
     "tottus": {
@@ -105,9 +105,9 @@
       "enabled": true,
       "okJobs": 59,
       "failedJobs": 0,
-      "productsFetched": 309,
+      "productsFetched": 310,
       "lastError": null,
-      "catalogCount": 1309,
+      "catalogCount": 1310,
       "campaign": {
         "storeId": "tottus",
         "storeName": "Tottus",
@@ -120,13 +120,13 @@
         ],
         "maxPromoPct": null,
         "avgDiscountPct": 23,
-        "realDealsCount": 548,
-        "inflatedCount": 315,
-        "totalProducts": 1309,
+        "realDealsCount": 547,
+        "inflatedCount": 317,
+        "totalProducts": 1310,
         "droppedToday": 52,
         "authenticity": "real",
         "authenticityLabel": "Rebajas reales",
-        "isNewToday": true
+        "isNewToday": false
       }
     },
     "plazavea": {
@@ -141,7 +141,7 @@
       "enabled": true,
       "okJobs": 111,
       "failedJobs": 0,
-      "productsFetched": 692,
+      "productsFetched": 701,
       "lastError": null,
       "catalogCount": 1225,
       "campaign": null
@@ -158,7 +158,7 @@
       "enabled": true,
       "okJobs": 94,
       "failedJobs": 0,
-      "productsFetched": 603,
+      "productsFetched": 606,
       "lastError": null,
       "catalogCount": 1134,
       "campaign": {
@@ -173,8 +173,8 @@
         ],
         "maxPromoPct": null,
         "avgDiscountPct": 26,
-        "realDealsCount": 235,
-        "inflatedCount": 508,
+        "realDealsCount": 236,
+        "inflatedCount": 507,
         "totalProducts": 1134,
         "droppedToday": 21,
         "authenticity": "hype",
@@ -245,7 +245,7 @@
       "enabled": true,
       "okJobs": 56,
       "failedJobs": 0,
-      "productsFetched": 343,
+      "productsFetched": 344,
       "lastError": null,
       "catalogCount": 508,
       "campaign": null
@@ -279,7 +279,7 @@
       "enabled": true,
       "okJobs": 95,
       "failedJobs": 0,
-      "productsFetched": 595,
+      "productsFetched": 594,
       "lastError": null,
       "catalogCount": 983,
       "campaign": null
@@ -298,7 +298,7 @@
       "failedJobs": 0,
       "productsFetched": 286,
       "lastError": null,
-      "catalogCount": 582,
+      "catalogCount": 583,
       "campaign": null
     },
     "sony": {
@@ -553,7 +553,7 @@
       "enabled": true,
       "okJobs": 6,
       "failedJobs": 0,
-      "productsFetched": 27,
+      "productsFetched": 26,
       "lastError": null,
       "catalogCount": 57,
       "campaign": null
