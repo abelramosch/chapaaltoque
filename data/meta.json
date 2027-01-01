@@ -1,19 +1,39 @@
 {
-  "lastUpdatedAt": "2027-01-01T17:59:13.470Z",
+  "lastUpdatedAt": "2027-01-01T20:01:37.675Z",
   "lastUpdatedDate": "2027-01-01",
-  "elapsedMs": 55712,
+  "elapsedMs": 68505,
   "usdToPen": 3.503,
-  "totalProducts": 15462,
+  "totalProducts": 15465,
   "activeStores": 31,
   "totalConfiguredStores": 32,
-  "allTimeLows": 415,
+  "allTimeLows": 412,
   "droppedToday": 331,
-  "fakeDiscounts": 6282,
-  "bugazosCount": 62,
-  "groupsCount": 1133,
+  "fakeDiscounts": 6276,
+  "bugazosCount": 55,
+  "groupsCount": 1124,
   "activeCampaignsCount": 3,
-  "campaignsScannedAt": "2027-01-01T11:59:54.994Z",
+  "campaignsScannedAt": "2027-01-01T20:01:37.670Z",
   "campaigns": [
+    {
+      "storeId": "tottus",
+      "storeName": "Tottus",
+      "primaryId": "cyber_wow",
+      "label": "Cyber Wow",
+      "emoji": "⚡",
+      "priority": 88,
+      "tags": [
+        "Cyber Wow"
+      ],
+      "maxPromoPct": null,
+      "avgDiscountPct": 23,
+      "realDealsCount": 548,
+      "inflatedCount": 315,
+      "totalProducts": 1309,
+      "droppedToday": 52,
+      "authenticity": "real",
+      "authenticityLabel": "Rebajas reales",
+      "isNewToday": true
+    },
     {
       "storeId": "cassinelli",
       "storeName": "Cassinelli",
@@ -35,26 +55,6 @@
       "isNewToday": false
     },
     {
-      "storeId": "metro",
-      "storeName": "Metro",
-      "primaryId": "aniversario",
-      "label": "Aniversario",
-      "emoji": "🎉",
-      "priority": 66,
-      "tags": [
-        "Aniversario"
-      ],
-      "maxPromoPct": 60,
-      "avgDiscountPct": 23,
-      "realDealsCount": 66,
-      "inflatedCount": 166,
-      "totalProducts": 387,
-      "droppedToday": 3,
-      "authenticity": "hype",
-      "authenticityLabel": "Ojo: varias bases infladas",
-      "isNewToday": false
-    },
-    {
       "storeId": "oechsle",
       "storeName": "Oechsle",
       "primaryId": "liquidacion",
@@ -66,8 +66,8 @@
       ],
       "maxPromoPct": null,
       "avgDiscountPct": 26,
-      "realDealsCount": 234,
-      "inflatedCount": 509,
+      "realDealsCount": 235,
+      "inflatedCount": 508,
       "totalProducts": 1134,
       "droppedToday": 21,
       "authenticity": "hype",
@@ -90,7 +90,7 @@
       "failedJobs": 0,
       "productsFetched": 724,
       "lastError": null,
-      "catalogCount": 4845,
+      "catalogCount": 4847,
       "campaign": null
     },
     "tottus": {
@@ -105,10 +105,29 @@
       "enabled": true,
       "okJobs": 59,
       "failedJobs": 0,
-      "productsFetched": 310,
+      "productsFetched": 309,
       "lastError": null,
       "catalogCount": 1309,
-      "campaign": null
+      "campaign": {
+        "storeId": "tottus",
+        "storeName": "Tottus",
+        "primaryId": "cyber_wow",
+        "label": "Cyber Wow",
+        "emoji": "⚡",
+        "priority": 88,
+        "tags": [
+          "Cyber Wow"
+        ],
+        "maxPromoPct": null,
+        "avgDiscountPct": 23,
+        "realDealsCount": 548,
+        "inflatedCount": 315,
+        "totalProducts": 1309,
+        "droppedToday": 52,
+        "authenticity": "real",
+        "authenticityLabel": "Rebajas reales",
+        "isNewToday": true
+      }
     },
     "plazavea": {
       "id": "plazavea",
@@ -122,7 +141,7 @@
       "enabled": true,
       "okJobs": 111,
       "failedJobs": 0,
-      "productsFetched": 703,
+      "productsFetched": 692,
       "lastError": null,
       "catalogCount": 1225,
       "campaign": null
@@ -139,7 +158,7 @@
       "enabled": true,
       "okJobs": 94,
       "failedJobs": 0,
-      "productsFetched": 605,
+      "productsFetched": 603,
       "lastError": null,
       "catalogCount": 1134,
       "campaign": {
@@ -154,8 +173,8 @@
         ],
         "maxPromoPct": null,
         "avgDiscountPct": 26,
-        "realDealsCount": 234,
-        "inflatedCount": 509,
+        "realDealsCount": 235,
+        "inflatedCount": 508,
         "totalProducts": 1134,
         "droppedToday": 21,
         "authenticity": "hype",
@@ -194,7 +213,7 @@
       "failedJobs": 0,
       "productsFetched": 238,
       "lastError": null,
-      "catalogCount": 466,
+      "catalogCount": 467,
       "campaign": null
     },
     "metro": {
@@ -209,29 +228,10 @@
       "enabled": true,
       "okJobs": 59,
       "failedJobs": 0,
-      "productsFetched": 232,
+      "productsFetched": 231,
       "lastError": null,
       "catalogCount": 387,
-      "campaign": {
-        "storeId": "metro",
-        "storeName": "Metro",
-        "primaryId": "aniversario",
-        "label": "Aniversario",
-        "emoji": "🎉",
-        "priority": 66,
-        "tags": [
-          "Aniversario"
-        ],
-        "maxPromoPct": 60,
-        "avgDiscountPct": 23,
-        "realDealsCount": 66,
-        "inflatedCount": 166,
-        "totalProducts": 387,
-        "droppedToday": 3,
-        "authenticity": "hype",
-        "authenticityLabel": "Ojo: varias bases infladas",
-        "isNewToday": false
-      }
+      "campaign": null
     },
     "coolbox": {
       "id": "coolbox",
@@ -245,7 +245,7 @@
       "enabled": true,
       "okJobs": 56,
       "failedJobs": 0,
-      "productsFetched": 344,
+      "productsFetched": 343,
       "lastError": null,
       "catalogCount": 508,
       "campaign": null
@@ -279,7 +279,7 @@
       "enabled": true,
       "okJobs": 95,
       "failedJobs": 0,
-      "productsFetched": 568,
+      "productsFetched": 595,
       "lastError": null,
       "catalogCount": 983,
       "campaign": null
