@@ -1,18 +1,18 @@
 {
-  "lastUpdatedAt": "2027-01-02T00:59:26.061Z",
+  "lastUpdatedAt": "2027-01-02T03:01:31.416Z",
   "lastUpdatedDate": "2027-01-01",
-  "elapsedMs": 65610,
+  "elapsedMs": 60661,
   "usdToPen": 3.503,
-  "totalProducts": 15483,
+  "totalProducts": 15499,
   "activeStores": 31,
   "totalConfiguredStores": 32,
-  "allTimeLows": 420,
-  "droppedToday": 350,
-  "fakeDiscounts": 6293,
-  "bugazosCount": 57,
-  "groupsCount": 1134,
+  "allTimeLows": 422,
+  "droppedToday": 351,
+  "fakeDiscounts": 6286,
+  "bugazosCount": 58,
+  "groupsCount": 1148,
   "activeCampaignsCount": 3,
-  "campaignsScannedAt": "2027-01-01T20:01:37.670Z",
+  "campaignsScannedAt": "2027-01-02T03:01:31.411Z",
   "campaigns": [
     {
       "storeId": "tottus",
@@ -26,8 +26,8 @@
       ],
       "maxPromoPct": null,
       "avgDiscountPct": 23,
-      "realDealsCount": 545,
-      "inflatedCount": 319,
+      "realDealsCount": 543,
+      "inflatedCount": 321,
       "totalProducts": 1310,
       "droppedToday": 52,
       "authenticity": "real",
@@ -90,7 +90,7 @@
       "failedJobs": 0,
       "productsFetched": 724,
       "lastError": null,
-      "catalogCount": 4859,
+      "catalogCount": 4868,
       "campaign": null
     },
     "tottus": {
@@ -120,8 +120,8 @@
         ],
         "maxPromoPct": null,
         "avgDiscountPct": 23,
-        "realDealsCount": 545,
-        "inflatedCount": 319,
+        "realDealsCount": 543,
+        "inflatedCount": 321,
         "totalProducts": 1310,
         "droppedToday": 52,
         "authenticity": "real",
@@ -141,7 +141,7 @@
       "enabled": true,
       "okJobs": 111,
       "failedJobs": 0,
-      "productsFetched": 699,
+      "productsFetched": 701,
       "lastError": null,
       "catalogCount": 1225,
       "campaign": null
@@ -158,7 +158,7 @@
       "enabled": true,
       "okJobs": 94,
       "failedJobs": 0,
-      "productsFetched": 607,
+      "productsFetched": 606,
       "lastError": null,
       "catalogCount": 1134,
       "campaign": {
@@ -194,9 +194,9 @@
       "enabled": true,
       "okJobs": 51,
       "failedJobs": 0,
-      "productsFetched": 279,
+      "productsFetched": 280,
       "lastError": null,
-      "catalogCount": 600,
+      "catalogCount": 602,
       "campaign": null
     },
     "wong": {
@@ -213,7 +213,7 @@
       "failedJobs": 0,
       "productsFetched": 238,
       "lastError": null,
-      "catalogCount": 467,
+      "catalogCount": 468,
       "campaign": null
     },
     "metro": {
@@ -279,9 +279,9 @@
       "enabled": true,
       "okJobs": 95,
       "failedJobs": 0,
-      "productsFetched": 597,
+      "productsFetched": 593,
       "lastError": null,
-      "catalogCount": 983,
+      "catalogCount": 987,
       "campaign": null
     },
     "estilos": {
